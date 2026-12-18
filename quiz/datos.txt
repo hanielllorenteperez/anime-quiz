@@ -26,3 +26,61 @@ Zoro|Zoro lucha usando tres espadas a la vez.
 Chopper|Chopper es el médico de los Sombrero de Paja.
 Vegeta|Vegeta es el príncipe de los saiyajin.
 Saitama|Saitama derrota a casi todos sus enemigos de un solo puñetazo.
+Dragon Ball Z|Dragon Ball Z continúa la historia de Goku ya siendo adulto.
+Detective Conan|Conan es un detective adolescente que fue encogido a cuerpo de niño.
+Supercampeones|Esta serie de fútbol inspiró a muchos jugadores reales.
+Ponyo|Ponyo es una película del Studio Ghibli sobre un pez que quiere ser niña.
+JoJo's Bizarre Adventure|JoJo es famosa por sus poses y por su estilo muy original.
+Black Clover|Asta, el protagonista, no tiene magia y entrena con una espada.
+Tokyo Revengers|Su protagonista viaja en el tiempo para salvar a sus amigos.
+Inuyasha|Inuyasha es mitad humano y mitad demonio.
+Blue Lock|Blue Lock busca crear al delantero más egoísta del mundo.
+La princesa Mononoke|Es una de las películas más famosas de Hayao Miyazaki.
+El castillo ambulante|Está basada en una novela de la autora Diana Wynne Jones.
+Los Siete Pecados Capitales|Sus protagonistas son siete caballeros con nombres de pecados.
+Lupin III|Lupin III es el nieto de un famoso ladrón de novela.
+Violet Evergarden|Violet trabaja escribiendo cartas por otras personas.
+Your Lie in April|Esta historia gira alrededor de la música clásica y el violín.
+Re:Zero|Su protagonista vuelve al pasado cada vez que muere.
+Mob Psycho 100|Mob es un chico con enormes poderes psíquicos.
+Frieren|Frieren es una elfa maga que vive mucho más que sus amigos.
+Cyberpunk Edgerunners|Se ambienta en el mismo mundo que el videojuego Cyberpunk 2077.
+Assassination Classroom|Los alumnos intentan matar a su profesor, un pulpo amarillo.
+The Promised Neverland|Sus protagonistas son niños que descubren el secreto de su orfanato.
+Fire Force|Los bomberos de esta serie luchan contra personas que arden.
+Akira|Akira es una película de ciencia ficción muy influyente de 1988.
+Ghost in the Shell|Su protagonista es una agente cibernética del futuro.
+Piccolo|Piccolo es un namekiano que acabó siendo maestro de Gohan.
+Charizard|Charizard es la evolución final de Charmander.
+Snorlax|Snorlax se pasa casi todo el día durmiendo.
+Nezuko|Nezuko es la hermana de Tanjiro y lleva una caña de bambú en la boca.
+Usopp|Usopp es el tirador y gran mentiroso de los Sombrero de Paja.
+Nami|Nami es la navegante de los Sombrero de Paja.
+Krilin|Krilin es el mejor amigo de Goku desde que eran niños.
+Freezer|Freezer es el gran villano de la saga de Namek.
+Itachi|Itachi es el hermano mayor de Sasuke.
+Levi|Levi es considerado el soldado más fuerte de la humanidad.
+Mikasa|Mikasa lleva siempre una bufanda roja.
+Zenitsu|Zenitsu lucha mejor cuando se queda dormido.
+Inosuke|Inosuke lleva una máscara de cabeza de jabalí.
+Gojo Satoru|Gojo lleva una venda o gafas negras y se considera el más fuerte.
+All Might|All Might es el símbolo de la paz en My Hero Academia.
+Killua|Killua viene de una familia de asesinos.
+Franky|Franky es el carpintero cyborg de los Sombrero de Paja.
+Brook|Brook es un esqueleto que toca el violín.
+Ace|Ace es el hermano de Luffy.
+Sukuna|Sukuna es el rey de las maldiciones.
+Roy Mustang|Roy Mustang usa la alquimia del fuego.
+Kenshin|Kenshin lleva una espada de filo invertido para no matar.
+Rem|Rem es una de las criadas más queridas de Re:Zero.
+Zero Two|Zero Two es la protagonista de Darling in the Franxx.
+Shanks|Shanks le dio su sombrero de paja a Luffy.
+Trafalgar Law|Law puede cortar y mover objetos con su poder.
+Doflamingo|Doflamingo lleva un abrigo de plumas rosas.
+Calcifer|Calcifer es el demonio de fuego que mueve el castillo.
+Hisoka|Hisoka es un mago excéntrico de Hunter x Hunter.
+Kurapika|Kurapika busca vengar a su clan.
+Gaara|Gaara controla la arena.
+Jiraiya|Jiraiya es el maestro de Naruto.
+Ash|Ash sueña con ser maestro Pokémon.
+Shin-chan|Shin-chan tiene cinco años y es muy travieso.

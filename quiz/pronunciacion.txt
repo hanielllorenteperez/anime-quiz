@@ -56,3 +56,102 @@ Natsu|Natsu
 Edward Elric|Edguard Élric
 Elric|Élric
 Sailor Moon|Séilor Mun
+Dragon Ball Z|Drágon Bol Zeta
+Detective Conan|Detectiv Conan
+Supercampeones|Supercampeones
+Beyblade|Beibleid
+JoJo's Bizarre Adventure|Yoyo's Bizarre Adventure
+Black Clover|Blac Clóver
+Boruto|Boruto
+Tokyo Revengers|Tókio Revéngers
+Kuroko no Basket|Kuroko no Básquet
+Inuyasha|Inuyasha
+Ranma 1/2|Ranma uno medio
+Samurai X|Samurái Equis
+Gundam|Gundam
+Blue Lock|Blu Loc
+Solo Leveling|Soulo Levelin
+Yo-kai Watch|Yo-kai Guach
+Bakugan|Bakugán
+Hamtaro|Jamtaro
+Lupin III|Lupin Tercero
+Mazinger Z|Mazinguer Zeta
+Violet Evergarden|Váiolet Evergarden
+Fruits Basket|Fruts Básquet
+Toradora|Toradora
+Your Lie in April|Yor Lai in Eipril
+Re:Zero|Re Cero
+Konosuba|Konosuba
+Overlord|Overlord
+Mob Psycho 100|Mob Psico cien
+Dandadan|Dandadan
+Frieren|Frieren
+Oshi no Ko|Oshi no Ko
+Cyberpunk Edgerunners|Saiberpunk Edgerúners
+Assassination Classroom|Asasineishon Clasrum
+Parasyte|Parasait
+The Promised Neverland|De Promist Néverland
+Fire Force|Fáier Fors
+GTO|Ge Te O
+Initial D|Inishial Di
+Shaman King|Shamán King
+Clannad|Clanad
+Made in Abyss|Meid in Abis
+Kaguya-sama|Kaguya sama
+Bocchi the Rock|Bochi de Roc
+Akira|Akira
+Ghost in the Shell|Goust in de Shel
+Dragon Quest|Drágon Cuest
+Dai|Dai
+Light Yagami|Lait Yagami
+Ash|Esh
+Piccolo|Píkolo
+Charizard|Charizard
+Snorlax|Snórlax
+Nezuko|Nezuko
+Usopp|Usop
+Krilin|Krilin
+Freezer|Frízer
+Bulma|Bulma
+Gengar|Géngar
+Meowth|Miaut
+Eevee|Ívi
+Jigglypuff|Yiglipaf
+Itachi|Itachi
+Hinata|Jinata
+Levi|Levi
+Eren|Eren
+Mikasa|Mikasa
+Zenitsu|Zenitsu
+Inosuke|Inosuke
+Gojo Satoru|Gojo Satoru
+All Might|Ol Máit
+Bakugo|Bakugo
+Killua|Kilua
+Nico Robin|Niko Robin
+Franky|Fránki
+Brook|Bruk
+Trunks|Tronks
+Sukuna|Sukuna
+Yuji Itadori|Yuyi Itadori
+Todoroki|Todoroki
+Asta|Asta
+Alphonse Elric|Alfons Élric
+Roy Mustang|Roy Mustang
+Meliodas|Meliodas
+Kenshin|Kenshin
+Rem|Rem
+Zero Two|Zero Tu
+Yor Forger|Yor Forguer
+Loid Forger|Loid Forguer
+Makima|Makima
+Boa Hancock|Boa Jancoc
+Gaara|Gaara
+Jiraiya|Yiraya
+Kurapika|Kurapika
+Hisoka|Hisoka
+Calcifer|Calsifer
+Shanks|Shanks
+Trafalgar Law|Trafalgar Lo
+Doflamingo|Doflamingo
+Shin-chan|Shin chan

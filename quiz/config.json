@@ -1,6 +1,6 @@
 {
- "_nota": "APAGADA hasta que exista el canal y haya permiso de YouTube. horas_utc = cuándo se hace público cada Short.",
- "activa": false,
+ "_nota": "ENCENDIDA el 18/12/2026. horas_utc = cuando se hace público cada Short.",
+ "activa": true,
  "por_dia": 6,
  "modo": "programado",
  "horas_utc": ["13:00", "15:30", "18:00", "20:30", "23:00", "01:30"]

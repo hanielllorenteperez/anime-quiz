@@ -17,7 +17,7 @@ from datetime import datetime, timezone
 
 from googleapiclient.discovery import build
 
-CANAL = os.environ.get("YT_CANAL", "PENDIENTE_ID_CANAL")  # Anime Quiz
+CANAL = os.environ.get("YT_CANAL", "UCKMzK_QUegb78pY4qHF8Kdw")  # Anime Quiz
 ULTIMOS = 5
 SALIDA = os.path.join("estadisticas", "videos.json")
 

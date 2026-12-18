@@ -31,7 +31,7 @@ from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
 
-CANAL = os.environ.get("YT_CANAL", "PENDIENTE_ID_CANAL")  # Anime Quiz
+CANAL = os.environ.get("YT_CANAL", "UCKMzK_QUegb78pY4qHF8Kdw")  # Anime Quiz
 MAX_RESPUESTAS = int(os.environ.get("MAX_RESPUESTAS", "7"))
 CARPETA = "comentarios"
 P_PEND = os.path.join(CARPETA, "pendientes.json")

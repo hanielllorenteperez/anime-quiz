@@ -1,0 +1,58 @@
+# Cómo suena en la voz (el texto en pantalla NO cambia): como está escrito | como se dice
+One Piece|Uan Pis
+Dragon Ball|Drágon Bol
+Pokémon|Pokemón
+Death Note|Dez Nout
+Demon Slayer|Dímon Sleier
+Mugen Train|Mugen Trein
+Haikyuu|Jaikiú
+Jujutsu Kaisen|Yuyutsu Kaisen
+Fullmetal Alchemist|Fulmétal Alkemist
+Hunter x Hunter|Jánter ecs Jánter
+My Hero Academia|Mai Jíroo Academia
+Bleach|Blich
+Shin-chan|Shin chan
+Yu-Gi-Oh|Yu gui ó
+Digimon|Díyimon
+Fairy Tail|Feri Teil
+Spy x Family|Espái ecs Fámili
+One Punch Man|Uan Ponch Man
+Tokyo Ghoul|Tókio Gul
+Dr. Stone|Doctor Stoun
+Sakura Cazadora de Cartas|Sakura Cazadora de Cartas
+Sword Art Online|Sord Art Onlain
+Chihiro|Chijiro
+Chainsaw Man|Cheinsó Man
+Cowboy Bebop|Cauboi Bibop
+Neon Genesis Evangelion|Neon Yénesis Evangelion
+Steins;Gate|Stains Gueit
+Code Geass|Coud Guías
+Your Name|Yor Neim
+Gintama|Guintama
+Slam Dunk|Eslam Dank
+Studio Ghibli|Estudio Yibli
+Akira Toriyama|Akira Toriyama
+Sharingan|Sharingán
+Uchiha|Uchija
+saiyajin|sayayin
+Pikachu|Pikachú
+Luffy|Lufi
+Sanji|Sanyi
+Chopper|Chóper
+Ryuk|Riuk
+Tanjiro|Tanyiro
+Sasuke|Sasuké
+Anya|Ania
+Vegeta|Vegueta
+Denji|Denyi
+Sakuragi|Sakuragui
+Seiya|Séya
+Lelouch|Lelúsh
+Spike Spiegel|Espaik Espigel
+Gintoki|Guintoki
+Ginko|Guinko
+Ichigo|Ichigo
+Natsu|Natsu
+Edward Elric|Edguard Élric
+Elric|Élric
+Sailor Moon|Séilor Mun

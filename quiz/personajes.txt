@@ -1,0 +1,31 @@
+# emojis de la silueta (separados por espacio) | personaje | dificultad 1-5
+⚡ 🐭|Pikachu|1
+🐉 🥋 ⚡|Goku|1
+🏴‍☠️ 👒 🍖|Luffy|1
+🍥 🦊 🥷|Naruto|1
+🔔 🐱 🔵|Doraemon|1
+📓 🍎 😈|Ryuk|2
+🌳 🐻 ☔|Totoro|2
+🎋 🗡️ 🐗|Tanjiro|2
+👁️ ⚡ 🐍|Sasuke|2
+⚔️ 🌿 🍶|Zoro|2
+🚬 🦵 🍳|Sanji|2
+🦌 👃 🩺|Chopper|2
+🌙 👸 💫|Sailor Moon|2
+🥜 👧 🕵️|Anya|3
+🧑‍🦲 👊 🦸|Saitama|3
+🔥 🐉 🧚|Natsu|3
+🦾 ⚗️ 👦|Edward Elric|3
+🤖 💪 ⚽|Vegeta|3
+🍊 ⚔️ 👻|Ichigo|3
+🦸 💚 🐇|Deku|3
+🎣 💚 ⚡|Gon|3
+🪚 🩸 😈|Denji|3
+🧑‍🦰 🏀 🔥|Hanamichi Sakuragi|4
+🥷 🍃 📚|Kakashi|4
+🦊 🔥 🥷|Kurama|4
+🐉 ⛓️ 🛡️|Seiya|4
+♟️ 👑 🔴|Lelouch|4
+🚀 🕶️ 🐕|Spike Spiegel|4
+🧑‍🦳 🪵 🍓|Gintoki|5
+🐛 🌿 🍃|Ginko|5

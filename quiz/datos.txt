@@ -1,0 +1,28 @@
+# Dato curioso (se oye y se lee tras la respuesta): nombre exacto | dato
+One Piece|One Piece es uno de los mangas más vendidos de la historia.
+Naruto|Naruto se publicó como manga durante unos quince años.
+Dragon Ball|Su autor, Akira Toriyama, se inspiró en el clásico Viaje al Oeste.
+Pokémon|Pokémon empezó como videojuego en Japón en el año 1996.
+Sailor Moon|Sailor Moon popularizó a las guerreras mágicas en los años noventa.
+Death Note|El manga de Death Note lo dibujó Takeshi Obata.
+Demon Slayer|La película Mugen Train llegó a ser la más taquillera de Japón.
+Ataque a los Titanes|El manga terminó en 2021, después de doce años.
+Haikyuu|Haikyuu trata de voleibol, un deporte muy popular en los institutos de Japón.
+Doraemon|Doraemon es un gato robot que viaja desde el siglo veintidós.
+Shin-chan|Shin-chan tiene cinco años en la historia.
+Mi vecino Totoro|Totoro es la mascota del Studio Ghibli.
+El viaje de Chihiro|Ganó el Óscar a la mejor película de animación en 2003.
+Neon Genesis Evangelion|Evangelion se estrenó en televisión en 1995.
+Fullmetal Alchemist|Los hermanos Elric buscan recuperar sus cuerpos con la alquimia.
+Cowboy Bebop|Cowboy Bebop mezcla ciencia ficción con música de jazz.
+Pikachu|Pikachu es el Pokémon más famoso y la mascota de la franquicia.
+Goku|Goku es un saiyajin que llegó a la Tierra siendo un bebé.
+Luffy|Luffy se comió una fruta del diablo que le hizo de goma.
+Naruto|Naruto se publicó como manga durante unos quince años.
+Doraemon|Doraemon es un gato robot que viaja desde el siglo veintidós.
+Totoro|Totoro es la mascota del Studio Ghibli.
+Sasuke|Sasuke pertenece al clan Uchiha, famoso por su Sharingan.
+Zoro|Zoro lucha usando tres espadas a la vez.
+Chopper|Chopper es el médico de los Sombrero de Paja.
+Vegeta|Vegeta es el príncipe de los saiyajin.
+Saitama|Saitama derrota a casi todos sus enemigos de un solo puñetazo.

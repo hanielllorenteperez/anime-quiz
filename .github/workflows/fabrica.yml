@@ -1,0 +1,142 @@
+# Fábrica del canal «Anime Quiz»: cada día elige 6 Shorts nuevos (6 retos de anime, de fácil a imposible),
+# hace las voces, los monta y los sube a YouTube programados a horas fijas (quiz/config.json).
+# La tarea diaria NO hace nada mientras quiz/config.json tenga "activa": false.
+name: Fabrica Anime Quiz
+
+on:
+  schedule:
+    # GitHub a veces se salta horas programadas (pasó el 09/12): se dan 4 oportunidades al día y,
+    # si ese día (UTC) ya se hizo la tanda, las siguientes no hacen nada.
+    - cron: "50 9 * * *"   # después de que YouTube renueve el cupo diario
+    - cron: "20 12 * * *"
+    - cron: "15 16 * * *"
+    - cron: "55 20 * * *"
+  push:
+    paths:
+      - "quiz/probar.json"   # cambiar este archivo = lanzar una prueba (cuántos y cómo subir, dentro)
+  workflow_dispatch:
+    inputs:
+      cuantos:
+        description: "Cuántos Shorts hacer"
+        default: "1"
+      subir:
+        description: "no = solo montar (descargar en Artifacts) · privado · programado"
+        type: choice
+        options: ["no", "privado", "programado"]
+        default: "no"
+
+permissions:
+  contents: write   # para guardar la libreta (quiz/estado-bot.json y ESTADO-BOT.md)
+
+concurrency:
+  group: fabrica-quiz
+  cancel-in-progress: false
+
+jobs:
+  fabricar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Qué toca hacer
+        id: plan
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            ACTIVA=$(python3 -c "import json;print(json.load(open('quiz/config.json'))['activa'])")
+            if [ "$ACTIVA" != "True" ]; then echo "La fábrica está apagada (quiz/config.json: activa=false)."; echo "cuantos=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+            HECHOS=$(python3 -c "import json,datetime;h=datetime.datetime.utcnow().strftime('%Y-%m-%d');e=json.load(open('quiz/estado-bot.json'));print(sum(1 for s in e.get('shorts',[]) if str(s.get('fecha','')).startswith(h) and str(s.get('modo','')).startswith('programado')))")
+            POR_DIA=$(python3 -c "import json;print(json.load(open('quiz/config.json'))['por_dia'])")
+            if [ "$HECHOS" -ge "$POR_DIA" ]; then echo "La tanda de hoy ya está hecha ($HECHOS Shorts)."; echo "cuantos=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+            echo "cuantos=$((POR_DIA - HECHOS))" >> "$GITHUB_OUTPUT"
+            echo "subir=$(python3 -c "import json;print(json.load(open('quiz/config.json'))['modo'])")" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            echo "cuantos=$(python3 -c "import json;print(json.load(open('quiz/probar.json'))['cuantos'])")" >> "$GITHUB_OUTPUT"
+            echo "subir=$(python3 -c "import json;print(json.load(open('quiz/probar.json'))['subir'])")" >> "$GITHUB_OUTPUT"
+          else
+            echo "cuantos=${{ github.event.inputs.cuantos }}" >> "$GITHUB_OUTPUT"
+            echo "subir=${{ github.event.inputs.subir }}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-node@v4
+        if: steps.plan.outputs.cuantos != '0'
+        with:
+          node-version: 20
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        if: steps.plan.outputs.cuantos != '0'
+        with:
+          python-version: "3.12"
+
+      - name: Instalar programas
+        if: steps.plan.outputs.cuantos != '0'
+        run: |
+          pip install -q edge-tts av numpy google-api-python-client google-auth
+          npm ci --no-audit --no-fund
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji
+
+      - name: Elegir rondas
+        id: elegir
+        if: steps.plan.outputs.cuantos != '0'
+        run: |
+          python quiz/fabrica_quiz.py preparar ${{ steps.plan.outputs.cuantos }} | tee elegir.log
+          echo "lista=$(grep '^LISTA=' elegir.log | cut -d= -f2)" >> "$GITHUB_OUTPUT"
+
+      - name: Voces y montaje
+        if: steps.plan.outputs.cuantos != '0'
+        run: |
+          mkdir -p salida
+          for N in ${{ steps.elegir.outputs.lista }}; do
+            echo "::group::$N"
+            if python quiz_voz.py "quiz/hoy/$N.json" && \
+               npx remotion render src/index.tsx Emojis "salida/$N.mp4" --props="public/voz/$N/props.json" --concurrency=100% --log=warn; then
+              ls -la "salida/$N.mp4"
+            else
+              echo "::warning::Falló el montaje de $N"
+            fi
+            echo "::endgroup::"
+          done
+
+      - name: Guardar vídeos para descargar (5 días)
+        if: steps.plan.outputs.cuantos != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: shorts
+          path: salida/*.mp4
+          retention-days: 5
+
+      - name: Subir a YouTube
+        if: steps.plan.outputs.cuantos != '0' && steps.plan.outputs.subir != 'no'
+        run: |
+          if [ -z "$YT_REFRESH_TOKEN" ]; then echo "::warning::Faltan los secretos YT_* en GitHub: no se sube."; exit 0; fi
+          for N in ${{ steps.elegir.outputs.lista }}; do
+            [ -f "salida/$N.mp4" ] || continue
+            set +e
+            python quiz/subir_quiz.py "quiz/hoy/$N.json" "salida/$N.mp4" "${{ steps.plan.outputs.subir }}"
+            R=$?
+            set -e
+            if [ $R = 3 ]; then echo "::warning::Cupo de YouTube agotado: el resto no se sube hoy."; break; fi
+            [ $R = 0 ] || echo "::warning::No se pudo subir $N"
+          done
+
+      - name: Guardar la libreta
+        if: always() && steps.plan.outputs.cuantos != '0'
+        run: |
+          git config user.name "fabrica-bot"
+          git config user.email "fabrica-bot@users.noreply.github.com"
+          RUN="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          HECHOS=$(ls salida/*.mp4 2>/dev/null | wc -l)
+          echo "" >> ESTADO-BOT.md
+          echo "### $(date -u '+%Y-%m-%d %H:%M') UTC · pedidos ${{ steps.plan.outputs.cuantos }} · montados $HECHOS · subida: ${{ steps.plan.outputs.subir }} · [run]($RUN)" >> ESTADO-BOT.md
+          [ -f salida/subidos.txt ] && cat salida/subidos.txt >> ESTADO-BOT.md || echo "- (nada subido)" >> ESTADO-BOT.md
+          git add ESTADO-BOT.md; [ -f quiz/estado-bot.json ] && git add quiz/estado-bot.json || true
+          if git diff --cached --quiet; then echo "Libreta sin cambios."; exit 0; fi
+          git commit -q -m "Libreta del bot del quiz"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          echo "::warning::No se pudo guardar la libreta"

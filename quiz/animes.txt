@@ -1,0 +1,41 @@
+# emojis (separados por espacio) | anime | dificultad 1-5
+🏴‍☠️ 👒 🍖|One Piece|1
+🍥 🦊 🥷|Naruto|1
+🐉 🔮 💪|Dragon Ball|1
+⚡ 🐭 🔴|Pokémon|1
+🌙 👸 ⭐|Sailor Moon|1
+💀 📓 🍎|Death Note|1
+🗡️ 👹 🎋|Demon Slayer|1
+🧱 👹 🗡️|Ataque a los Titanes|1
+🏐 🌞 🏫|Haikyuu|2
+👁️ 👹 🫲|Jujutsu Kaisen|2
+🦾 ⚗️ 🔥|Fullmetal Alchemist|2
+🎣 🃏 🌍|Hunter x Hunter|2
+🦸 💚 🏫|My Hero Academia|2
+⚔️ 👻 🍊|Bleach|2
+🤖 🔵 🚪|Doraemon|2
+🍑 🖍️ 👦|Shin-chan|2
+🃏 🐉 ⛓️|Yu-Gi-Oh|2
+🦖 📟 🌐|Digimon|2
+♈ 🛡️ 🔥|Los Caballeros del Zodiaco|2
+🧚 🔥 🐱|Fairy Tail|3
+🕵️ 🥜 🐶|Spy x Family|3
+👊 🧑‍🦲 🦸|One Punch Man|3
+🎭 👁️ ☕|Tokyo Ghoul|3
+🪨 🧪 🌱|Dr. Stone|3
+🌸 🔑 🃏|Sakura Cazadora de Cartas|3
+🎮 ⚔️ 🕹️|Sword Art Online|3
+🌧️ 🚌 🌳|Mi vecino Totoro|3
+👧 🐷 🛁|El viaje de Chihiro|3
+🪚 😈 🐕|Chainsaw Man|3
+🚀 🐕 🎷|Cowboy Bebop|4
+🤖 👦 🟣|Neon Genesis Evangelion|4
+⏳ 📱 🧪|Steins;Gate|4
+♟️ 👑 👁️|Code Geass|4
+☄️ 🔄 🏔️|Your Name|4
+🪓 ⚔️ 🌊|Vinland Saga|4
+🗡️ ⛓️ 🖤|Berserk|4
+🐛 🌿 🍃|Mushishi|5
+🪵 🍓 ⚔️|Gintama|5
+🏀 🔥 🧑‍🦰|Slam Dunk|4
+🥊 🌅 🧑|Ippo|5

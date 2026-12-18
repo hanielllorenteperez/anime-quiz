@@ -1,0 +1,50 @@
+# ESTADÍSTICAS (cada 3 horas): suscriptores, vistas, likes y comentarios del canal y de cada Short
+# → estadisticas/videos.json, que Hiam enseña en Agentes › Anime Quiz
+name: Estadisticas quiz
+
+# (11/12) Reescrito para que GitHub registre de nuevo las horas.
+on:
+  schedule:
+    - cron: "40 */3 * * *"
+    - cron: "10 1-23/3 * * *"   # respaldo: GitHub a veces se salta horas
+  push:
+    paths:
+      - "quiz/estadisticas.py"
+      - ".github/workflows/estadisticas.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: estadisticas-quiz
+  cancel-in-progress: true
+
+jobs:
+  estadisticas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q google-api-python-client google-auth
+
+      - name: Leer las cifras de YouTube
+        run: python quiz/estadisticas.py
+
+      - name: Guardar
+        run: |
+          git config user.name "fabrica-bot"
+          git config user.email "fabrica-bot@users.noreply.github.com"
+          [ -d estadisticas ] || { echo "Sin cifras todavía."; exit 0; }
+          git add estadisticas/
+          if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
+          git commit -q -m "Estadísticas del canal"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          echo "::warning::No se pudo guardar"

@@ -1,0 +1,11 @@
+node_modules
+.cache/
+.remotion/
+salida/
+*.log
+__pycache__/
+.env
+public/voz/
+quiz/hoy/
+client_secret*.json
+permiso*.json

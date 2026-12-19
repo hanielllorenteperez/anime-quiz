@@ -16,9 +16,9 @@ const NIVELES = ["FÁCIL", "FÁCIL+", "MEDIO", "DIFÍCIL", "EXPERTO", "IMPOSIBLE
 const COLOR = ["#22c55e", "#14b8a6", "#f59e0b", "#f97316", "#ef4444", "#a21caf"];
 const FONDO = [["#7c3aed", "#2e1065"], ["#db2777", "#500724"], ["#2563eb", "#0b1f5c"], ["#ea580c", "#5a1c05"], ["#dc2626", "#4c0519"], ["#9b1fc4", "#1e0536"]];
 
-type Ronda = { emojis: string[]; opciones: string[]; correcta: number; dato?: string };
+type Ronda = { pista?: string; emojis: string[]; opciones: string[]; correcta: number; dato?: string };
 type Datos = {
-  receta: { tema: string; musica: string; rondas: Ronda[]; formato?: string; sombra?: boolean; gancho?: string; estilo?: number; vol?: number };
+  receta: { tema: string; musica: string; rondas: Ronda[]; formato?: string; sombra?: boolean; tema_visible?: string; gancho?: string; estilo?: number; vol?: number };
   carpeta: string; intro: number; outro: number; rondas: { q: number; a: number; d?: number }[];
 };
 
@@ -82,8 +82,8 @@ const Fondo: React.FC<{ n: number; emojis: string[]; estilo?: number }> = ({ n, 
 
 const Logo: React.FC<{ t?: number }> = ({ t = 1 }) => (
   <div style={{ display: "flex", alignItems: "center", gap: 12 * t, background: "#fff", padding: `${8 * t}px ${28 * t}px ${8 * t}px ${18 * t}px`, borderRadius: 999, border: `${6 * t}px solid ${TINTA}`, boxShadow: `0 ${7 * t}px 0 ${TINTA}` }}>
-    <Emo e="🤔" size={46 * t} />
-    <Texto size={44 * t} color={TINTA}>EMOJI <span style={{ color: "#7c3aed" }}>QUIZ</span></Texto>
+    <Emo e="🍥" size={46 * t} />
+    <Texto size={44 * t} color={TINTA}>ANIME <span style={{ color: "#e11d48" }}>QUIZ</span></Texto>
   </div>
 );
 
@@ -166,9 +166,9 @@ const RondaV: React.FC<{ d: Datos; i: number; t: T }> = ({ d, i, t }) => {
     <AbsoluteFill>
       <Fondo n={i} emojis={r.emojis} estilo={d.receta.estilo} />
       <Barra i={i} total={d.receta.rondas.length} f={f} />
-      <Texto size={58} borde={7} style={{ position: "absolute", top: 262, width: 1080 }}>{d.receta.sombra ? "¿QUIÉN ES?" : "¿QUÉ ANIME ES?"}</Texto>
+      <Texto size={58} borde={7} style={{ position: "absolute", top: 262, width: 1080 }}>{r.pista ? "¿QUÉ SERÁ?" : d.receta.sombra ? "¿QUIÉN ES?" : "¿QUÉ ANIME ES?"}</Texto>
       <div style={{ position: "absolute", left: 50, top: 370, width: 980, height: 490, borderRadius: 48, background: "linear-gradient(180deg,#fff,#eef2ff)", border: `9px solid ${TINTA}`, boxShadow: `0 14px 0 ${TINTA}`, display: "flex", alignItems: "center", justifyContent: "center", gap: 30, transform: `scale(${0.6 + 0.4 * panel})` }}>
-        {r.emojis.map((e, k) => {
+        {r.pista ? <div style={{ padding: "0 50px", textAlign: "center", fontFamily: "Fredoka, sans-serif", fontWeight: 700, fontSize: r.pista.length > 70 ? 62 : 74, lineHeight: 1.18, color: TINTA, transform: `scale(${spring({ frame: f - 3, fps: FPS, config: { damping: 10 } })})` }}>🔎 {r.pista}</div> : r.emojis.map((e, k) => {
           const p = spring({ frame: f - 3 - k * 6, fps: FPS, config: { damping: 8 } });
           return <Emo key={k} e={e} size={tam} style={{ transform: `scale(${p}) translateY(${Math.sin(f / 9 + k * 2) * 14}px) rotate(${Math.sin(f / 14 + k) * 5}deg)`, filter: d.receta.sombra && !rev ? "brightness(0)" : undefined }} />;
         })}
@@ -218,8 +218,8 @@ const Inicio: React.FC<{ d: Datos }> = ({ d }) => {
       <Fondo n={0} emojis={todos} estilo={d.receta.estilo} />
       <div style={{ position: "absolute", top: 150, width: 1080, display: "flex", justifyContent: "center", transform: `scale(${spring({ frame: f, fps: FPS, config: { damping: 10 } })})` }}><Logo t={1.5} /></div>
       <div style={{ position: "absolute", top: 380, width: 1080 }}>
-        <Texto size={110} borde={10}>ADIVINA EL<br />{d.receta.tema.toUpperCase()}</Texto>
-        <Texto size={62} borde={6} color="#ffd23f" style={{ marginTop: 20 }}>{d.receta.sombra ? "por su silueta" : "solo con emojis"}</Texto>
+        <Texto size={110} borde={10}>ADIVINA EL<br />{(d.receta.tema_visible || d.receta.tema).toUpperCase()}</Texto>
+        <Texto size={62} borde={6} color="#ffd23f" style={{ marginTop: 20 }}>{d.receta.tema === "pista" ? "con una pista" : d.receta.sombra ? "por su silueta" : "solo con emojis"}</Texto>
       </div>
       <div style={{ position: "absolute", top: 830, width: 1080, display: "flex", justifyContent: "center", gap: 30 }}>
         {d.receta.rondas[0].emojis.map((e, k) => <Emo key={k} e={e} size={260} style={{ filter: d.receta.sombra ? "brightness(0)" : undefined, transform: `scale(${spring({ frame: f - 2 - k * 5, fps: FPS, config: { damping: 8 } })}) rotate(${Math.sin(f / 8 + k) * 8}deg)` }} />)}

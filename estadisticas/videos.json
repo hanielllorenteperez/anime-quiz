@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-19T09:58:17Z",
+ "leido": "2026-12-19T15:09:04Z",
  "canal": {
   "nombre": "Anime Quiz",
   "suscriptores": 0,
   "suscriptores_ocultos": false,
-  "vistas": 0,
-  "videos": 1
+  "vistas": 279,
+  "videos": 2
  },
  "videos": {
   "12OwoyFwF6E": {
@@ -19,14 +19,14 @@
   "XmVmHH65m4M": {
    "titulo": "Adivina el personaje por su silueta 👤 ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 279,
+   "vistas": 280,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "juBQ6DpsqYQ": {
    "titulo": "¿Te atreves sin opciones? 🌿🧪👸 🍥 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,

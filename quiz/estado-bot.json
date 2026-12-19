@@ -1,12 +1,48 @@
 {
  "ciclo": 1,
  "usadas": [
+  "anime:Ataque a los Titanes",
+  "anime:Blue Lock",
+  "anime:Chainsaw Man",
+  "anime:Cyberpunk Edgerunners",
+  "anime:Death Note",
+  "anime:Death Parade",
   "anime:Demon Slayer",
+  "anime:Dragon Ball",
+  "anime:Dragon Ball Z",
+  "anime:Ghost in the Shell",
   "anime:Gintama",
+  "anime:Haikyuu",
+  "anime:Laputa",
+  "anime:Los diarios de la boticaria",
+  "anime:Marco",
+  "anime:Mashle",
   "anime:My Hero Academia",
   "anime:Naruto",
   "anime:One Punch Man",
-  "anime:Steins;Gate"
+  "anime:Pokémon",
+  "anime:Ponyo",
+  "anime:Sailor Moon",
+  "anime:Steins;Gate",
+  "anime:Supercampeones",
+  "personaje:Ash",
+  "personaje:Bakugo",
+  "personaje:Charizard",
+  "personaje:Doflamingo",
+  "personaje:Doraemon",
+  "personaje:Edward Elric",
+  "personaje:Gaara",
+  "personaje:Goku",
+  "personaje:Naruto",
+  "personaje:Naruto Uzumaki",
+  "personaje:Oliver Atom",
+  "personaje:Ryuk",
+  "personaje:Shanks",
+  "personaje:Shin-chan",
+  "personaje:Todoroki",
+  "personaje:Trunks",
+  "personaje:Vash",
+  "personaje:Zoro"
  ],
  "shorts": [
   {
@@ -25,6 +61,108 @@
    "url": "https://youtube.com/shorts/12OwoyFwF6E",
    "modo": "privado",
    "publica": null
+  },
+  {
+   "nombre": "e20261219-0002-1",
+   "fecha": "2026-12-19T00:16:24.000Z",
+   "tema": "personaje",
+   "palabras": [
+    "Naruto Uzumaki",
+    "Shin-chan",
+    "Charizard",
+    "Oliver Atom",
+    "Trunks",
+    "Shanks"
+   ],
+   "titulo": "Adivina el personaje por su silueta 👤 ¿Llegas a la 6? #shorts",
+   "url": "https://youtube.com/shorts/XmVmHH65m4M",
+   "modo": "programado",
+   "publica": "2026-12-19T01:30:00.000Z"
+  },
+  {
+   "nombre": "e20261219-0002-2",
+   "fecha": "2026-12-19T00:16:27.000Z",
+   "tema": "anime",
+   "palabras": [
+    "Dragon Ball Z",
+    "Pokémon",
+    "Haikyuu",
+    "Chainsaw Man",
+    "Mashle",
+    "Los diarios de la boticaria"
+   ],
+   "titulo": "¿Te atreves sin opciones? 🌿🧪👸 🍥 #shorts",
+   "url": "https://youtube.com/shorts/juBQ6DpsqYQ",
+   "modo": "programado",
+   "publica": "2026-12-19T13:00:00.000Z"
+  },
+  {
+   "nombre": "e20261219-0002-3",
+   "fecha": "2026-12-19T00:16:30.000Z",
+   "tema": "personaje",
+   "palabras": [
+    "Doraemon",
+    "Ash",
+    "Zoro",
+    "Edward Elric",
+    "Todoroki",
+    "Doflamingo"
+   ],
+   "titulo": "🔥❄️🧊 Esta es de nivel experto 👤 #shorts",
+   "url": "https://youtube.com/shorts/Xbqm7wZ2owk",
+   "modo": "programado",
+   "publica": "2026-12-19T15:30:00.000Z"
+  },
+  {
+   "nombre": "e20261219-0002-4",
+   "fecha": "2026-12-19T00:16:33.000Z",
+   "tema": "anime",
+   "palabras": [
+    "Sailor Moon",
+    "Death Note",
+    "Supercampeones",
+    "Marco",
+    "Laputa",
+    "Death Parade"
+   ],
+   "titulo": "¿Reconoces el anime en ⚽🇯🇵🧢? 🍥 #shorts",
+   "url": "https://youtube.com/shorts/ukOgWxbALA0",
+   "modo": "programado",
+   "publica": "2026-12-19T18:00:00.000Z"
+  },
+  {
+   "nombre": "e20261219-0002-5",
+   "fecha": "2026-12-19T00:16:35.000Z",
+   "tema": "personaje",
+   "palabras": [
+    "Naruto",
+    "Goku",
+    "Ryuk",
+    "Bakugo",
+    "Vash",
+    "Gaara"
+   ],
+   "titulo": "Modo difícil 👤: adivina el personaje sin ayuda #shorts",
+   "url": "https://youtube.com/shorts/RSs3jeeluqU",
+   "modo": "programado",
+   "publica": "2026-12-19T20:30:00.000Z"
+  },
+  {
+   "nombre": "e20261219-0002-6",
+   "fecha": "2026-12-19T00:16:39.000Z",
+   "tema": "anime",
+   "palabras": [
+    "Dragon Ball",
+    "Ataque a los Titanes",
+    "Ponyo",
+    "Blue Lock",
+    "Cyberpunk Edgerunners",
+    "Ghost in the Shell"
+   ],
+   "titulo": "¿Reconoces el anime en 🐟🌊👦? 🍥 #shorts",
+   "url": "https://youtube.com/shorts/H0sb4T4HixU",
+   "modo": "programado",
+   "publica": "2026-12-19T23:00:00.000Z"
   }
  ]
 }

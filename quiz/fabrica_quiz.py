@@ -22,6 +22,12 @@ MUSICAS = [
     ("gracia--mischief-maker.mp3", "Mischief Maker", 0.5),
     ("sneaky-snitch.mp3", "Sneaky Snitch", 0.88),
     ("investigations.mp3", "Investigations", 1.14),
+    ("fluffing-a-duck.mp3", "Fluffing a Duck", 0.75),
+    ("carefree.mp3", "Carefree", 1.2),
+    ("jaunty-gumption.mp3", "Jaunty Gumption", 0.45),
+    ("run-amok.mp3", "Run Amok", 0.68),
+    ("scheming-weasel.mp3", "Scheming Weasel (faster)", 1.5),
+    ("quirky-dog.mp3", "Quirky Dog", 0.4),
 ]
 DATOS = dict(l.strip().split("|", 1) for l in (AQUI / "datos.txt").read_text(encoding="utf-8").splitlines()
              if "|" in l and not l.startswith("#"))

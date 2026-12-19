@@ -155,3 +155,130 @@ Shanks|Shanks
 Trafalgar Law|Trafalgar Lo
 Doflamingo|Doflamingo
 Shin-chan|Shin chan
+Dragon Ball Super|Drágon Bol Súper
+Dragon Ball GT|Drágon Bol Yi Ti
+Bleach: Thousand-Year Blood War|Blich
+Hell's Paradise|Jels Páradais
+Kaiju No. 8|Káiyu Número Ocho
+Sakamoto Days|Sakamoto Deis
+Soul Eater|Soul Íter
+D.Gray-man|Di Grei man
+Baki|Baki
+Kengan Ashura|Kengan Ashura
+Yu Yu Hakusho|Yu Yu Hakusho
+Black Lagoon|Blac Lagún
+Trigun|Traigan
+Samurai Champloo|Samurái Champlú
+Magi|Magui
+Noragami|Noragami
+Blue Exorcist|Blu Exorsist
+Akame ga Kill|Akame ga Kil
+Inazuma Eleven|Inazuma Eleven
+Yowamushi Pedal|Yowamushi Pedal
+Free!|Fri
+Ace of Diamond|Eis of Daimond
+Horimiya|Horimiya
+Kimi ni Todoke|Kimi ni Todoke
+Nana|Nana
+Ouran High School Host Club|Uran Jai Escul Jost Club
+K-On!|Ke On
+Spice and Wolf|Spais and Wulf
+Chobits|Chobits
+Haruhi Suzumiya|Haruji Suzumiya
+Hyouka|Hioka
+Angel Beats|Éinyel Bits
+Anohana|Anojana
+My Dress-Up Darling|Mai Dres Ap Darlin
+Mushoku Tensei|Mushoku Tensei
+Slime|Eslaim
+No Game No Life|No Gueim No Laif
+Delicious in Dungeon|Delishius in Dónyon
+Record of Ragnarok|Récord of Ragnarok
+Goblin Slayer|Góblin Sleiyer
+Fate/stay night|Feit Stei Nait
+Little Witch Academia|Litel Wich Academia
+Psycho-Pass|Saico Pas
+Gurren Lagann|Guren Lagan
+Macross|Macros
+Darling in the Franxx|Darlin in de Franks
+Dr. Slump|Doctor Eslamp
+Astroboy|Astrobói
+Monster|Mónster
+Another|Anáder
+Higurashi|Higurashi
+Mirai Nikki|Mirai Niki
+Erased|Ireist
+Death Parade|Dez Pareid
+Zom 100|Zom cien
+Saiki K|Saiki Ka
+Cells at Work!|Selz at Uerk
+Grand Blue|Gran Blu
+Zatch Bell|Zach Bel
+Nausicaä|Nausicá
+Laputa|Laputa
+Porco Rosso|Porco Roso
+Arrietty|Arrieti
+Mashle|Mashle
+Tower of God|Táuer of God
+Eminence in Shadow|Éminens in Shadou
+Naruto Uzumaki|Naruto Uzumaki
+Pikachu|Pikachú
+Doraemon|Doraemon
+Luffy|Lufi
+Goku|Goku
+Charmander|Charmander
+Bulbasaur|Bulbasaur
+Squirtle|Esquertol
+Sailor Moon|Séilor Mun
+Sakura Haruno|Sakura Haruno
+Hanamichi Sakuragi|Hanamichi Sakuragi
+Tanjiro|Tanyiro
+Gohan|Gohan
+Vegeta|Vegueta
+Kakashi|Kakashi
+Sanji|Sanyi
+Zoro|Zoro
+Ichigo Kurosaki|Ichigo Kurosaki
+Natsu|Natsu
+Erza|Erza
+Sasuke|Sasuke
+Sasuke Uchiha|Sasuke Uchija
+Saitama|Saitama
+Deku|Deku
+Edward Elric|Édward Élric
+Oliver Atom|Óliver Atom
+Hinata Shoyo|Jinata Shoyo
+Minato|Minato
+Madara|Madara
+Alucard|Alucard
+Ryuk|Riuk
+Eren Jaeger|Eren Yeger
+Senku|Senku
+Okabe|Okabe
+Spike Spiegel|Espaic Espigel
+Ginko|Guinko
+Luna|Luna
+Kurama|Kurama
+Vash|Vash
+Hinata Hyuga|Jinata Hiuga
+Guts|Gats
+Griffith|Grifit
+Pennywise|Peniuais
+Kiki|Kiki
+Baron|Barón
+San|San
+Howl|Jaul
+Chihiro|Chijiro
+Totoro|Totoro
+Yuno|Yuno
+Boruto Uzumaki|Boruto Uzumaki
+Kaneda|Kaneda
+Motoko Kusanagi|Motoko Kusanagi
+Violet|Váiolet
+Koro-sensei|Koro sensei
+Muzan|Muzan
+Rengoku|Rengoku
+Shinobu|Shinobu
+Muichiro|Muichiro
+Kame Sennin|Kame Sennin
+Capitán Harlock|Capitán Járlock

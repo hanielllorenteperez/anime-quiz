@@ -48,26 +48,29 @@ PREGUNTAS = [["Esta es fácil."], ["¿Y esta?", "Otra sencilla."], ["Nivel medio
              ["Ahora se pone difícil.", "Piénsalo bien."], ["Solo para expertos.", "¿Te la sabes?"], ["¡La imposible!"]]
 
 
-def esconder(dato, nombre):
-    """Pista: el dato curioso con el nombre tapado. None si queda alguna palabra del nombre (se regalaría)."""
-    claves = [nombre] + [w for w in re.split(r"[\s:/'-]+", nombre) if len(w) >= 4]
-    txt = dato
-    for k in sorted(set(claves), key=len, reverse=True):
-        txt = re.sub(re.escape(k), "X", txt, flags=re.I)
-    if any(w.lower() in txt.lower() for w in claves if len(w) >= 4) or "X" not in txt:
+def esconder(dato, nombre, tipo="anime"):
+    """Pista: el dato curioso empezando por «Este anime…» / «Este personaje…» en vez del nombre.
+    None si el dato no empieza por el nombre o si queda alguna palabra del nombre (se regalaría)."""
+    if not dato.lower().startswith(nombre.lower()):
         return None
-    return txt
+    resto = dato[len(nombre):]
+    claves = [nombre] + [w for w in re.split(r"[\s:/'-]+", nombre) if len(w) >= 4]
+    if any(w.lower() in resto.lower() for w in claves):
+        return None
+    return f"Este {tipo}" + resto
 
 
 def cargar(tema):
     cosas = []
     if tema == "pista":   # animes y personajes que tienen dato curioso con el que se puede dar una pista
-        for fich, tipo in (("animes.txt", "anime"), ("personajes.txt", "personaje")):
+        vistos = set()
+        for fich, tipo in (("personajes.txt", "personaje"), ("animes.txt", "anime")):
             for linea in (AQUI / fich).read_text(encoding="utf-8").splitlines():
                 if linea.count("|") == 2 and not linea.startswith("#"):
                     e, r, d = (x.strip() for x in linea.split("|"))
-                    p = esconder(DATOS.get(r, ""), r) if DATOS.get(r) else None
-                    if p:
+                    p = esconder(DATOS.get(r, ""), r, tipo) if DATOS.get(r) else None
+                    if p and r not in vistos:
+                        vistos.add(r)
                         cosas.append({"emojis": ["❓"], "nombre": r, "dif": int(d), "pista": p, "tipo": tipo})
         return cosas
     for linea in (AQUI / TEMAS[tema]).read_text(encoding="utf-8").splitlines():
@@ -116,7 +119,7 @@ def receta(tema, elegidos, cosas, rnd, previos, n):
         ops = falsas + [c["nombre"]]
         rnd.shuffle(ops)
         rondas.append({"emojis": c["emojis"], "opciones": ops, "correcta": ops.index(c["nombre"]), "pais": c["nombre"], "dato": DATOS.get(c["nombre"], ""),
-                       "pregunta": rnd.choice(PREGUNTAS[i]) if tema != "pista" else "Pista: " + c["pista"].replace("X", "equis"), "respuesta": f"¡{c['nombre']}!", "respuesta_voz": f"¡{suena(c['nombre'])}!", "dato_voz": suena(DATOS.get(c["nombre"], ""))})
+                       "pregunta": rnd.choice(PREGUNTAS[i]) if tema != "pista" else "Pista: " + suena(c["pista"]), "respuesta": f"¡{c['nombre']}!", "respuesta_voz": f"¡{suena(c['nombre'])}!", "dato_voz": suena(DATOS.get(c["nombre"], ""))})
     art = {"anime": "el anime", "personaje": "el personaje", "pista": "el anime o personaje"}[tema]
     plural = {"anime": "animes", "personaje": "personajes", "pista": "animes y personajes"}[tema]
     escondidas = "escondidos"

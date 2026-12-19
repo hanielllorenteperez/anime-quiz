@@ -286,3 +286,14 @@ Muzan|Muzan es el líder de los demonios en Demon Slayer.
 Rengoku|Rengoku es el pilar de la llama.
 Shinobu|Shinobu es la pilar de los insectos.
 Muichiro|Muichiro es el pilar de la niebla.
+Hamtaro|Hamtaro es un hámster que vive con una niña y se reúne con sus amigos.
+Tsubasa|Tsubasa es el protagonista de Supercampeones y sueña con ganar el Mundial.
+Ryoma|Ryoma es un prodigio del tenis en El príncipe del tenis.
+Taiga Kagami|Kagami es un jugador de baloncesto que salta muy alto.
+Sung Jinwoo|Sung Jinwoo es el protagonista de Solo Leveling.
+Rei Ayanami|Rei Ayanami es una piloto callada de Neon Genesis Evangelion.
+Shinji Ikari|Shinji es el piloto de Evangelion que no quiere subir al robot.
+Asuka|Asuka es la piloto pelirroja de Evangelion.
+Bocchi|Bocchi es una guitarrista tan tímida que se esconde en cajas.
+Ranma|Ranma se transforma en chica con agua fría.
+Jiji|Jiji es el gato negro y bromista de la bruja Kiki.

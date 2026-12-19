@@ -1,284 +1,283 @@
 # Cómo suena en la voz (el texto en pantalla NO cambia): como está escrito | como se dice
-One Piece|Uan Pis
-Dragon Ball|Drágon Bol
-Pokémon|Pokemón
-Death Note|Dez Nout
-Demon Slayer|Dímon Sleier
-Mugen Train|Mugen Trein
-Haikyuu|Jaikiú
-Jujutsu Kaisen|Yuyutsu Kaisen
-Fullmetal Alchemist|Fulmétal Alkemist
-Hunter x Hunter|Jánter ecs Jánter
-My Hero Academia|Mai Jíroo Academia
-Bleach|Blich
-Shin-chan|Shin chan
-Yu-Gi-Oh|Yu gui ó
-Digimon|Díyimon
-Fairy Tail|Feri Teil
-Spy x Family|Espái ecs Fámili
-One Punch Man|Uan Ponch Man
-Tokyo Ghoul|Tókio Gul
-Dr. Stone|Doctor Stoun
-Sakura Cazadora de Cartas|Sakura Cazadora de Cartas
-Sword Art Online|Sord Art Onlain
-Chihiro|Chijiro
-Chainsaw Man|Cheinsó Man
-Cowboy Bebop|Cauboi Bibop
-Neon Genesis Evangelion|Neon Yénesis Evangelion
-Steins;Gate|Stains Gueit
-Code Geass|Coud Guías
-Your Name|Yor Neim
-Gintama|Guintama
-Slam Dunk|Eslam Dank
-Studio Ghibli|Estudio Yibli
-Akira Toriyama|Akira Toriyama
-Sharingan|Sharingán
-Uchiha|Uchija
-saiyajin|sayayin
-Pikachu|Pikachú
-Luffy|Lufi
-Sanji|Sanyi
-Chopper|Chóper
-Ryuk|Riuk
-Tanjiro|Tanyiro
-Sasuke|Sasuké
-Anya|Ania
-Vegeta|Vegueta
-Denji|Denyi
-Sakuragi|Sakuragui
-Seiya|Séya
-Lelouch|Lelúsh
-Spike Spiegel|Espaik Espigel
-Gintoki|Guintoki
-Ginko|Guinko
-Ichigo|Ichigo
-Natsu|Natsu
-Edward Elric|Edguard Élric
-Elric|Élric
-Sailor Moon|Séilor Mun
-Dragon Ball Z|Drágon Bol Zeta
-Detective Conan|Detectiv Conan
-Supercampeones|Supercampeones
-Beyblade|Beibleid
-JoJo's Bizarre Adventure|Yoyo's Bizarre Adventure
-Black Clover|Blac Clóver
-Boruto|Boruto
-Tokyo Revengers|Tókio Revéngers
-Kuroko no Basket|Kuroko no Básquet
-Inuyasha|Inuyasha
-Ranma 1/2|Ranma uno medio
-Samurai X|Samurái Equis
-Gundam|Gundam
-Blue Lock|Blu Loc
-Solo Leveling|Soulo Levelin
-Yo-kai Watch|Yo-kai Guach
-Bakugan|Bakugán
-Hamtaro|Jamtaro
-Lupin III|Lupin Tercero
-Mazinger Z|Mazinguer Zeta
-Violet Evergarden|Váiolet Evergarden
-Fruits Basket|Fruts Básquet
-Toradora|Toradora
-Your Lie in April|Yor Lai in Eipril
-Re:Zero|Re Cero
-Konosuba|Konosuba
-Overlord|Overlord
-Mob Psycho 100|Mob Psico cien
-Dandadan|Dandadan
-Frieren|Frieren
-Oshi no Ko|Oshi no Ko
-Cyberpunk Edgerunners|Saiberpunk Edgerúners
-Assassination Classroom|Asasineishon Clasrum
-Parasyte|Parasait
-The Promised Neverland|De Promist Néverland
-Fire Force|Fáier Fors
-GTO|Ge Te O
-Initial D|Inishial Di
-Shaman King|Shamán King
-Clannad|Clanad
-Made in Abyss|Meid in Abis
-Kaguya-sama|Kaguya sama
-Bocchi the Rock|Bochi de Roc
-Akira|Akira
-Ghost in the Shell|Goust in de Shel
-Dragon Quest|Drágon Cuest
-Dai|Dai
-Light Yagami|Lait Yagami
-Ash|Esh
-Piccolo|Píkolo
-Charizard|Charizard
-Snorlax|Snórlax
-Nezuko|Nezuko
-Usopp|Usop
-Krilin|Krilin
-Freezer|Frízer
-Bulma|Bulma
-Gengar|Géngar
-Meowth|Miaut
-Eevee|Ívi
-Jigglypuff|Yiglipaf
-Itachi|Itachi
-Hinata|Jinata
-Levi|Levi
-Eren|Eren
-Mikasa|Mikasa
-Zenitsu|Zenitsu
-Inosuke|Inosuke
-Gojo Satoru|Gojo Satoru
-All Might|Ol Máit
-Bakugo|Bakugo
-Killua|Kilua
-Nico Robin|Niko Robin
-Franky|Fránki
-Brook|Bruk
-Trunks|Tronks
-Sukuna|Sukuna
-Yuji Itadori|Yuyi Itadori
-Todoroki|Todoroki
-Asta|Asta
-Alphonse Elric|Alfons Élric
-Roy Mustang|Roy Mustang
-Meliodas|Meliodas
-Kenshin|Kenshin
-Rem|Rem
-Zero Two|Zero Tu
-Yor Forger|Yor Forguer
-Loid Forger|Loid Forguer
-Makima|Makima
-Boa Hancock|Boa Jancoc
-Gaara|Gaara
-Jiraiya|Yiraya
-Kurapika|Kurapika
-Hisoka|Hisoka
-Calcifer|Calsifer
-Shanks|Shanks
-Trafalgar Law|Trafalgar Lo
-Doflamingo|Doflamingo
-Shin-chan|Shin chan
-Dragon Ball Super|Drágon Bol Súper
-Dragon Ball GT|Drágon Bol Yi Ti
-Bleach: Thousand-Year Blood War|Blich
-Hell's Paradise|Jels Páradais
-Kaiju No. 8|Káiyu Número Ocho
-Sakamoto Days|Sakamoto Deis
-Soul Eater|Soul Íter
-D.Gray-man|Di Grei man
-Baki|Baki
-Kengan Ashura|Kengan Ashura
-Yu Yu Hakusho|Yu Yu Hakusho
-Black Lagoon|Blac Lagún
-Trigun|Traigan
-Samurai Champloo|Samurái Champlú
-Magi|Magui
-Noragami|Noragami
-Blue Exorcist|Blu Exorsist
-Akame ga Kill|Akame ga Kil
-Inazuma Eleven|Inazuma Eleven
-Yowamushi Pedal|Yowamushi Pedal
-Free!|Fri
 Ace of Diamond|Eis of Daimond
-Horimiya|Horimiya
-Kimi ni Todoke|Kimi ni Todoke
-Nana|Nana
-Ouran High School Host Club|Uran Jai Escul Jost Club
-K-On!|Ke On
-Spice and Wolf|Spais and Wulf
-Chobits|Chobits
-Haruhi Suzumiya|Haruji Suzumiya
-Hyouka|Hioka
+Akame ga Kill|Akame ga Kil
+Akira Toriyama|Akira Toriyama
+Akira|Akira
+All Might|Ol Máit
+Alphonse Elric|Alfons Élric
+Alucard|Alucard
 Angel Beats|Éinyel Bits
 Anohana|Anojana
-My Dress-Up Darling|Mai Dres Ap Darlin
-Mushoku Tensei|Mushoku Tensei
-Slime|Eslaim
-No Game No Life|No Gueim No Laif
-Delicious in Dungeon|Delishius in Dónyon
-Record of Ragnarok|Récord of Ragnarok
-Goblin Slayer|Góblin Sleiyer
-Fate/stay night|Feit Stei Nait
-Little Witch Academia|Litel Wich Academia
-Psycho-Pass|Saico Pas
-Gurren Lagann|Guren Lagan
-Macross|Macros
-Darling in the Franxx|Darlin in de Franks
-Dr. Slump|Doctor Eslamp
-Astroboy|Astrobói
-Monster|Mónster
 Another|Anáder
-Higurashi|Higurashi
-Mirai Nikki|Mirai Niki
-Erased|Ireist
-Death Parade|Dez Pareid
-Zom 100|Zom cien
-Saiki K|Saiki Ka
-Cells at Work!|Selz at Uerk
-Grand Blue|Gran Blu
-Zatch Bell|Zach Bel
-Nausicaä|Nausicá
-Laputa|Laputa
-Porco Rosso|Porco Roso
+Anya|Ania
 Arrietty|Arrieti
-Mashle|Mashle
-Tower of God|Táuer of God
-Eminence in Shadow|Éminens in Shadou
-Naruto Uzumaki|Naruto Uzumaki
-Pikachu|Pikachú
-Doraemon|Doraemon
-Luffy|Lufi
-Goku|Goku
-Charmander|Charmander
-Bulbasaur|Bulbasaur
-Squirtle|Esquertol
-Sailor Moon|Séilor Mun
-Sakura Haruno|Sakura Haruno
-Hanamichi Sakuragi|Hanamichi Sakuragi
-Tanjiro|Tanyiro
-Gohan|Gohan
-Vegeta|Vegueta
-Kakashi|Kakashi
-Sanji|Sanyi
-Zoro|Zoro
-Ichigo Kurosaki|Ichigo Kurosaki
-Natsu|Natsu
-Erza|Erza
-Sasuke|Sasuke
-Sasuke Uchiha|Sasuke Uchija
-Saitama|Saitama
-Deku|Deku
-Edward Elric|Édward Élric
-Oliver Atom|Óliver Atom
-Hinata Shoyo|Jinata Shoyo
-Minato|Minato
-Madara|Madara
-Alucard|Alucard
-Ryuk|Riuk
-Eren Jaeger|Eren Yeger
-Senku|Senku
-Okabe|Okabe
-Spike Spiegel|Espaic Espigel
-Ginko|Guinko
-Luna|Luna
-Kurama|Kurama
-Vash|Vash
-Hinata Hyuga|Jinata Hiuga
-Guts|Gats
-Griffith|Grifit
-Pennywise|Peniuais
-Kiki|Kiki
+Ash|Esh
+Assassination Classroom|Asasineishon Clasrum
+Asta|Asta
+Astroboy|Astrobói
+Asuka|Asuka
+Baki|Baki
+Bakugan|Bakugán
+Bakugo|Bakugo
 Baron|Barón
-San|San
-Howl|Jaul
-Chihiro|Chijiro
-Totoro|Totoro
-Yuno|Yuno
+Beyblade|Beibleid
+Black Clover|Blac Clóver
+Black Lagoon|Blac Lagún
+Bleach: Thousand-Year Blood War|Blich
+Bleach|Blich
+Blue Exorcist|Blu Exorsist
+Blue Lock|Blu Loc
+Boa Hancock|Boa Jancoc
+Bocchi the Rock|Bochi de Roc
+Bocchi|Bochi
 Boruto Uzumaki|Boruto Uzumaki
-Kaneda|Kaneda
-Motoko Kusanagi|Motoko Kusanagi
-Violet|Váiolet
-Koro-sensei|Koro sensei
-Muzan|Muzan
-Rengoku|Rengoku
-Shinobu|Shinobu
-Muichiro|Muichiro
-Kame Sennin|Kame Sennin
+Boruto|Boruto
+Brook|Bruk
+Bulbasaur|Bulbasaur
+Bulma|Bulma
+Calcifer|Calsifer
 Capitán Harlock|Capitán Járlock
+Cells at Work!|Selz at Uerk
+Chainsaw Man|Cheinsó Man
+Charizard|Charizard
+Charmander|Charmander
+Chihiro|Chijiro
+Chobits|Chobits
+Chopper|Chóper
+Clannad|Clanad
+Code Geass|Coud Guías
+Cowboy Bebop|Cauboi Bibop
+Cyberpunk Edgerunners|Saiberpunk Edgerúners
+D.Gray-man|Di Grei man
+Dai|Dai
+Dandadan|Dandadan
+Darling in the Franxx|Darlin in de Franks
+Death Note|Dez Nout
+Death Parade|Dez Pareid
+Deku|Deku
+Delicious in Dungeon|Delishius in Dónyon
+Demon Slayer|Dímon Sleier
+Denji|Denyi
+Detective Conan|Detectiv Conan
+Digimon|Díyimon
+Doflamingo|Doflamingo
+Doraemon|Doraemon
+Dr. Slump|Doctor Eslamp
+Dr. Stone|Doctor Stoun
+Dragon Ball GT|Drágon Bol Yi Ti
+Dragon Ball Super|Drágon Bol Súper
+Dragon Ball Z|Drágon Bol Zeta
+Dragon Ball|Drágon Bol
+Dragon Quest|Drágon Cuest
+Edward Elric|Edguard Élric
+Edward Elric|Édward Élric
+Eevee|Ívi
+Elric|Élric
+Eminence in Shadow|Éminens in Shadou
+Erased|Ireist
+Eren Jaeger|Eren Yeger
+Eren|Eren
+Erza|Erza
+Fairy Tail|Feri Teil
+Fate/stay night|Feit Stei Nait
+Fire Force|Fáier Fors
+Franky|Fránki
+Free!|Fri
+Freezer|Frízer
+Frieren|Frieren
+Fruits Basket|Fruts Básquet
+Fullmetal Alchemist|Fulmétal Alkemist
+GTO|Ge Te O
+Gaara|Gaara
+Gengar|Géngar
+Ghost in the Shell|Goust in de Shel
+Ginko|Guinko
+Gintama|Guintama
+Gintoki|Guintoki
+Goblin Slayer|Góblin Sleiyer
+Gohan|Gohan
+Gojo Satoru|Gojo Satoru
+Goku|Goku
+Grand Blue|Gran Blu
+Griffith|Grifit
+Gundam|Gundam
+Gurren Lagann|Guren Lagan
+Guts|Gats
+Haikyuu|Jaikiú
+Hamtaro|Jamtaro
+Hanamichi Sakuragi|Hanamichi Sakuragi
+Haruhi Suzumiya|Haruji Suzumiya
+Hell's Paradise|Jels Páradais
+Higurashi|Higurashi
+Hinata Hyuga|Jinata Hiuga
+Hinata Shoyo|Jinata Shoyo
+Hinata|Jinata
+Hisoka|Hisoka
+Horimiya|Horimiya
+Howl|Jaul
+Hunter x Hunter|Jánter ecs Jánter
+Hyouka|Hioka
+Ichigo Kurosaki|Ichigo Kurosaki
+Ichigo|Ichigo
+Inazuma Eleven|Inazuma Eleven
+Initial D|Inishial Di
+Inosuke|Inosuke
+Inuyasha|Inuyasha
+Itachi|Itachi
+Jigglypuff|Yiglipaf
+Jiji|Yiyi
+Jiraiya|Yiraya
+JoJo's Bizarre Adventure|Yoyo's Bizarre Adventure
+Jujutsu Kaisen|Yuyutsu Kaisen
+K-On!|Ke On
+Kaguya-sama|Kaguya sama
+Kaiju No. 8|Káiyu Número Ocho
+Kakashi|Kakashi
+Kame Sennin|Kame Sennin
+Kaneda|Kaneda
+Kengan Ashura|Kengan Ashura
+Kenshin|Kenshin
+Kiki|Kiki
+Killua|Kilua
+Kimi ni Todoke|Kimi ni Todoke
+Konosuba|Konosuba
+Koro-sensei|Koro sensei
+Krilin|Krilin
+Kurama|Kurama
+Kurapika|Kurapika
+Kuroko no Basket|Kuroko no Básquet
+Laputa|Laputa
+Lelouch|Lelúsh
+Levi|Levi
+Light Yagami|Lait Yagami
+Little Witch Academia|Litel Wich Academia
+Loid Forger|Loid Forguer
+Luffy|Lufi
+Luna|Luna
+Lupin III|Lupin Tercero
+Macross|Macros
+Madara|Madara
+Made in Abyss|Meid in Abis
+Magi|Magui
+Makima|Makima
+Mashle|Mashle
+Mazinger Z|Mazinguer Zeta
+Meliodas|Meliodas
+Meowth|Miaut
+Mikasa|Mikasa
+Minato|Minato
+Mirai Nikki|Mirai Niki
+Mob Psycho 100|Mob Psico cien
+Monster|Mónster
+Motoko Kusanagi|Motoko Kusanagi
+Mugen Train|Mugen Trein
+Muichiro|Muichiro
+Mushoku Tensei|Mushoku Tensei
+Muzan|Muzan
+My Dress-Up Darling|Mai Dres Ap Darlin
+My Hero Academia|Mai Jíroo Academia
+Nana|Nana
+Naruto Uzumaki|Naruto Uzumaki
+Natsu|Natsu
+Nausicaä|Nausicá
+Neon Genesis Evangelion|Neon Yénesis Evangelion
+Nezuko|Nezuko
+Nico Robin|Niko Robin
+No Game No Life|No Gueim No Laif
+Noragami|Noragami
+Okabe|Okabe
+Oliver Atom|Óliver Atom
+One Piece|Uan Pis
+One Punch Man|Uan Ponch Man
+Oshi no Ko|Oshi no Ko
+Ouran High School Host Club|Uran Jai Escul Jost Club
+Overlord|Overlord
+Parasyte|Parasait
+Pennywise|Peniuais
+Piccolo|Píkolo
+Pikachu|Pikachú
+Pokémon|Pokemón
+Porco Rosso|Porco Roso
+Psycho-Pass|Saico Pas
+Ranma 1/2|Ranma uno medio
+Ranma|Ranma
+Re:Zero|Re Cero
+Record of Ragnarok|Récord of Ragnarok
+Rei Ayanami|Rei Ayanami
+Rem|Rem
+Rengoku|Rengoku
+Roy Mustang|Roy Mustang
+Ryoma|Ryoma
+Ryuk|Riuk
+Saiki K|Saiki Ka
+Sailor Moon|Séilor Mun
+Saitama|Saitama
+Sakamoto Days|Sakamoto Deis
+Sakura Cazadora de Cartas|Sakura Cazadora de Cartas
+Sakura Haruno|Sakura Haruno
+Sakuragi|Sakuragui
+Samurai Champloo|Samurái Champlú
+Samurai X|Samurái Equis
+Sanji|Sanyi
+San|San
+Sasuke Uchiha|Sasuke Uchija
+Sasuke|Sasuke
+Sasuke|Sasuké
+Seiya|Séya
+Senku|Senku
+Shaman King|Shamán King
+Shanks|Shanks
+Sharingan|Sharingán
+Shin-chan|Shin chan
+Shinji Ikari|Shinyi Ikari
+Shinobu|Shinobu
+Slam Dunk|Eslam Dank
+Slime|Eslaim
+Snorlax|Snórlax
+Solo Leveling|Soulo Levelin
+Soul Eater|Soul Íter
+Spice and Wolf|Spais and Wulf
+Spike Spiegel|Espaic Espigel
+Spike Spiegel|Espaik Espigel
+Spy x Family|Espái ecs Fámili
+Squirtle|Esquertol
+Steins;Gate|Stains Gueit
+Studio Ghibli|Estudio Yibli
+Sukuna|Sukuna
+Sung Jinwoo|Sun Yinwu
+Supercampeones|Supercampeones
+Sword Art Online|Sord Art Onlain
+Taiga Kagami|Taiga Kagami
+Tanjiro|Tanyiro
+The Promised Neverland|De Promist Néverland
+Todoroki|Todoroki
+Tokyo Ghoul|Tókio Gul
+Tokyo Revengers|Tókio Revéngers
+Toradora|Toradora
+Totoro|Totoro
+Tower of God|Táuer of God
+Trafalgar Law|Trafalgar Lo
+Trigun|Traigan
+Trunks|Tronks
+Tsubasa|Tsubasa
+Uchiha|Uchija
+Usopp|Usop
+Vash|Vash
+Vegeta|Vegueta
+Violet Evergarden|Váiolet Evergarden
+Violet|Váiolet
+Yo-kai Watch|Yo-kai Guach
+Yor Forger|Yor Forguer
+Your Lie in April|Yor Lai in Eipril
+Your Name|Yor Neim
+Yowamushi Pedal|Yowamushi Pedal
+Yu Yu Hakusho|Yu Yu Hakusho
+Yu-Gi-Oh|Yu gui ó
+Yuji Itadori|Yuyi Itadori
+Yuno|Yuno
+Zatch Bell|Zach Bel
+Zenitsu|Zenitsu
+Zero Two|Zero Tu
+Zom 100|Zom cien
+Zoro|Zoro
+saiyajin|sayayin

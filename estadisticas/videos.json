@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-19T19:46:17Z",
+ "leido": "2026-12-19T23:58:51Z",
  "canal": {
   "nombre": "Anime Quiz",
   "suscriptores": 0,
   "suscriptores_ocultos": false,
   "vistas": 279,
-  "videos": 4
+  "videos": 6
  },
  "videos": {
   "12OwoyFwF6E": {
@@ -20,7 +20,7 @@
    "titulo": "Adivina el personaje por su silueta 👤 ¿Llegas a la 6? #shorts",
    "visible": "public",
    "vistas": 275,
-   "likes": 1,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
@@ -43,14 +43,14 @@
   "ukOgWxbALA0": {
    "titulo": "¿Reconoces el anime en ⚽🇯🇵🧢? 🍥 #shorts",
    "visible": "public",
-   "vistas": 0,
-   "likes": 0,
+   "vistas": 3,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "RSs3jeeluqU": {
    "titulo": "Modo difícil 👤: adivina el personaje sin ayuda #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -58,7 +58,7 @@
   },
   "H0sb4T4HixU": {
    "titulo": "¿Reconoces el anime en 🐟🌊👦? 🍥 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,

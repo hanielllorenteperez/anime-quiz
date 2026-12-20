@@ -10,3 +10,11 @@
 - ¿Reconoces el anime en ⚽🇯🇵🧢? 🍥 #shorts → https://youtube.com/shorts/ukOgWxbALA0 (público el 2026-12-19T18:00:00.000Z UTC)
 - Modo difícil 👤: adivina el personaje sin ayuda #shorts → https://youtube.com/shorts/RSs3jeeluqU (público el 2026-12-19T20:30:00.000Z UTC)
 - ¿Reconoces el anime en 🐟🌊👦? 🍥 #shorts → https://youtube.com/shorts/H0sb4T4HixU (público el 2026-12-19T23:00:00.000Z UTC)
+
+### 2026-12-20 15:39 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/anime-quiz/actions/runs/50643811744)
+- 🎻✝️💜 ¿Puedes con la última? 👤 #shorts → https://youtube.com/shorts/aVlcBjsImp4 (público el 2026-12-20T18:00:00.000Z UTC)
+- 🔎 6 pistas de anime: ¿cuántas sabes? #shorts → https://youtube.com/shorts/vMrlMxsnSCM (público el 2026-12-20T20:30:00.000Z UTC)
+- ¿Reconoces el anime en 🔎🕶️👦? 🍥 #shorts → https://youtube.com/shorts/UGpER8rYFPE (público el 2026-12-20T23:00:00.000Z UTC)
+- 💪🦸😁 ¿Qué personaje es? 6 retos de emojis #shorts → https://youtube.com/shorts/t9SMwOaAV_Y (público el 2026-12-21T01:30:00.000Z UTC)
+- Reto de pistas de anime 🍥 ¿Llegas a la 6? #shorts → https://youtube.com/shorts/rwua1ffSZVs (público el 2026-12-21T13:00:00.000Z UTC)
+- 💀📓🍎 Tienes 3 segundos: adivina el anime #shorts → https://youtube.com/shorts/8jUoeUq37C0 (público el 2026-12-21T15:30:00.000Z UTC)

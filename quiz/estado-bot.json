@@ -2,12 +2,18 @@
  "ciclo": 1,
  "usadas": [
   "anime:Ataque a los Titanes",
+  "anime:Bakugan",
+  "anime:Berserk",
+  "anime:Bleach",
   "anime:Blue Lock",
+  "anime:Capitán Harlock",
+  "anime:Cells at Work!",
   "anime:Chainsaw Man",
   "anime:Cyberpunk Edgerunners",
   "anime:Death Note",
   "anime:Death Parade",
   "anime:Demon Slayer",
+  "anime:Detective Conan",
   "anime:Dragon Ball",
   "anime:Dragon Ball Z",
   "anime:Ghost in the Shell",
@@ -19,12 +25,16 @@
   "anime:Mashle",
   "anime:My Hero Academia",
   "anime:Naruto",
+  "anime:One Piece",
   "anime:One Punch Man",
   "anime:Pokémon",
   "anime:Ponyo",
   "anime:Sailor Moon",
+  "anime:Samurai Champloo",
   "anime:Steins;Gate",
   "anime:Supercampeones",
+  "anime:Yo-kai Watch",
+  "personaje:All Might",
   "personaje:Ash",
   "personaje:Bakugo",
   "personaje:Charizard",
@@ -33,16 +43,37 @@
   "personaje:Edward Elric",
   "personaje:Gaara",
   "personaje:Goku",
+  "personaje:Hamtaro",
+  "personaje:Kiki",
+  "personaje:Levi",
+  "personaje:Luffy",
+  "personaje:Nami",
   "personaje:Naruto",
   "personaje:Naruto Uzumaki",
   "personaje:Oliver Atom",
+  "personaje:Pikachu",
   "personaje:Ryuk",
+  "personaje:Senku",
   "personaje:Shanks",
   "personaje:Shin-chan",
+  "personaje:Shinobu",
   "personaje:Todoroki",
   "personaje:Trunks",
   "personaje:Vash",
-  "personaje:Zoro"
+  "personaje:Violet",
+  "personaje:Zoro",
+  "pista:Anya",
+  "pista:Asta",
+  "pista:Black Lagoon",
+  "pista:Dr. Slump",
+  "pista:Dragon Ball Z",
+  "pista:Goku",
+  "pista:Makima",
+  "pista:Monster",
+  "pista:Nami",
+  "pista:Naruto",
+  "pista:Pikachu",
+  "pista:Usopp"
  ],
  "shorts": [
   {
@@ -163,6 +194,108 @@
    "url": "https://youtube.com/shorts/H0sb4T4HixU",
    "modo": "programado",
    "publica": "2026-12-19T23:00:00.000Z"
+  },
+  {
+   "nombre": "e20261220-1527-1",
+   "fecha": "2026-12-20T15:39:37.000Z",
+   "tema": "personaje",
+   "palabras": [
+    "Luffy",
+    "Pikachu",
+    "Hamtaro",
+    "Levi",
+    "Senku",
+    "Violet"
+   ],
+   "titulo": "🎻✝️💜 ¿Puedes con la última? 👤 #shorts",
+   "url": "https://youtube.com/shorts/aVlcBjsImp4",
+   "modo": "programado",
+   "publica": "2026-12-20T18:00:00.000Z"
+  },
+  {
+   "nombre": "e20261220-1527-2",
+   "fecha": "2026-12-20T15:39:40.000Z",
+   "tema": "pista",
+   "palabras": [
+    "Pikachu",
+    "Naruto",
+    "Usopp",
+    "Anya",
+    "Makima",
+    "Monster"
+   ],
+   "titulo": "🔎 6 pistas de anime: ¿cuántas sabes? #shorts",
+   "url": "https://youtube.com/shorts/vMrlMxsnSCM",
+   "modo": "programado",
+   "publica": "2026-12-20T20:30:00.000Z"
+  },
+  {
+   "nombre": "e20261220-1527-3",
+   "fecha": "2026-12-20T15:39:43.000Z",
+   "tema": "anime",
+   "palabras": [
+    "One Piece",
+    "Pokémon",
+    "Detective Conan",
+    "Yo-kai Watch",
+    "Cells at Work!",
+    "Samurai Champloo"
+   ],
+   "titulo": "¿Reconoces el anime en 🔎🕶️👦? 🍥 #shorts",
+   "url": "https://youtube.com/shorts/UGpER8rYFPE",
+   "modo": "programado",
+   "publica": "2026-12-20T23:00:00.000Z"
+  },
+  {
+   "nombre": "e20261220-1527-4",
+   "fecha": "2026-12-20T15:39:47.000Z",
+   "tema": "personaje",
+   "palabras": [
+    "Ash",
+    "Doraemon",
+    "Nami",
+    "All Might",
+    "Kiki",
+    "Shinobu"
+   ],
+   "titulo": "💪🦸😁 ¿Qué personaje es? 6 retos de emojis #shorts",
+   "url": "https://youtube.com/shorts/t9SMwOaAV_Y",
+   "modo": "programado",
+   "publica": "2026-12-21T01:30:00.000Z"
+  },
+  {
+   "nombre": "e20261220-1527-5",
+   "fecha": "2026-12-20T15:39:49.000Z",
+   "tema": "pista",
+   "palabras": [
+    "Goku",
+    "Dragon Ball Z",
+    "Nami",
+    "Dr. Slump",
+    "Asta",
+    "Black Lagoon"
+   ],
+   "titulo": "Reto de pistas de anime 🍥 ¿Llegas a la 6? #shorts",
+   "url": "https://youtube.com/shorts/rwua1ffSZVs",
+   "modo": "programado",
+   "publica": "2026-12-21T13:00:00.000Z"
+  },
+  {
+   "nombre": "e20261220-1527-6",
+   "fecha": "2026-12-20T15:39:53.000Z",
+   "tema": "anime",
+   "palabras": [
+    "Dragon Ball",
+    "Death Note",
+    "Bleach",
+    "Bakugan",
+    "Berserk",
+    "Capitán Harlock"
+   ],
+   "titulo": "💀📓🍎 Tienes 3 segundos: adivina el anime #shorts",
+   "url": "https://youtube.com/shorts/8jUoeUq37C0",
+   "modo": "programado",
+   "publica": "2026-12-21T15:30:00.000Z"
   }
  ]
 }

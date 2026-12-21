@@ -18,3 +18,9 @@
 - 💪🦸😁 ¿Qué personaje es? 6 retos de emojis #shorts → https://youtube.com/shorts/t9SMwOaAV_Y (público el 2026-12-21T01:30:00.000Z UTC)
 - Reto de pistas de anime 🍥 ¿Llegas a la 6? #shorts → https://youtube.com/shorts/rwua1ffSZVs (público el 2026-12-21T13:00:00.000Z UTC)
 - 💀📓🍎 Tienes 3 segundos: adivina el anime #shorts → https://youtube.com/shorts/8jUoeUq37C0 (público el 2026-12-21T15:30:00.000Z UTC)
+
+### 2026-12-21 00:20 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/anime-quiz/actions/runs/50698452508)
+- 💧🐢🔵 + 5 personajes más para adivinar 👤 #shorts → https://youtube.com/shorts/Dfes8NVZ3i4 (público el 2026-12-21T18:00:00.000Z UTC)
+- 🔎 Lee la pista y adivina el anime #shorts → https://youtube.com/shorts/MpqLQ7m5Lcs (público el 2026-12-21T20:30:00.000Z UTC)
+- De 🌙👸⭐ a 🏍️🧠🔴: reto de animes 🍥 #shorts → https://youtube.com/shorts/KOMpPSnWIEE (público el 2026-12-21T23:00:00.000Z UTC)
+- Piensa rápido: ¿qué personaje es 💀🎻😂? #shorts → https://youtube.com/shorts/lw6qIxn-gYw (público el 2026-12-22T01:30:00.000Z UTC)

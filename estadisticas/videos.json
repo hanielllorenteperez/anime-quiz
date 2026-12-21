@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-20T19:57:50Z",
+ "leido": "2026-12-21T00:40:43Z",
  "canal": {
   "nombre": "Anime Quiz",
   "suscriptores": 0,
   "suscriptores_ocultos": false,
   "vistas": 295,
-  "videos": 7
+  "videos": 9
  },
  "videos": {
   "12OwoyFwF6E": {
@@ -59,7 +59,7 @@
   "H0sb4T4HixU": {
    "titulo": "¿Reconoces el anime en 🐟🌊👦? 🍥 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -74,7 +74,7 @@
   },
   "vMrlMxsnSCM": {
    "titulo": "🔎 6 pistas de anime: ¿cuántas sabes? #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -82,7 +82,7 @@
   },
   "UGpER8rYFPE": {
    "titulo": "¿Reconoces el anime en 🔎🕶️👦? 🍥 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -106,6 +106,38 @@
   },
   "8jUoeUq37C0": {
    "titulo": "💀📓🍎 Tienes 3 segundos: adivina el anime #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "Dfes8NVZ3i4": {
+   "titulo": "💧🐢🔵 + 5 personajes más para adivinar 👤 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "MpqLQ7m5Lcs": {
+   "titulo": "🔎 Lee la pista y adivina el anime #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "KOMpPSnWIEE": {
+   "titulo": "De 🌙👸⭐ a 🏍️🧠🔴: reto de animes 🍥 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "lw6qIxn-gYw": {
+   "titulo": "Piensa rápido: ¿qué personaje es 💀🎻😂? #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,

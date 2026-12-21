@@ -24,3 +24,7 @@
 - 🔎 Lee la pista y adivina el anime #shorts → https://youtube.com/shorts/MpqLQ7m5Lcs (público el 2026-12-21T20:30:00.000Z UTC)
 - De 🌙👸⭐ a 🏍️🧠🔴: reto de animes 🍥 #shorts → https://youtube.com/shorts/KOMpPSnWIEE (público el 2026-12-21T23:00:00.000Z UTC)
 - Piensa rápido: ¿qué personaje es 💀🎻😂? #shorts → https://youtube.com/shorts/lw6qIxn-gYw (público el 2026-12-22T01:30:00.000Z UTC)
+
+### 2026-12-21 19:33 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/anime-quiz/actions/runs/50880853778)
+- 🔎 Solo una pista: ¿qué anime o personaje es? #shorts → https://youtube.com/shorts/mdEE4Z_tl9o (público el 2026-12-22T13:00:00.000Z UTC)
+- ¿Reconoces el anime en 🗡️❌🏯? 🍥 #shorts → https://youtube.com/shorts/9v-NaTDKSE4 (público el 2026-12-22T15:30:00.000Z UTC)

@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-21T01:10:46Z",
+ "leido": "2026-12-21T11:07:08Z",
  "canal": {
   "nombre": "Anime Quiz",
   "suscriptores": 0,
   "suscriptores_ocultos": false,
-  "vistas": 295,
-  "videos": 9
+  "vistas": 294,
+  "videos": 10
  },
  "videos": {
   "12OwoyFwF6E": {
@@ -75,7 +75,7 @@
   "vMrlMxsnSCM": {
    "titulo": "🔎 6 pistas de anime: ¿cuántas sabes? #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -90,8 +90,8 @@
   },
   "t9SMwOaAV_Y": {
    "titulo": "💪🦸😁 ¿Qué personaje es? 6 retos de emojis #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []

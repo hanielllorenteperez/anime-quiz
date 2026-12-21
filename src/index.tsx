@@ -18,12 +18,12 @@ const FONDO = [["#7c3aed", "#2e1065"], ["#db2777", "#500724"], ["#2563eb", "#0b1
 
 type Ronda = { pista?: string; emojis: string[]; opciones: string[]; correcta: number; dato?: string };
 type Datos = {
-  receta: { tema: string; musica: string; rondas: Ronda[]; formato?: string; sombra?: boolean; tema_visible?: string; gancho?: string; estilo?: number; vol?: number };
+  receta: { tema: string; musica: string; rondas: Ronda[]; formato?: string; sombra?: boolean; tema_visible?: string; gancho?: string; estilo?: number; vol?: number; directo?: boolean };
   carpeta: string; intro: number; outro: number; rondas: { q: number; a: number; d?: number }[];
 };
 
 const tiempos = (d: Datos) => {
-  const intro = Math.max(s(2.4), s(d.intro + 0.4));
+  const intro = d.receta.directo ? 0 : Math.max(s(2.4), s(d.intro + 0.4));
   let t = intro;
   const r = d.rondas.map((o) => {
     const de = t;
@@ -92,7 +92,7 @@ const Barra: React.FC<{ i: number; total: number; f: number }> = ({ i, total, f 
     <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
       <Logo t={0.82} />
       <div style={{ background: COLOR[i], border: `6px solid ${TINTA}`, borderRadius: 999, padding: "6px 28px", boxShadow: `0 7px 0 ${TINTA}`, transform: `scale(${spring({ frame: f - 4, fps: FPS, config: { damping: 8 } })}) rotate(${Math.sin(f / 6) * 2}deg)` }}>
-        <Texto size={40} borde={5}>{i + 1}/{total} · {NIVELES[i]}</Texto>
+        <Texto size={40} borde={5}>{i + 1}/{total} · {(total === 4 ? ["FÁCIL", "FÁCIL+", "MEDIO", "IMPOSIBLE"] : NIVELES)[i]}</Texto>
       </div>
     </div>
     <div style={{ display: "flex", gap: 10 }}>
@@ -263,7 +263,7 @@ const Video: React.FC<{ d: Datos }> = ({ d }) => {
   const bordes = [...t.r.map((o) => o.de), t.outro.de];
   return (
     <AbsoluteFill style={{ background: "#111" }}>
-      <Sequence durationInFrames={t.intro}><Inicio d={d} /></Sequence>
+      {t.intro > 0 && <Sequence durationInFrames={t.intro}><Inicio d={d} /></Sequence>}
       {t.r.map((o, i) => <Sequence key={i} from={o.de} durationInFrames={o.dura}><RondaV d={d} i={i} t={o} /></Sequence>)}
       <Sequence from={t.outro.de} durationInFrames={t.outro.dura}><Final d={d} /></Sequence>
       {bordes.map((b, k) => <Sequence key={k} from={Math.max(0, b - 4)} durationInFrames={s(0.4)}><Audio src={staticFile(`${d.carpeta}/whoosh.wav`)} volume={0.6} /></Sequence>)}

@@ -78,7 +78,7 @@ def zumbido(destino, seg=0.28, vol=0.25):
 
 async def main():
     datos = {"receta": r, "carpeta": f"voz/{NOMBRE}", "rondas": []}
-    datos["intro"] = await decir(r["intro"], OUT / "intro.mp3")
+    datos["intro"] = 0 if r.get("directo") else await decir(r["intro"], OUT / "intro.mp3")   # variante «directo»: sin presentación, empieza ya el primer reto
     datos["outro"] = await decir(r["outro"], OUT / "outro.mp3")
     for n, ro in enumerate(r["rondas"], 1):
         q = await decir(ro["pregunta"], OUT / f"q{n}.mp3")

@@ -103,7 +103,7 @@ def main():
     estado["shorts"].append({
         "nombre": receta_p.stem, "fecha": datetime.now(timezone.utc).strftime(FMT), "tema": receta["modo"],
         "palabras": [r["pais"] for r in receta["rondas"]], "titulo": yt_meta["titulo"], "url": url,
-        "modo": modo, "publica": publica,
+        "modo": modo, "publica": publica, "variante": receta.get("variante", "largo-intro"), "retos": len(receta["rondas"]),
     })
     guardar_estado(estado)
     Path("salida").mkdir(exist_ok=True)

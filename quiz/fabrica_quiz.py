@@ -90,9 +90,9 @@ def guardar_estado(e):
     ESTADO.write_text(json.dumps(e, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def elegir(cosas, usadas, tema, rnd):
+def elegir(cosas, usadas, tema, rnd, difs=None):
     elegidos = []
-    for dif in DIFICULTADES:
+    for dif in (difs or DIFICULTADES):
         pool = [c for c in cosas if c["dif"] == dif and c not in elegidos]
         libres = [c for c in pool if f"{tema}:{c['nombre']}" not in usadas]
         if not libres:  # nivel gastado: otra vuelta
@@ -119,7 +119,7 @@ def receta(tema, elegidos, cosas, rnd, previos, n):
         ops = falsas + [c["nombre"]]
         rnd.shuffle(ops)
         rondas.append({"emojis": c["emojis"], "opciones": ops, "correcta": ops.index(c["nombre"]), "pais": c["nombre"], "dato": DATOS.get(c["nombre"], ""),
-                       "pregunta": rnd.choice(PREGUNTAS[i]) if tema != "pista" else "Pista: " + suena(c["pista"]), "respuesta": f"¡{c['nombre']}!", "respuesta_voz": f"¡{suena(c['nombre'])}!", "dato_voz": suena(DATOS.get(c["nombre"], ""))})
+                       "pregunta": rnd.choice(PREGUNTAS[[0, 1, 2, 5][i] if len(elegidos) == 4 else i]) if tema != "pista" else "Pista: " + suena(c["pista"]), "respuesta": f"¡{c['nombre']}!", "respuesta_voz": f"¡{suena(c['nombre'])}!", "dato_voz": suena(DATOS.get(c["nombre"], ""))})
     art = {"anime": "el anime", "personaje": "el personaje", "pista": "el anime o personaje"}[tema]
     plural = {"anime": "animes", "personaje": "personajes", "pista": "animes y personajes"}[tema]
     escondidas = "escondidos"
@@ -156,6 +156,7 @@ def receta(tema, elegidos, cosas, rnd, previos, n):
         gancho = "¡SIN opciones!"
     icono = {"anime": "🍥", "personaje": "👤", "pista": "🔎"}[tema]
     e = ["".join(c["emojis"]) for c in elegidos]
+    e = e + [e[-1]] * (6 - len(e))   # (variante corta: 4 retos)
     titulos = [f"Adivina {art} {"por su silueta" if sombra else "con emojis"} {icono} ¿Llegas a la 6?",
                f"{e[3]} ¿Qué {tema} es? 6 retos de emojis",
                f"{e[0]} Empieza fácil… y acaba en {e[5]}",
@@ -186,7 +187,12 @@ def receta(tema, elegidos, cosas, rnd, previos, n):
         lista = "\n".join(f"{i + 1}. {c['pista']} → {c['nombre']}" for i, c in enumerate(elegidos))
     descripcion = (f"{pregunta_abajo}\n\nRespuestas:\n{lista}\n\n"
                    f"#anime #quiz #adivina #shorts\n\nMúsica: «{pista[1]}» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.")
+    corto = len(elegidos) == 4
+    if corto:   # los textos hablan de «6»/«seis» retos: ajustarlos a 4
+        ad = lambda x: re.sub(r"\b6\b", "4", x).replace("seis", "cuatro").replace("Seis", "Cuatro")
+        titulo, gancho, pregunta_abajo, intro, outro, descripcion = (ad(x) for x in (titulo, gancho, pregunta_abajo, intro, outro, descripcion))
     return {
+        "variante": "corto-directo" if corto else "largo-intro", "directo": corto,
         "modo": tema, "tema": tema, "tema_visible": "anime o personaje" if tema == "pista" else tema, "sombra": sombra, "voz": "es-MX-JorgeNeural", "ritmo": "+8%", "musica": pista[0], "vol": pista[2],
         "intro": intro, "outro": outro, "formato": formato, "gancho": gancho, "estilo": n % 3, "rondas": rondas, "claves": [f"{tema}:{c['nombre']}" for c in elegidos],
         "youtube": {"titulo": titulo[:100], "descripcion": descripcion,
@@ -207,7 +213,9 @@ def preparar(cuantos):
     for k in range(1, cuantos + 1):
         tema = list(TEMAS)[(len(estado["shorts"]) + k - 1) % len(TEMAS)]
         cosas = cargar(tema)
-        r = receta(tema, elegir(cosas, usadas, tema, rnd), cosas, rnd, previos, len(estado['shorts']) + k - 1)
+        n = len(estado['shorts']) + k - 1
+        corto = n % 2 == 1   # prueba 21/12: la mitad de los Shorts son «corto-directo» (4 retos, sin presentación) para comparar la retención
+        r = receta(tema, elegir(cosas, usadas, tema, rnd, [1, 2, 3, 5] if corto else None), cosas, rnd, previos, n)
         nombre = f"e{ahora:%Y%m%d-%H%M}-{k}"
         (HOY / f"{nombre}.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
         hechos.append(nombre)

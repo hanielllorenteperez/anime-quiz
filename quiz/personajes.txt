@@ -6,23 +6,23 @@
 🔔 🐱 🔵|Doraemon|1
 📓 🍎 😈|Ryuk|2
 🌳 🐻 ☔|Totoro|2
-🎋 🗡️ 🐗|Tanjiro|2
-👁️ ⚡ 🐍|Sasuke|2
-⚔️ 🌿 🍶|Zoro|2
-🚬 🦵 🍳|Sanji|2
-🦌 👃 🩺|Chopper|2
+🎋 🗡️ 🐗|Tanjiro|1
+👁️ ⚡ 🐍|Sasuke|1
+⚔️ 🌿 🍶|Zoro|1
+🚬 🦵 🍳|Sanji|1
+🦌 👃 🩺|Chopper|1
 🌙 👸 💫|Sailor Moon|2
 🥜 👧 🕵️|Anya|3
-🧑‍🦲 👊 🦸|Saitama|3
-🔥 🐉 🧚|Natsu|3
-🦾 ⚗️ 👦|Edward Elric|3
-🤖 💪 ⚽|Vegeta|3
+🧑‍🦲 👊 🦸|Saitama|2
+🔥 🐉 🧚|Natsu|2
+🦾 ⚗️ 👦|Edward Elric|2
+🤖 💪 ⚽|Vegeta|1
 🍊 ⚔️ 👻|Ichigo|3
-🦸 💚 🐇|Deku|3
-🎣 💚 ⚡|Gon|3
+🦸 💚 🐇|Deku|2
+🎣 💚 ⚡|Gon|2
 🪚 🩸 😈|Denji|3
 🧑‍🦰 🏀 🔥|Hanamichi Sakuragi|4
-🥷 🍃 📚|Kakashi|4
+🥷 🍃 📚|Kakashi|2
 🦊 🔥 🥷|Kurama|4
 🐉 ⛓️ 🛡️|Seiya|4
 ♟️ 👑 🔴|Lelouch|4
@@ -31,31 +31,31 @@
 🐛 🌿 🍃|Ginko|5
 🍑 🖍️ 😜|Shin-chan|1
 🧢 ⚡ 🔴|Ash|1
-🟢 👽 🥋|Piccolo|2
-🔥 🐉 🧡|Charizard|2
+🟢 👽 🥋|Piccolo|1
+🔥 🐉 🧡|Charizard|1
 😴 🐻 🍔|Snorlax|2
-🎋 😷 🌸|Nezuko|2
+🎋 😷 🌸|Nezuko|1
 🤥 🎯 👃|Usopp|2
-🍊 🌩️ 💰|Nami|2
+🍊 🌩️ 💰|Nami|1
 🧑‍🦲 🔴 🥋|Krilin|3
-👾 💜 😈|Freezer|3
-💙 🧠 🐉|Bulma|3
-👻 😈 🟣|Gengar|3
-🐱 💰 🚀|Meowth|3
-🦊 🤎 🌟|Eevee|3
-🎤 🩷 🎶|Jigglypuff|3
-🥷 🐦‍⬛ 👁️|Itachi|3
-👁️ 💜 🌸|Hinata|3
-🗡️ 🧹 😒|Levi|3
-🧱 😡 ⚡|Eren|3
-🧣 ⚔️ 🖤|Mikasa|3
-📓 😏 👑|Light Yagami|3
+👾 💜 😈|Freezer|2
+💙 🧠 🐉|Bulma|2
+👻 😈 🟣|Gengar|2
+🐱 💰 🚀|Meowth|2
+🦊 🤎 🌟|Eevee|2
+🎤 🩷 🎶|Jigglypuff|2
+🥷 🐦‍⬛ 👁️|Itachi|2
+👁️ 💜 🌸|Hinata|2
+🗡️ 🧹 😒|Levi|2
+🧱 😡 ⚡|Eren|2
+🧣 ⚔️ 🖤|Mikasa|2
+📓 😏 👑|Light Yagami|2
 ⚡ 💛 😱|Zenitsu|3
 🐗 🗡️ 💪|Inosuke|3
-🕶️ 🫲 🤍|Gojo Satoru|3
+🕶️ 🫲 🤍|Gojo Satoru|2
 💪 🦸 😁|All Might|3
 💥 😡 🧡|Bakugo|3
-⚡ ⚪ 🛹|Killua|3
+⚡ ⚪ 🛹|Killua|2
 🐕 🗡️ 🔴|Inuyasha|3
 🌸 📚 🖤|Nico Robin|3
 🤖 🦾 🕶️|Franky|3
@@ -130,3 +130,13 @@
 🤖 🔴 👩|Asuka|4
 🎸 🩷 🙈|Bocchi|5
 🐱 ⚫ 🧹|Jiji|3
+👓 🧑 🐱|Nobita|1
+🎀 🛁 💗|Shizuka|2
+🎤 🍖 💪|Gigante|2
+🦊 💰 👦|Suneo|2
+🧬 🟣 🧠|Mewtwo|2
+⚡ 🟠 🐭|Raichu|2
+🦆 💛 😵|Psyduck|2
+🐟 🔴 🌊|Magikarp|2
+🌊 🧡 ⭐|Misty|2
+🪨 😑 🧑|Brock|2

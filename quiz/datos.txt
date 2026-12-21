@@ -297,3 +297,13 @@ Asuka|Asuka es la piloto pelirroja de Evangelion.
 Bocchi|Bocchi es una guitarrista tan tímida que se esconde en cajas.
 Ranma|Ranma se transforma en chica con agua fría.
 Jiji|Jiji es el gato negro y bromista de la bruja Kiki.
+Nobita|Nobita es el niño que recibe la ayuda de Doraemon.
+Shizuka|Shizuka es la amiga de Nobita.
+Gigante|Gigante es el matón del grupo de Nobita y le encanta cantar.
+Suneo|Suneo es el amigo presumido de Nobita.
+Mewtwo|Mewtwo fue creado a partir del ADN de Mew.
+Raichu|Raichu es la evolución de Pikachu.
+Psyduck|Psyduck es un pato amarillo que siempre tiene dolor de cabeza.
+Magikarp|Magikarp evoluciona en Gyarados.
+Misty|Misty es una líder de gimnasio que viaja con Ash.
+Brock|Brock es un amigo de Ash que viaja con él.

@@ -32,6 +32,7 @@ Bocchi the Rock|Bochi de Roc
 Bocchi|Bochi
 Boruto Uzumaki|Boruto Uzumaki
 Boruto|Boruto
+Brock|Brok
 Brook|Bruk
 Bulbasaur|Bulbasaur
 Bulma|Bulma
@@ -103,6 +104,7 @@ Griffith|Grifit
 Gundam|Gundam
 Gurren Lagann|Guren Lagan
 Guts|Gats
+Gyarados|Guiarados
 Haikyuu|Jaikiú
 Hamtaro|Jamtaro
 Hanamichi Sakuragi|Hanamichi Sakuragi
@@ -158,15 +160,18 @@ Lupin III|Lupin Tercero
 Macross|Macros
 Madara|Madara
 Made in Abyss|Meid in Abis
+Magikarp|Magikarp
 Magi|Magui
 Makima|Makima
 Mashle|Mashle
 Mazinger Z|Mazinguer Zeta
 Meliodas|Meliodas
 Meowth|Miaut
+Mewtwo|Miutu
 Mikasa|Mikasa
 Minato|Minato
 Mirai Nikki|Mirai Niki
+Misty|Misti
 Mob Psycho 100|Mob Psico cien
 Monster|Mónster
 Motoko Kusanagi|Motoko Kusanagi
@@ -184,6 +189,7 @@ Neon Genesis Evangelion|Neon Yénesis Evangelion
 Nezuko|Nezuko
 Nico Robin|Niko Robin
 No Game No Life|No Gueim No Laif
+Nobita|Nobita
 Noragami|Noragami
 Okabe|Okabe
 Oliver Atom|Óliver Atom
@@ -199,6 +205,8 @@ Pikachu|Pikachú
 Pokémon|Pokemón
 Porco Rosso|Porco Roso
 Psycho-Pass|Saico Pas
+Psyduck|Saiduk
+Raichu|Raichu
 Ranma 1/2|Ranma uno medio
 Ranma|Ranma
 Re:Zero|Re Cero
@@ -231,6 +239,7 @@ Sharingan|Sharingán
 Shin-chan|Shin chan
 Shinji Ikari|Shinyi Ikari
 Shinobu|Shinobu
+Shizuka|Shizuka
 Slam Dunk|Eslam Dank
 Slime|Eslaim
 Snorlax|Snórlax
@@ -244,6 +253,7 @@ Squirtle|Esquertol
 Steins;Gate|Stains Gueit
 Studio Ghibli|Estudio Yibli
 Sukuna|Sukuna
+Suneo|Suneo
 Sung Jinwoo|Sun Yinwu
 Supercampeones|Supercampeones
 Sword Art Online|Sord Art Onlain

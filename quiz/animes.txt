@@ -13,21 +13,21 @@
 🎣 🃏 🌍|Hunter x Hunter|2
 🦸 💚 🏫|My Hero Academia|2
 ⚔️ 👻 🍊|Bleach|2
-🤖 🔵 🚪|Doraemon|2
-🍑 🖍️ 👦|Shin-chan|2
-🃏 🐉 ⛓️|Yu-Gi-Oh|2
-🦖 📟 🌐|Digimon|2
-♈ 🛡️ 🔥|Los Caballeros del Zodiaco|2
-🧚 🔥 🐱|Fairy Tail|3
-🕵️ 🥜 🐶|Spy x Family|3
-👊 🧑‍🦲 🦸|One Punch Man|3
-🎭 👁️ ☕|Tokyo Ghoul|3
+🤖 🔵 🚪|Doraemon|1
+🍑 🖍️ 👦|Shin-chan|1
+🃏 🐉 ⛓️|Yu-Gi-Oh|1
+🦖 📟 🌐|Digimon|1
+♈ 🛡️ 🔥|Los Caballeros del Zodiaco|1
+🧚 🔥 🐱|Fairy Tail|2
+🕵️ 🥜 🐶|Spy x Family|2
+👊 🧑‍🦲 🦸|One Punch Man|2
+🎭 👁️ ☕|Tokyo Ghoul|2
 🪨 🧪 🌱|Dr. Stone|3
 🌸 🔑 🃏|Sakura Cazadora de Cartas|3
-🎮 ⚔️ 🕹️|Sword Art Online|3
+🎮 ⚔️ 🕹️|Sword Art Online|2
 🌧️ 🚌 🌳|Mi vecino Totoro|3
 👧 🐷 🛁|El viaje de Chihiro|3
-🪚 😈 🐕|Chainsaw Man|3
+🪚 😈 🐕|Chainsaw Man|2
 🚀 🐕 🎷|Cowboy Bebop|4
 🤖 👦 🟣|Neon Genesis Evangelion|4
 ⏳ 📱 🧪|Steins;Gate|4
@@ -37,23 +37,23 @@
 🗡️ ⛓️ 🖤|Berserk|4
 🐛 🌿 🍃|Mushishi|5
 🪵 🍓 ⚔️|Gintama|5
-🏀 🔥 🧑‍🦰|Slam Dunk|4
+🏀 🔥 🧑‍🦰|Slam Dunk|2
 🥊 🌅 🧑|Ippo|5
 🐉 💥 🟡|Dragon Ball Z|1
-🍥 🦊 ⚔️|Naruto Shippuden|2
-🔎 🕶️ 👦|Detective Conan|2
-⚽ 🇯🇵 🧢|Supercampeones|2
+🍥 🦊 ⚔️|Naruto Shippuden|1
+🔎 🕶️ 👦|Detective Conan|1
+⚽ 🇯🇵 🧢|Supercampeones|1
 🌀 ⚡ 🐉|Beyblade|2
 🐟 🌊 👦|Ponyo|2
 🧹 🐈‍⬛ 📦|Nicky la aprendiz de bruja|2
 🕺 ⭐ 💎|JoJo's Bizarre Adventure|3
-🍀 ⚔️ 🪄|Black Clover|3
-🍥 👦 ⚡|Boruto|3
+🍀 ⚔️ 🪄|Black Clover|2
+🍥 👦 ⚡|Boruto|2
 🏍️ ⏳ 👊|Tokyo Revengers|3
 🏀 👻 💙|Kuroko no Basket|3
-🐕 🏹 👹|Inuyasha|3
+🐕 🏹 👹|Inuyasha|2
 🐼 💦 🥋|Ranma 1/2|3
-🗡️ ❌ 🏯|Samurai X|3
+🗡️ ❌ 🏯|Samurai X|2
 🤖 🚀 ⚔️|Gundam|3
 ⚽ 🥅 🔵|Blue Lock|3
 ⚔️ 🌑 📈|Solo Leveling|3
@@ -92,8 +92,8 @@
 🏍️ 🧠 🔴|Akira|5
 🤖 👩 🧠|Ghost in the Shell|5
 🐉 ⚔️ 🌟|Dragon Quest: La aventura de Dai|5
-🐉 🔮 🌌|Dragon Ball Super|2
-🐉 👶 🌟|Dragon Ball GT|3
+🐉 🔮 🌌|Dragon Ball Super|1
+🐉 👶 🌟|Dragon Ball GT|2
 ⚔️ 👻 🩸|Bleach: Thousand-Year Blood War|4
 ⛓️ 🏝️ 🥷|Hell's Paradise|4
 🦖 👨 💥|Kaiju No. 8|4
@@ -111,7 +111,7 @@
 ⛩️ 🧣 🌧️|Noragami|4
 🔵 🔥 👹|Blue Exorcist|4
 🗡️ 🔴 👧|Akame ga Kill|4
-⚽ ⚡ 🧢|Inazuma Eleven|3
+⚽ ⚡ 🧢|Inazuma Eleven|2
 🚴 🎧 🏆|Yowamushi Pedal|5
 🏊 🌊 👦|Free!|4
 🎾 👦 🧢|El príncipe del tenis|4

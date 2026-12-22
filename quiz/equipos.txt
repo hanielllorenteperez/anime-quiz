@@ -1,0 +1,57 @@
+# emojis | equipo | dificultad 1-5
+👑 ⚪ 🏰|Real Madrid|1
+🔵 🔴 ⛪|Barcelona|1
+💙 💛 🚤|Boca Juniors|1
+⚪ ❤️ 🏞️|River Plate|1
+🔴 👹 🏭|Manchester United|1
+🔵 🌙 🏭|Manchester City|1
+🔴 🐦 🎸|Liverpool|1
+🗼 🔴 🔵|Paris Saint-Germain|1
+🔴 🍺 🥨|Bayern Múnich|1
+⚪ ⚫ 👵|Juventus|1
+🔴 ⚫ 👗|Milan|1
+🔵 ⚫ 🐍|Inter de Milán|2
+🔴 🔫 🚇|Arsenal|2
+🔵 🦁 🌉|Chelsea|2
+🔴 ⚪ 🐻|Atlético de Madrid|2
+🟡 🐝 🧱|Borussia Dortmund|2
+⚪ 🐓 🏟️|Tottenham|3
+🔴 ⚪ 🛳️|Ajax|3
+🔴 🦅 🌊|Benfica|3
+🔵 🐉 🍷|Oporto|3
+🟢 🦁 ⛵|Sporting de Lisboa|3
+🦅 💛 🌆|América de México|2
+🐐 🔴 ⚪|Chivas de Guadalajara|2
+🔵 ✝️ 🚂|Cruz Azul|3
+🐯 💛 🏔️|Tigres|3
+🔴 😈 🏙️|Independiente|3
+🩵 ⚪ 🎓|Racing Club|3
+🔴 🔵 ⛪|San Lorenzo|3
+⚫ 🟡 ⛓️|Peñarol|4
+⚪ 🔵 🔴|Nacional de Montevideo|5
+🔴 ⚫ 🦅|Flamengo|2
+🟢 🐷 🌿|Palmeiras|3
+⚪ ⚫ 🐳|Santos|2
+🔴 ⚪ ⚫|São Paulo|4
+⚪ ⚫ 🦅|Corinthians|3
+⚪ 🟣 🏹|Colo-Colo|4
+🔵 🦉 🎓|Universidad de Chile|5
+💙 ⚪ 💰|Millonarios|4
+🟢 ⚪ ⛰️|Atlético Nacional|4
+🔴 👹 ☕|América de Cali|4
+🟡 🚢 🌴|Barcelona de Guayaquil|5
+⚪ 🔵 🦇|Valencia|3
+🔴 ⚪ 💃|Sevilla|3
+🟢 ⚪ 💃|Real Betis|4
+🔴 ⚪ 🦁|Athletic Club|3
+🟡 🚤 🏖️|Villarreal|4
+🔵 🐺 🏛️|Roma|3
+🩵 🌋 🍕|Nápoles|3
+🔵 🦅 🏛️|Lazio|4
+🟣 ⚜️ 🎨|Fiorentina|4
+🟢 ⚪ 🍀|Celtic|4
+🔵 ⚪ 🏰|Rangers|5
+🔵 ⚪ 🌊|Olympique de Marsella|4
+🔴 🔵 🦁|Olympique de Lyon|4
+🩷 🌴 🦩|Inter de Miami|2
+💛 🔵 🐫|Al-Nassr|3

@@ -1,0 +1,53 @@
+# emojis | jugador | dificultad 1-5
+🐐 🇦🇷 🏆|Messi|1
+🇵🇹 💪 📣|Cristiano Ronaldo|1
+🇧🇷 🕺 🌈|Neymar|1
+🇫🇷 🐢 ⚡|Mbappé|1
+🇳🇴 🤖 🧘|Haaland|1
+🇧🇷 👑 ⚽|Pelé|1
+🇦🇷 ✋ 🐐|Maradona|1
+🇧🇷 😁 🤙|Ronaldinho|1
+🇪🇬 👑 🔴|Salah|2
+🇵🇱 🎯 🦅|Lewandowski|2
+🇧🇷 ⚡ 💃|Vinícius Júnior|2
+🏴󠁧󠁢󠁥󠁮󠁧󠁿 💇 🎯|Beckham|2
+🇫🇷 🎩 🗣️|Zidane|2
+🇸🇪 🥋 🦁|Ibrahimović|2
+🇭🇷 🧙 🪄|Modrić|2
+🏴󠁧󠁢󠁥󠁮󠁧󠁿 🙆 ⭐|Bellingham|2
+🇪🇸 👶 🪄|Lamine Yamal|2
+🇺🇾 🦷 🔫|Luis Suárez|2
+🇧🇷 🦷 🚀|Ronaldo Nazário|3
+🇧🇪 🅰️ 🧠|De Bruyne|3
+🏴󠁧󠁢󠁥󠁮󠁧󠁿 🌪️ 🎯|Harry Kane|3
+🇫🇷 👓 🙂|Griezmann|3
+🇦🇷 🧤 🕺|Dibu Martínez|2
+🇦🇷 🫶 🐟|Di María|3
+🇦🇷 🕷️ 🏃|Julián Álvarez|3
+🇨🇴 🥅 🦂|René Higuita|4
+🇨🇴 🎯 👶|James Rodríguez|3
+🇨🇴 🐯 ⚽|Falcao|3
+🇨🇴 🔟 💇|Valderrama|4
+🇲🇽 🌵 🤸|Hugo Sánchez|4
+🇲🇽 🫛 🎯|Chicharito|3
+🇲🇽 🧤 🧱|Guillermo Ochoa|3
+🇨🇱 🦸 🔥|Alexis Sánchez|4
+🇨🇱 👑 💇|Arturo Vidal|4
+🇺🇾 🤴 🎯|Francescoli|5
+🇵🇾 🧤 👟|Chilavert|5
+🇪🇸 🧤 😇|Iker Casillas|3
+🇪🇸 🧠 🎨|Iniesta|3
+🇪🇸 🛡️ 💪|Sergio Ramos|3
+🇮🇹 🧤 🏆|Buffon|3
+🇮🇹 🐺 👑|Totti|4
+🇳🇱 🔄 🧠|Johan Cruyff|4
+🇩🇪 👑 🛡️|Beckenbauer|5
+🇷🇺 🕷️ 🧤|Yashin|5
+🇭🇺 🎖️ 💥|Puskás|5
+🇦🇷 💨 🤍|Di Stéfano|5
+🇧🇷 🚀 🦵|Roberto Carlos|4
+🇧🇷 🙏 👼|Kaká|3
+🇫🇷 🏹 🚄|Thierry Henry|4
+🏴󠁧󠁢󠁷󠁬󠁳󠁿 🏌️ 🚀|Gareth Bale|4
+🇰🇷 😊 ⚡|Son Heung-min|4
+🇸🇳 🦁 🔴|Sadio Mané|4

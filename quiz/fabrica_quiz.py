@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
-"""Fábrica de «Anime Quiz» — gratis, sin IAs de pago.
+"""Fábrica de «Fútbol Quiz» — gratis, sin IAs de pago.
 
   python quiz/fabrica_quiz.py comprobar      -> revisa las listas
   python quiz/fabrica_quiz.py preparar 2     -> deja 2 recetas nuevas en quiz/hoy/*.json
-Alterna «anime» (emojis) y «personaje» (siluetas). Lo ya usado se apunta en quiz/estado-bot.json (lo hace subir_quiz.py).
+Alterna «equipo», «jugador» y «pista». Lo ya usado se apunta en quiz/estado-bot.json (lo hace subir_quiz.py).
 """
 import json
 import re
@@ -15,7 +15,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 ESTADO = AQUI / "estado-bot.json"
 HOY = AQUI / "hoy"
-TEMAS = {"anime": "animes.txt", "personaje": "personajes.txt", "pista": "animes.txt"}
+TEMAS = {"equipo": "equipos.txt", "jugador": "jugadores.txt", "pista": "equipos.txt"}
 # varias pistas por turno (13/12): la misma música en todos los vídeos cuenta como contenido repetitivo
 # (archivo, nombre para el crédito, volumen para que suenen igual)
 MUSICAS = [
@@ -37,7 +37,7 @@ PRON = sorted((tuple(l.strip().split("|", 1)) for l in (AQUI / "pronunciacion.tx
 
 
 def suena(txt):
-    """Texto tal como debe decirlo la voz (nombres japoneses/ingleses con letras españolas)."""
+    """Texto tal como debe decirlo la voz (nombres extranjeros con letras españolas)."""
     for a, b in PRON:
         txt = txt.replace(a, b)
     return txt
@@ -48,8 +48,8 @@ PREGUNTAS = [["Esta es fácil."], ["¿Y esta?", "Otra sencilla."], ["Nivel medio
              ["Ahora se pone difícil.", "Piénsalo bien."], ["Solo para expertos.", "¿Te la sabes?"], ["¡La imposible!"]]
 
 
-def esconder(dato, nombre, tipo="anime"):
-    """Pista: el dato curioso empezando por «Este anime…» / «Este personaje…» en vez del nombre.
+def esconder(dato, nombre, tipo="equipo"):
+    """Pista: el dato curioso empezando por «Este equipo…» / «Este jugador…» en vez del nombre.
     None si el dato no empieza por el nombre o si queda alguna palabra del nombre (se regalaría)."""
     if not dato.lower().startswith(nombre.lower()):
         return None
@@ -62,9 +62,9 @@ def esconder(dato, nombre, tipo="anime"):
 
 def cargar(tema):
     cosas = []
-    if tema == "pista":   # animes y personajes que tienen dato curioso con el que se puede dar una pista
+    if tema == "pista":   # equipos y jugadores que tienen dato curioso con el que se puede dar una pista
         vistos = set()
-        for fich, tipo in (("personajes.txt", "personaje"), ("animes.txt", "anime")):
+        for fich, tipo in (("jugadores.txt", "jugador"), ("equipos.txt", "equipo")):
             for linea in (AQUI / fich).read_text(encoding="utf-8").splitlines():
                 if linea.count("|") == 2 and not linea.startswith("#"):
                     e, r, d = (x.strip() for x in linea.split("|"))
@@ -120,14 +120,14 @@ def receta(tema, elegidos, cosas, rnd, previos, n):
         rnd.shuffle(ops)
         rondas.append({"emojis": c["emojis"], "opciones": ops, "correcta": ops.index(c["nombre"]), "pais": c["nombre"], "dato": DATOS.get(c["nombre"], ""),
                        "pregunta": rnd.choice(PREGUNTAS[[0, 1, 2, 5][i] if len(elegidos) == 4 else i]) if tema != "pista" else "Pista: " + suena(c["pista"]), "respuesta": f"¡{c['nombre']}!", "respuesta_voz": f"¡{suena(c['nombre'])}!", "dato_voz": suena(DATOS.get(c["nombre"], ""))})
-    art = {"anime": "el anime", "personaje": "el personaje", "pista": "el anime o personaje"}[tema]
-    plural = {"anime": "animes", "personaje": "personajes", "pista": "animes y personajes"}[tema]
+    art = {"equipo": "el equipo", "jugador": "el jugador", "pista": "el equipo o jugador"}[tema]
+    plural = {"equipo": "equipos", "jugador": "jugadores", "pista": "equipos y jugadores"}[tema]
     escondidas = "escondidos"
     if tema == "pista":
         for ro, c in zip(rondas, elegidos):
             ro["pista"] = c["pista"]
             ro["dato"] = ro["dato_voz"] = ""   # la pista ya ES el dato: no se repite
-    sombra = tema == "personaje"
+    sombra = False
     formato = "abierto" if n % 3 == 2 else "opciones"   # 1 de cada 3 sin opciones A/B/C
     intro = rnd.choice([f"¡Adivina {art} solo con emojis! ¿Llegas a la seis?",
                         f"Seis retos de emojis. ¿Adivinas {art}?",
@@ -136,14 +136,10 @@ def receta(tema, elegidos, cosas, rnd, previos, n):
                         f"Empieza fácil y termina imposible. ¿Adivinas {art}?",
                         f"Mira los emojis y piensa rápido. ¿Cuál es {art}?",
                         f"Reto de {plural} con emojis. ¡Apunta tus aciertos!"])
-    if sombra:
-        intro = rnd.choice(["¡Adivina el personaje por su silueta! ¿Llegas al seis?",
-                            "Seis personajes de anime escondidos en la sombra. ¡Vamos!",
-                            "Mira la sombra y piensa rápido. ¿Quién es?"])
     if tema == "pista":
-        intro = rnd.choice(["Hoy no hay emojis: solo una pista. ¿Adivinas el anime o el personaje?",
+        intro = rnd.choice(["Hoy no hay emojis: solo una pista. ¿Adivinas el equipo o el jugador?",
                             "Seis pistas, seis respuestas. ¡Lee rápido y piensa más rápido!",
-                            "Reto de pistas de anime. ¿Llegas a la seis?"])
+                            "Reto de pistas de fútbol. ¿Llegas a la seis?"])
     if formato == "abierto" and tema != "pista":
         intro = rnd.choice([f"Hoy sin opciones. ¿Adivinas {art} solo con emojis?",
                             f"Modo difícil: seis {plural} y ninguna opción. ¡Vamos!"])
@@ -154,10 +150,10 @@ def receta(tema, elegidos, cosas, rnd, previos, n):
     gancho = rnd.choice(["¿Llegas a la 6?", "¿Cuántas sacas?", "3 segundos cada una", "De fácil a imposible", "¿Puedes con la última?"])
     if formato == "abierto":
         gancho = "¡SIN opciones!"
-    icono = {"anime": "🍥", "personaje": "👤", "pista": "🔎"}[tema]
+    icono = {"equipo": "⚽", "jugador": "👟", "pista": "🔎"}[tema]
     e = ["".join(c["emojis"]) for c in elegidos]
     e = e + [e[-1]] * (6 - len(e))   # (variante corta: 4 retos)
-    titulos = [f"Adivina {art} {"por su silueta" if sombra else "con emojis"} {icono} ¿Llegas a la 6?",
+    titulos = [f"Adivina {art} con emojis {icono} ¿Llegas a la 6?",
                f"{e[3]} ¿Qué {tema} es? 6 retos de emojis",
                f"{e[0]} Empieza fácil… y acaba en {e[5]}",
                f"¿Reconoces {art} en {e[2]}? {icono}",
@@ -175,8 +171,8 @@ def receta(tema, elegidos, cosas, rnd, previos, n):
                    f"6 {plural} {escondidas} y ninguna pista {e[4]}",
                    f"¿Te atreves sin opciones? {e[5]} {icono}"]
     if tema == "pista":
-        titulos = ["🔎 Adivina el anime con una pista ¿Llegas a la 6?", "🔎 6 pistas de anime: ¿cuántas sabes?", "¿Sabes de anime? Pistas de fácil a imposible 🔎",
-                   "🔎 Solo una pista: ¿qué anime o personaje es?", "Reto de pistas de anime 🍥 ¿Llegas a la 6?", "🔎 Lee la pista y adivina el anime"]
+        titulos = ["🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 6?", "🔎 6 pistas de fútbol: ¿cuántas sabes?", "¿Sabes de fútbol? Pistas de fácil a imposible ⚽",
+                   "🔎 Solo una pista: ¿qué equipo o jugador es?", "Reto de pistas de fútbol ⚽ ¿Llegas a la 6?", "🔎 Lee la pista y adivina ⚽"]
     titulo = sin_repetir(titulos, previos, rnd) + " #shorts"
     pregunta_abajo = rnd.choice(["¿Cuántas acertaste? 👇 Escríbelo en los comentarios.",
                                  "¿Cuál fue la más difícil? 👇 Cuéntamelo abajo.",
@@ -186,17 +182,17 @@ def receta(tema, elegidos, cosas, rnd, previos, n):
     if tema == "pista":
         lista = "\n".join(f"{i + 1}. {c['pista']} → {c['nombre']}" for i, c in enumerate(elegidos))
     descripcion = (f"{pregunta_abajo}\n\nRespuestas:\n{lista}\n\n"
-                   f"#anime #quiz #adivina #shorts\n\nMúsica: «{pista[1]}» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.")
+                   f"#futbol #quiz #adivina #shorts\n\nMúsica: «{pista[1]}» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.")
     corto = len(elegidos) == 4
     if corto:   # los textos hablan de «6»/«seis» retos: ajustarlos a 4
         ad = lambda x: re.sub(r"\b6\b", "4", x).replace("seis", "cuatro").replace("Seis", "Cuatro")
         titulo, gancho, pregunta_abajo, intro, outro, descripcion = (ad(x) for x in (titulo, gancho, pregunta_abajo, intro, outro, descripcion))
     return {
         "variante": "corto-directo" if corto else "largo-intro", "directo": corto,
-        "modo": tema, "tema": tema, "tema_visible": "anime o personaje" if tema == "pista" else tema, "sombra": sombra, "voz": "es-MX-JorgeNeural", "ritmo": "+8%", "musica": pista[0], "vol": pista[2],
+        "modo": tema, "tema": tema, "tema_visible": "equipo o jugador" if tema == "pista" else tema, "sombra": sombra, "voz": "es-MX-JorgeNeural", "ritmo": "+8%", "musica": pista[0], "vol": pista[2],
         "intro": intro, "outro": outro, "formato": formato, "gancho": gancho, "estilo": n % 3, "rondas": rondas, "claves": [f"{tema}:{c['nombre']}" for c in elegidos],
         "youtube": {"titulo": titulo[:100], "descripcion": descripcion,
-                    "etiquetas": ["adivina el anime", "quiz de anime", "anime", "adivina " + art, "quiz", "trivia", "otaku", "reto"]},
+                    "etiquetas": ["adivina el equipo", "quiz de fútbol", "fútbol", "adivina " + art, "quiz", "trivia", "futbol", "reto"]},
     }
 
 

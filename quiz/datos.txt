@@ -1,309 +1,60 @@
-# Dato curioso (se oye y se lee tras la respuesta): nombre exacto | dato
-One Piece|One Piece es uno de los mangas más vendidos de la historia.
-Naruto|Naruto se publicó como manga durante unos quince años.
-Dragon Ball|Su autor, Akira Toriyama, se inspiró en el clásico Viaje al Oeste.
-Pokémon|Pokémon empezó como videojuego en Japón en el año 1996.
-Sailor Moon|Sailor Moon popularizó a las guerreras mágicas en los años noventa.
-Death Note|El manga de Death Note lo dibujó Takeshi Obata.
-Demon Slayer|La película Mugen Train llegó a ser la más taquillera de Japón.
-Ataque a los Titanes|El manga terminó en 2021, después de doce años.
-Haikyuu|Haikyuu trata de voleibol, un deporte muy popular en los institutos de Japón.
-Doraemon|Doraemon es un gato robot que viaja desde el siglo veintidós.
-Shin-chan|Shin-chan tiene cinco años en la historia.
-Mi vecino Totoro|Totoro es la mascota del Studio Ghibli.
-El viaje de Chihiro|Ganó el Óscar a la mejor película de animación en 2003.
-Neon Genesis Evangelion|Evangelion se estrenó en televisión en 1995.
-Fullmetal Alchemist|Los hermanos Elric buscan recuperar sus cuerpos con la alquimia.
-Cowboy Bebop|Cowboy Bebop mezcla ciencia ficción con música de jazz.
-Pikachu|Pikachu es el Pokémon más famoso y la mascota de la franquicia.
-Goku|Goku es un saiyajin que llegó a la Tierra siendo un bebé.
-Luffy|Luffy se comió una fruta del diablo que le hizo de goma.
-Naruto|Naruto se publicó como manga durante unos quince años.
-Doraemon|Doraemon es un gato robot que viaja desde el siglo veintidós.
-Totoro|Totoro es la mascota del Studio Ghibli.
-Sasuke|Sasuke pertenece al clan Uchiha, famoso por su Sharingan.
-Zoro|Zoro lucha usando tres espadas a la vez.
-Chopper|Chopper es el médico de los Sombrero de Paja.
-Vegeta|Vegeta es el príncipe de los saiyajin.
-Saitama|Saitama derrota a casi todos sus enemigos de un solo puñetazo.
-Dragon Ball Z|Dragon Ball Z continúa la historia de Goku ya siendo adulto.
-Detective Conan|Conan es un detective adolescente que fue encogido a cuerpo de niño.
-Supercampeones|Esta serie de fútbol inspiró a muchos jugadores reales.
-Ponyo|Ponyo es una película del Studio Ghibli sobre un pez que quiere ser niña.
-JoJo's Bizarre Adventure|JoJo es famosa por sus poses y por su estilo muy original.
-Black Clover|Asta, el protagonista, no tiene magia y entrena con una espada.
-Tokyo Revengers|Su protagonista viaja en el tiempo para salvar a sus amigos.
-Inuyasha|Inuyasha es mitad humano y mitad demonio.
-Blue Lock|Blue Lock busca crear al delantero más egoísta del mundo.
-La princesa Mononoke|Es una de las películas más famosas de Hayao Miyazaki.
-El castillo ambulante|Está basada en una novela de la autora Diana Wynne Jones.
-Los Siete Pecados Capitales|Sus protagonistas son siete caballeros con nombres de pecados.
-Lupin III|Lupin III es el nieto de un famoso ladrón de novela.
-Violet Evergarden|Violet trabaja escribiendo cartas por otras personas.
-Your Lie in April|Esta historia gira alrededor de la música clásica y el violín.
-Re:Zero|Su protagonista vuelve al pasado cada vez que muere.
-Mob Psycho 100|Mob es un chico con enormes poderes psíquicos.
-Frieren|Frieren es una elfa maga que vive mucho más que sus amigos.
-Cyberpunk Edgerunners|Se ambienta en el mismo mundo que el videojuego Cyberpunk 2077.
-Assassination Classroom|Los alumnos intentan matar a su profesor, un pulpo amarillo.
-The Promised Neverland|Sus protagonistas son niños que descubren el secreto de su orfanato.
-Fire Force|Los bomberos de esta serie luchan contra personas que arden.
-Akira|Akira es una película de ciencia ficción muy influyente de 1988.
-Ghost in the Shell|Su protagonista es una agente cibernética del futuro.
-Piccolo|Piccolo es un namekiano que acabó siendo maestro de Gohan.
-Charizard|Charizard es la evolución final de Charmander.
-Snorlax|Snorlax se pasa casi todo el día durmiendo.
-Nezuko|Nezuko es la hermana de Tanjiro y lleva una caña de bambú en la boca.
-Usopp|Usopp es el tirador y gran mentiroso de los Sombrero de Paja.
-Nami|Nami es la navegante de los Sombrero de Paja.
-Krilin|Krilin es el mejor amigo de Goku desde que eran niños.
-Freezer|Freezer es el gran villano de la saga de Namek.
-Itachi|Itachi es el hermano mayor de Sasuke.
-Levi|Levi es considerado el soldado más fuerte de la humanidad.
-Mikasa|Mikasa lleva siempre una bufanda roja.
-Zenitsu|Zenitsu lucha mejor cuando se queda dormido.
-Inosuke|Inosuke lleva una máscara de cabeza de jabalí.
-Gojo Satoru|Gojo lleva una venda o gafas negras y se considera el más fuerte.
-All Might|All Might es el símbolo de la paz en My Hero Academia.
-Killua|Killua viene de una familia de asesinos.
-Franky|Franky es el carpintero cyborg de los Sombrero de Paja.
-Brook|Brook es un esqueleto que toca el violín.
-Ace|Ace es el hermano de Luffy.
-Sukuna|Sukuna es el rey de las maldiciones.
-Roy Mustang|Roy Mustang usa la alquimia del fuego.
-Kenshin|Kenshin lleva una espada de filo invertido para no matar.
-Rem|Rem es una de las criadas más queridas de Re:Zero.
-Zero Two|Zero Two es la protagonista de Darling in the Franxx.
-Shanks|Shanks le dio su sombrero de paja a Luffy.
-Trafalgar Law|Law puede cortar y mover objetos con su poder.
-Doflamingo|Doflamingo lleva un abrigo de plumas rosas.
-Calcifer|Calcifer es el demonio de fuego que mueve el castillo.
-Hisoka|Hisoka es un mago excéntrico de Hunter x Hunter.
-Kurapika|Kurapika busca vengar a su clan.
-Gaara|Gaara controla la arena.
-Jiraiya|Jiraiya es el maestro de Naruto.
-Ash|Ash sueña con ser maestro Pokémon.
-Shin-chan|Shin-chan tiene cinco años y es muy travieso.
-Dragon Ball Super|Dragon Ball Super continúa la historia después de la saga de Majin Buu.
-Dragon Ball GT|Dragon Ball GT no está basada en el manga de Akira Toriyama.
-Bleach: Thousand-Year Blood War|Esta serie adapta el último arco del manga de Bleach.
-Hell's Paradise|Sus protagonistas buscan en una isla el elixir de la vida.
-Kaiju No. 8|Su protagonista trabaja limpiando los restos de monstruos gigantes.
-Sakamoto Days|Su protagonista es un exasesino que ahora atiende una tienda.
-Soul Eater|En Soul Eater, las armas se convierten en personas y luchan junto a su compañero.
-D.Gray-man|Sus protagonistas son exorcistas que luchan contra unos monstruos llamados akumas.
-Baki|Baki trata de luchadores que quieren ser los más fuertes del mundo.
-Kengan Ashura|En esta serie, las empresas resuelven sus disputas con combates.
-El puño de la Estrella del Norte|Es famosa por la frase: ya estás muerto.
-Yu Yu Hakusho|Su protagonista vuelve de la muerte para ser detective espiritual.
-Black Lagoon|Black Lagoon sigue a una banda de mercenarios en el sudeste asiático.
-Trigun|Su protagonista, Vash, es un pistolero que no quiere matar a nadie.
-Samurai Champloo|Mezcla historias de samuráis con música hip hop.
-Magi|Magi está inspirada en cuentos de Las mil y una noches.
-Noragami|Su protagonista es un dios menor que sueña con tener su propio templo.
-Blue Exorcist|Su protagonista es hijo de Satanás y quiere ser exorcista.
-Akame ga Kill|Su protagonista se une a un grupo de asesinos para derrocar al imperio.
-Inazuma Eleven|Inazuma Eleven mezcla el fútbol con técnicas especiales.
-Yowamushi Pedal|Yowamushi Pedal trata de un club de ciclismo de instituto.
-Free!|Free! trata de un club de natación.
-El príncipe del tenis|Esta serie cuenta la historia de un joven prodigio del tenis.
-Ace of Diamond|Ace of Diamond trata de un equipo de béisbol de instituto.
-El tiempo contigo|Es una película del director Makoto Shinkai.
-Una voz silenciosa|Habla del acoso escolar y del lenguaje de signos.
-Horimiya|Horimiya cuenta la vida secreta de dos compañeros de clase.
-Kimi ni Todoke|Es una historia romántica entre dos estudiantes muy distintos.
-Nana|Nana trata de dos jóvenes con el mismo nombre y de grupos de música.
-Ouran High School Host Club|Su protagonista se mete por accidente en un club de chicos guapos.
-K-On!|K-On! trata de un club de música ligera de instituto.
-Spice and Wolf|Trata de un mercader y una diosa lobo.
-Chobits|Chobits habla de ordenadores con forma humana.
-Haruhi Suzumiya|La melancolía de Haruhi Suzumiya mezcla ciencia ficción y vida escolar.
-Hyouka|Hyouka es una serie de pequeños misterios en un club de literatura.
-Angel Beats|Angel Beats ocurre en un instituto que está entre la vida y la muerte.
-Anohana|Anohana trata de un grupo de amigos que se reúne tras la muerte de una de ellas.
-My Dress-Up Darling|Su protagonista quiere ser maestro de muñecas tradicionales.
-Mushoku Tensei|Su protagonista renace en un mundo de magia.
-Slime|Su protagonista renace como un slime en otro mundo.
-El ascenso del héroe del escudo|Su protagonista es un héroe que solo puede usar un escudo.
-No Game No Life|Sus protagonistas son dos hermanos genios de los videojuegos.
-Delicious in Dungeon|Sus aventureros cocinan los monstruos que encuentran.
-Record of Ragnarok|Enfrenta a dioses contra humanos en combates uno contra uno.
-Goblin Slayer|Su protagonista se dedica solo a cazar goblins.
-Fate/stay night|Es una historia de magos que invocan a héroes legendarios.
-Little Witch Academia|Trata de una chica que sueña con ser como su bruja favorita.
-Psycho-Pass|En esta serie, un sistema mide la peligrosidad de las personas.
-Gurren Lagann|Es famosa por la frase: ¿quién demonios crees que soy?
-Macross|Macross mezcla naves que se transforman con música.
-Capitán Harlock|Capitán Harlock es un pirata espacial con bandera de calavera.
-Darling in the Franxx|Sus protagonistas pilotan robots en pareja.
-Dr. Slump|Dr. Slump fue creado por Akira Toriyama, el autor de Dragon Ball.
-Astroboy|Astroboy es un niño robot creado por Osamu Tezuka.
-Monster|Monster es un thriller sobre un médico que salvó la vida a un niño.
-Another|Another ocurre en una clase que parece estar maldita.
-Higurashi|Higurashi ocurre en un pueblo donde pasan cosas misteriosas.
-Mirai Nikki|Sus participantes juegan con diarios que predicen el futuro.
-Erased|Erased trata de un hombre que vuelve al pasado para evitar un crimen.
-Death Parade|Death Parade ocurre en un bar donde se juzga a los muertos.
-Zom 100|Su protagonista hace una lista de cosas por hacer durante un apocalipsis zombi.
-Saiki K|Su protagonista tiene poderes psíquicos, pero solo quiere una vida normal.
-Cells at Work!|Esta serie cuenta el cuerpo humano como si fuera una ciudad de células.
-Grand Blue|Grand Blue ocurre en un club de buceo universitario.
-Heidi|Heidi vive con su abuelo en los Alpes.
-Marco|Marco viaja de Italia a Argentina para buscar a su madre.
-Zatch Bell|En Zatch Bell, unos niños llamados mamodo luchan para ser el rey.
-Nausicaä|Nausicaä fue dirigida por Hayao Miyazaki.
-Laputa|Laputa trata de una ciudad flotante.
-Porco Rosso|Su protagonista es un piloto con cara de cerdo.
-Susurros del corazón|En esta película aparece el gato conocido como el Barón.
-El niño y la garza|Es una película de Hayao Miyazaki estrenada en 2023.
-Arrietty|Arrietty trata de unos seres diminutos que viven en una casa.
-La tumba de las luciérnagas|Está ambientada en la Segunda Guerra Mundial.
-El viento se levanta|Trata sobre el ingeniero que diseñó aviones de guerra.
-Los diarios de la boticaria|Su protagonista es una joven boticaria que resuelve misterios en un palacio.
-Mashle|Su protagonista no tiene magia y lo resuelve todo con músculos.
-Tower of God|Un joven entra en una torre para encontrar a su amiga.
-Eminence in Shadow|Su protagonista sueña con ser el poder oculto detrás de las sombras.
-Jujutsu Kaisen|Su protagonista se traga el dedo de un demonio muy poderoso.
-Hunter x Hunter|Su protagonista, Gon, busca a su padre, que es cazador.
-My Hero Academia|En este mundo casi todos nacen con un poder llamado singularidad.
-Bleach|Su protagonista, Ichigo, se convierte en un segador de almas.
-Yu-Gi-Oh|Su protagonista juega a un juego de cartas con un rompecabezas del milenio.
-Digimon|Sus protagonistas son niños con monstruos digitales como compañeros.
-Los Caballeros del Zodiaco|Sus guerreros luchan con armaduras inspiradas en las constelaciones.
-Fairy Tail|Fairy Tail trata de un gremio de magos muy unidos.
-Spy x Family|Es una familia falsa formada por un espía, una asesina y una telépata.
-One Punch Man|Su protagonista gana cualquier combate con un solo puñetazo.
-Tokyo Ghoul|Su protagonista se convierte en mitad humano y mitad ghoul.
-Dr. Stone|La humanidad fue convertida en piedra y un joven científico quiere reconstruir la civilización.
-Sakura Cazadora de Cartas|Sakura debe recuperar unas cartas mágicas que se escaparon.
-Sword Art Online|Sus jugadores quedan atrapados dentro de un videojuego.
-Chainsaw Man|Su protagonista se fusiona con un perro demonio con motosierras.
-Steins;Gate|Es una historia de viajes en el tiempo que empieza con un microondas.
-Code Geass|Su protagonista recibe un poder para obligar a la gente a obedecer.
-Your Name|Dos jóvenes intercambian sus cuerpos sin conocerse.
-Vinland Saga|Está inspirada en los vikingos de la historia real.
-Berserk|Berserk es un manga oscuro de fantasía muy influyente.
-Mushishi|Mushishi trata de unos seres misteriosos llamados mushi.
-Gintama|Gintama mezcla samuráis, extraterrestres y mucha comedia.
-Slam Dunk|Slam Dunk popularizó el baloncesto en Japón.
-Ippo|Ippo es un chico tímido que descubre el boxeo.
-Naruto Shippuden|Continúa la historia de Naruto cuando ya es adolescente.
-Beyblade|En Beyblade se pelea con peonzas de combate.
-Nicky la aprendiz de bruja|Es una película de Studio Ghibli sobre una bruja que reparte pedidos.
-Boruto|Boruto es el hijo de Naruto.
-Kuroko no Basket|Su protagonista es un jugador casi invisible en la cancha.
-Ranma 1/2|Ranma se convierte en chica al mojarse con agua fría.
-Samurai X|Su protagonista es un antiguo asesino que ahora quiere proteger a la gente.
-Gundam|Gundam es una de las sagas de robots gigantes más famosas.
-Solo Leveling|Su protagonista es el cazador más débil, pero sube de nivel sin parar.
-Yo-kai Watch|Un reloj especial permite ver a los yo-kai, unos espíritus traviesos.
-Bakugan|En Bakugan se juega con bolas que se abren y liberan monstruos.
-Hamtaro|Hamtaro es un hámster que vive aventuras con sus amigos.
-Mazinger Z|Mazinger Z es un clásico de los robots gigantes pilotados.
-Candy Candy|Candy Candy cuenta la vida de una huérfana y su búsqueda de amor.
-Fruits Basket|Una familia se transforma en animales del zodiaco chino.
-Toradora|Toradora es una comedia romántica con dos protagonistas de carácter fuerte.
-Konosuba|Sus héroes son un grupo muy torpe en un mundo de fantasía.
-Overlord|Su protagonista queda atrapado en su videojuego como un esqueleto poderoso.
-Dandadan|Mezcla fantasmas y extraterrestres con comedia y acción.
-Oshi no Ko|Trata del mundo de los ídolos y del espectáculo en Japón.
-Parasyte|Sus protagonistas conviven con extraños seres que parasitan cuerpos humanos.
-GTO|Su protagonista es un exmotero que quiere ser el mejor profesor.
-Initial D|Initial D trata de carreras de coches en las montañas.
-Shaman King|Los chamanes de esta serie hablan con los espíritus.
-Clannad|Clannad es famosa por ser un drama muy emotivo.
-Made in Abyss|Trata de una niña que baja a un enorme abismo misterioso.
-Kaguya-sama|Dos estudiantes brillantes intentan que el otro se declare primero.
-Bocchi the Rock|Su protagonista es una guitarrista muy tímida.
-Dragon Quest: La aventura de Dai|Está basada en la famosa saga de videojuegos Dragon Quest.
-Anya|Anya puede leer la mente de los demás.
-Tanjiro|Tanjiro lleva unos pendientes de hanafuda.
-Sanji|Sanji es el cocinero de los Sombrero de Paja.
-Natsu|Natsu es un mago que escupe fuego.
-Edward Elric|Edward perdió un brazo y una pierna al intentar la alquimia prohibida.
-Ichigo|Ichigo tiene el pelo naranja y es un segador de almas.
-Deku|Deku nació sin poderes y los recibe de All Might.
-Gon|Gon sueña con encontrar a su padre.
-Denji|Denji trabaja como cazador de demonios con su perro motosierra.
-Hanamichi Sakuragi|Hanamichi tiene el pelo rojo y empieza a jugar al baloncesto para impresionar a una chica.
-Kakashi|Kakashi lleva una máscara y es profesor de Naruto.
-Kurama|Kurama es el zorro de nueve colas que vive dentro de Naruto.
-Seiya|Seiya es el caballero de Pegaso.
-Lelouch|Lelouch es el protagonista de Code Geass.
-Spike Spiegel|Spike es un cazarrecompensas de Cowboy Bebop.
-Gintoki|Gintoki es un samurái perezoso al que le encantan los dulces.
-Ginko|Ginko es un especialista en mushi y tiene el pelo blanco.
-Bulma|Bulma es una científica que ayuda a Goku a encontrar las bolas de dragón.
-Gengar|Gengar es un Pokémon de tipo fantasma.
-Meowth|Meowth es el Pokémon que habla en el Equipo Rocket.
-Eevee|Eevee puede evolucionar de muchas formas.
-Jigglypuff|Jigglypuff canta y duerme a todos los que la escuchan.
-Hinata|Hinata es la tímida chica que está enamorada de Naruto.
-Eren|Eren es el protagonista de Ataque a los Titanes.
-Light Yagami|Light encuentra una libreta que mata a quien se escribe en ella.
-Bakugo|Bakugo explota todo lo que toca.
-Nico Robin|Robin es la arqueóloga de los Sombrero de Paja.
-Trunks|Trunks viaja desde el futuro para avisar a Goku.
-L|L es un detective que se sienta de forma muy rara.
-Yuji Itadori|Yuji tiene una fuerza física enorme.
-Todoroki|Todoroki puede usar hielo con un lado y fuego con el otro.
-Asta|Asta grita mucho y quiere ser el rey mago.
-Alphonse Elric|Alphonse tiene su alma dentro de una armadura.
-Meliodas|Meliodas es el capitán de los Siete Pecados Capitales.
-Yor Forger|Yor es una asesina que trabaja en secreto.
-Loid Forger|Loid es un espía que finge ser un padre de familia.
-Makima|Makima es una misteriosa jefa de los cazadores de demonios.
-Boa Hancock|Boa Hancock es la emperatriz pirata.
-Naruto Uzumaki|Naruto sueña con ser Hokage.
-Charmander|Charmander tiene una llama en la cola.
-Bulbasaur|Bulbasaur lleva una semilla en la espalda.
-Squirtle|Squirtle es un Pokémon tortuga de agua.
-Sakura Haruno|Sakura es una ninja médica del equipo de Naruto.
-Gohan|Gohan es el hijo de Goku.
-Ichigo Kurosaki|Ichigo Kurosaki tiene una espada gigante llamada Zangetsu.
-Erza|Erza es famosa por cambiar de armadura.
-Oliver Atom|Oliver Atom es el capitán de su equipo de fútbol.
-Hinata Shoyo|Hinata es un chico bajito que salta muy alto jugando al voleibol.
-Minato|Minato es el padre de Naruto y fue el cuarto Hokage.
-Madara|Madara es uno de los villanos más poderosos de Naruto.
-Alucard|Alucard es un poderoso vampiro de la serie Hellsing.
-Senku|Senku usa la ciencia para reconstruir el mundo.
-Okabe|Okabe se cree un científico loco y viaja en el tiempo.
-Vash|Vash es un pistolero que no quiere matar a nadie.
-Guts|Guts lleva una espada enorme y un brazo mecánico.
-Griffith|Griffith es el líder de la Banda del Halcón.
-Kiki|Kiki es la bruja que viaja con su gato negro, Jiji.
-Baron|El Barón es un gato elegante con sombrero y bastón.
-San|San es la joven criada por lobos en La princesa Mononoke.
-Howl|Howl es un mago que vive en un castillo ambulante.
-Chihiro|Chihiro trabaja en una casa de baños para espíritus.
-Boruto Uzumaki|Boruto es el hijo de Naruto y Hinata.
-Kaneda|Kaneda es el motero protagonista de Akira.
-Motoko Kusanagi|La Mayor Kusanagi es la protagonista de Ghost in the Shell.
-Violet|Violet tiene unas manos mecánicas y escribe cartas.
-Koro-sensei|Koro-sensei es un profesor con forma de pulpo amarillo.
-Muzan|Muzan es el líder de los demonios en Demon Slayer.
-Rengoku|Rengoku es el pilar de la llama.
-Shinobu|Shinobu es la pilar de los insectos.
-Muichiro|Muichiro es el pilar de la niebla.
-Hamtaro|Hamtaro es un hámster que vive con una niña y se reúne con sus amigos.
-Tsubasa|Tsubasa es el protagonista de Supercampeones y sueña con ganar el Mundial.
-Ryoma|Ryoma es un prodigio del tenis en El príncipe del tenis.
-Taiga Kagami|Kagami es un jugador de baloncesto que salta muy alto.
-Sung Jinwoo|Sung Jinwoo es el protagonista de Solo Leveling.
-Rei Ayanami|Rei Ayanami es una piloto callada de Neon Genesis Evangelion.
-Shinji Ikari|Shinji es el piloto de Evangelion que no quiere subir al robot.
-Asuka|Asuka es la piloto pelirroja de Evangelion.
-Bocchi|Bocchi es una guitarrista tan tímida que se esconde en cajas.
-Ranma|Ranma se transforma en chica con agua fría.
-Jiji|Jiji es el gato negro y bromista de la bruja Kiki.
-Nobita|Nobita es el niño que recibe la ayuda de Doraemon.
-Shizuka|Shizuka es la amiga de Nobita.
-Gigante|Gigante es el matón del grupo de Nobita y le encanta cantar.
-Suneo|Suneo es el amigo presumido de Nobita.
-Mewtwo|Mewtwo fue creado a partir del ADN de Mew.
-Raichu|Raichu es la evolución de Pikachu.
-Psyduck|Psyduck es un pato amarillo que siempre tiene dolor de cabeza.
-Magikarp|Magikarp evoluciona en Gyarados.
-Misty|Misty es una líder de gimnasio que viaja con Ash.
-Brock|Brock es un amigo de Ash que viaja con él.
+# Dato curioso: nombre exacto | dato (empieza por el nombre para que sirva de pista)
+Real Madrid|Real Madrid es el club con más Copas de Europa.
+Barcelona|Barcelona juega de azul y grana y su lema es «Más que un club».
+Boca Juniors|Boca Juniors juega en el estadio conocido como La Bombonera.
+River Plate|River Plate juega en el estadio Monumental.
+Manchester United|Manchester United es conocido como los Diablos Rojos.
+Manchester City|Manchester City viste de celeste.
+Liverpool|Liverpool tiene como himno la canción You'll Never Walk Alone.
+Paris Saint-Germain|Paris Saint-Germain juega en el Parque de los Príncipes.
+Bayern Múnich|Bayern Múnich es el club con más ligas de Alemania.
+Juventus|Juventus es conocido como la Vieja Señora.
+Milan|Milan viste de rojo y negro.
+Inter de Milán|Inter de Milán comparte estadio con su gran rival de la ciudad.
+Arsenal|Arsenal tiene un cañón en su escudo.
+Chelsea|Chelsea juega en el estadio de Stamford Bridge, en Londres.
+Atlético de Madrid|Atlético de Madrid es conocido como el equipo colchonero.
+Borussia Dortmund|Borussia Dortmund es famoso por su grada llamada el Muro Amarillo.
+Tottenham|Tottenham tiene un gallo en su escudo.
+Ajax|Ajax es famoso por su cantera de jugadores en Ámsterdam.
+Benfica|Benfica tiene un águila como símbolo.
+Oporto|Oporto tiene un dragón en su escudo.
+América de México|América de México es conocido como las Águilas.
+Chivas de Guadalajara|Chivas de Guadalajara juega solo con futbolistas mexicanos.
+Cruz Azul|Cruz Azul es conocido como la Máquina Cementera.
+Independiente|Independiente es el club con más Copas Libertadores.
+Peñarol|Peñarol viste de amarillo y negro.
+Flamengo|Flamengo es uno de los clubes con más hinchas de Brasil.
+Santos|Santos es el club donde brilló Pelé.
+Corinthians|Corinthians es uno de los clubes más populares de la ciudad de São Paulo.
+Celtic|Celtic viste con rayas horizontales verdes y blancas.
+Nápoles|Nápoles es el club donde Maradona se hizo leyenda.
+Roma|Roma tiene una loba en su escudo.
+Valencia|Valencia tiene un murciélago en su escudo.
+Athletic Club|Athletic Club juega con futbolistas formados en el fútbol vasco.
+Inter de Miami|Inter de Miami viste de rosa.
+Messi|Messi ganó el Mundial de Qatar 2022 con Argentina.
+Cristiano Ronaldo|Cristiano Ronaldo nació en la isla portuguesa de Madeira.
+Neymar|Neymar empezó su carrera en el Santos de Brasil.
+Mbappé|Mbappé ganó el Mundial de 2018 con solo diecinueve años.
+Haaland|Haaland es un delantero noruego que nació en Inglaterra.
+Pelé|Pelé ganó tres Mundiales con Brasil.
+Maradona|Maradona marcó el gol de la Mano de Dios en 1986.
+Ronaldinho|Ronaldinho ganó el Balón de Oro en 2005.
+Salah|Salah es la gran estrella del fútbol de Egipto.
+Lewandowski|Lewandowski es el máximo goleador de la historia de Polonia.
+Zidane|Zidane marcó dos goles en la final del Mundial de 1998.
+Modrić|Modrić ganó el Balón de Oro en 2018.
+Luis Suárez|Luis Suárez es el máximo goleador de la historia de Uruguay.
+Ronaldo Nazário|Ronaldo Nazário fue el máximo goleador del Mundial de 2002.
+Dibu Martínez|Dibu Martínez es el portero argentino famoso por sus paradas en los penales.
+Di María|Di María marcó en la final del Mundial de 2022.
+René Higuita|René Higuita hizo famosa la parada del escorpión.
+Iniesta|Iniesta marcó el gol que dio a España el Mundial de 2010.
+Iker Casillas|Iker Casillas fue el capitán de España cuando ganó el Mundial de 2010.
+Buffon|Buffon fue el portero de Italia campeona del mundo en 2006.
+Johan Cruyff|Johan Cruyff fue el gran líder de la Naranja Mecánica.
+Yashin|Yashin es el único portero que ha ganado el Balón de Oro.
+Roberto Carlos|Roberto Carlos era famoso por sus potentes tiros libres.
+Chilavert|Chilavert era un portero paraguayo que marcaba goles.
+Chicharito|Chicharito es un delantero mexicano que jugó en el Manchester United.

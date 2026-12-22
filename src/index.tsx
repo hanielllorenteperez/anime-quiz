@@ -82,8 +82,8 @@ const Fondo: React.FC<{ n: number; emojis: string[]; estilo?: number }> = ({ n, 
 
 const Logo: React.FC<{ t?: number }> = ({ t = 1 }) => (
   <div style={{ display: "flex", alignItems: "center", gap: 12 * t, background: "#fff", padding: `${8 * t}px ${28 * t}px ${8 * t}px ${18 * t}px`, borderRadius: 999, border: `${6 * t}px solid ${TINTA}`, boxShadow: `0 ${7 * t}px 0 ${TINTA}` }}>
-    <Emo e="🍥" size={46 * t} />
-    <Texto size={44 * t} color={TINTA}>ANIME <span style={{ color: "#e11d48" }}>QUIZ</span></Texto>
+    <Emo e="⚽" size={46 * t} />
+    <Texto size={44 * t} color={TINTA}>FÚTBOL <span style={{ color: "#16a34a" }}>QUIZ</span></Texto>
   </div>
 );
 
@@ -166,7 +166,7 @@ const RondaV: React.FC<{ d: Datos; i: number; t: T }> = ({ d, i, t }) => {
     <AbsoluteFill>
       <Fondo n={i} emojis={r.emojis} estilo={d.receta.estilo} />
       <Barra i={i} total={d.receta.rondas.length} f={f} />
-      <Texto size={58} borde={7} style={{ position: "absolute", top: 262, width: 1080 }}>{r.pista ? "¿QUÉ SERÁ?" : d.receta.sombra ? "¿QUIÉN ES?" : "¿QUÉ ANIME ES?"}</Texto>
+      <Texto size={58} borde={7} style={{ position: "absolute", top: 262, width: 1080 }}>{r.pista ? "¿QUÉ SERÁ?" : d.receta.tema === "jugador" ? "¿QUIÉN ES?" : "¿QUÉ EQUIPO ES?"}</Texto>
       <div style={{ position: "absolute", left: 50, top: 370, width: 980, height: 490, borderRadius: 48, background: "linear-gradient(180deg,#fff,#eef2ff)", border: `9px solid ${TINTA}`, boxShadow: `0 14px 0 ${TINTA}`, display: "flex", alignItems: "center", justifyContent: "center", gap: 30, transform: `scale(${0.6 + 0.4 * panel})` }}>
         {r.pista ? <div style={{ padding: "0 50px", textAlign: "center", fontFamily: "Fredoka, sans-serif", fontWeight: 700, fontSize: r.pista.length > 70 ? 62 : 74, lineHeight: 1.18, color: TINTA, transform: `scale(${spring({ frame: f - 3, fps: FPS, config: { damping: 10 } })})` }}>🔎 {r.pista}</div> : r.emojis.map((e, k) => {
           const p = spring({ frame: f - 3 - k * 6, fps: FPS, config: { damping: 8 } });

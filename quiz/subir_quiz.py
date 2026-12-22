@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-r"""Sube un Short de «Anime Quiz» a YouTube (API oficial, gratis) y lo apunta en la libreta.
+r"""Sube un Short de «Quiz de Fútbol» a YouTube (API oficial, gratis) y lo apunta en la libreta.
 
   python quiz/subir_quiz.py quiz/hoy/<nombre>.json salida/<nombre>.mp4 privado|programado
 

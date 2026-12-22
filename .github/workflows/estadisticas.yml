@@ -1,5 +1,5 @@
 # ESTADÍSTICAS (cada 3 horas): suscriptores, vistas, likes y comentarios del canal y de cada Short
-# → estadisticas/videos.json, que Hiam enseña en Agentes › Anime Quiz
+# → estadisticas/videos.json, que Hiam enseña en Agentes › Quiz de Fútbol
 name: Estadisticas quiz
 
 # (11/12) Reescrito para que GitHub registre de nuevo las horas.

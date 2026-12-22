@@ -1,7 +1,7 @@
-# Fábrica del canal «Anime Quiz»: cada día elige 6 Shorts nuevos (6 retos de anime, de fácil a imposible),
+# Fábrica del canal «Quiz de Fútbol»: cada día elige 6 Shorts nuevos (retos de fútbol, de fácil a imposible),
 # hace las voces, los monta y los sube a YouTube programados a horas fijas (quiz/config.json).
 # La tarea diaria NO hace nada mientras quiz/config.json tenga "activa": false.
-name: Fabrica Anime Quiz
+name: Fabrica Quiz de Futbol
 
 on:
   schedule:

@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
 r"""
-BOT DE COMENTARIOS de Anime Quiz (API oficial de YouTube, gratis).
+BOT DE COMENTARIOS de Quiz de Fútbol (API oficial de YouTube, gratis).
 
 Funciona en 3 pasos, una vez al día:
   1) python fabrica/responder_comentarios.py leer
      GitHub Actions lee los comentarios nuevos del canal (los que aún no tienen respuesta nuestra)
      y los deja en comentarios/pendientes.json.
-  2) La tarea de Claude en la nube ("Comentarios – Anime Quiz") lee pendientes.json,
+  2) La tarea de Claude en la nube ("Comentarios – Quiz de Fútbol") lee pendientes.json,
      decide qué hacer con cada uno y escribe comentarios/respuestas.json:
        {"fecha": "AAAA-MM-DD",
         "responder": [{"id": "...", "texto": "..."}],
@@ -31,7 +31,7 @@ from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
 
-CANAL = os.environ.get("YT_CANAL", "UCKMzK_QUegb78pY4qHF8Kdw")  # Anime Quiz
+CANAL = os.environ.get("YT_CANAL", "UCKMzK_QUegb78pY4qHF8Kdw")  # Quiz de Fútbol
 MAX_RESPUESTAS = int(os.environ.get("MAX_RESPUESTAS", "7"))
 CARPETA = "comentarios"
 P_PEND = os.path.join(CARPETA, "pendientes.json")

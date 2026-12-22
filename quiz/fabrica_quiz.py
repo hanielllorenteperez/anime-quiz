@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Fábrica de «Fútbol Quiz» — gratis, sin IAs de pago.
+"""Fábrica de «Quiz de Fútbol» — gratis, sin IAs de pago.
 
   python quiz/fabrica_quiz.py comprobar      -> revisa las listas
   python quiz/fabrica_quiz.py preparar 2     -> deja 2 recetas nuevas en quiz/hoy/*.json

@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
-r"""ESTADÍSTICAS de «Anime Quiz» (API oficial de YouTube, gratis).
+r"""ESTADÍSTICAS de «Quiz de Fútbol» (API oficial de YouTube, gratis).
 
 Cada 3 horas (GitHub Actions, estadisticas.yml) apunta en estadisticas/videos.json, igual que The Sentinel Global:
   - del canal: suscriptores, vistas totales y número de vídeos;
   - de cada Short apuntado en quiz/estado-bot.json: vistas, likes y comentarios.
-Hiam (Agentes › Anime Quiz) lo lee de GitHub y lo enseña debajo de cada miniatura.
+Hiam (Agentes › Quiz de Fútbol) lo lee de GitHub y lo enseña debajo de cada miniatura.
 
 También los últimos comentarios de cada Short y si el canal ya los respondió ("respondido").
 Permiso: OAuth con youtube.upload + youtube.force-ssl (secretos YT_*). Cupo: ~4 unidades de 10.000 cada vez.
@@ -17,7 +17,7 @@ from datetime import datetime, timezone
 
 from googleapiclient.discovery import build
 
-CANAL = os.environ.get("YT_CANAL", "UCKMzK_QUegb78pY4qHF8Kdw")  # Anime Quiz
+CANAL = os.environ.get("YT_CANAL", "UCKMzK_QUegb78pY4qHF8Kdw")  # Quiz de Fútbol
 ULTIMOS = 5
 SALIDA = os.path.join("estadisticas", "videos.json")
 

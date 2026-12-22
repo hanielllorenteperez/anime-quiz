@@ -36,3 +36,6 @@
 - ¿Cuánto sabes de personajes? Pruébalo con emojis 👤 #shorts → https://youtube.com/shorts/qLX44WOvWdU (público el 2026-12-23T01:30:00.000Z UTC)
 - 🔎 Adivina el anime con una pista ¿Llegas a la 4? #shorts → https://youtube.com/shorts/2ZuwcN8iwPE (público el 2026-12-23T13:00:00.000Z UTC)
 - 🤖🔵🚪 Empieza fácil… y acaba en 🐺🍎💰 #shorts → https://youtube.com/shorts/UG-f8Gch8SE (público el 2026-12-23T15:30:00.000Z UTC)
+
+### 2026-12-22 20:34 UTC · pedidos 1 · montados 1 · subida: no · [run](https://github.com/hanielllorenteperez/anime-quiz/actions/runs/51162881326)
+- (nada subido)

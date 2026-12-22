@@ -1,6 +1,6 @@
 {
- "_nota": "ENCENDIDA el 18/12/2026. horas_utc = cuando se hace público cada Short.",
- "activa": true,
+ "_nota": "Pausada el 22/12/2026 para cambiar el canal a fútbol.",
+ "activa": false,
  "por_dia": 6,
  "modo": "programado",
  "horas_utc": ["13:00", "15:30", "18:00", "20:30", "23:00", "01:30"]

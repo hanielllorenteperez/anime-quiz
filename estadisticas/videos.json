@@ -1,17 +1,17 @@
 {
- "leido": "2026-12-22T11:25:29Z",
+ "leido": "2026-12-22T19:35:59Z",
  "canal": {
   "nombre": "Anime Quiz",
   "suscriptores": 0,
   "suscriptores_ocultos": false,
-  "vistas": 312,
-  "videos": 16
+  "vistas": 327,
+  "videos": 19
  },
  "videos": {
   "12OwoyFwF6E": {
    "titulo": "👊🧑‍🦲🦸 ¿Qué anime es? 6 retos de emojis #shorts",
    "visible": "private",
-   "vistas": 1,
+   "vistas": 0,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -51,7 +51,7 @@
   "RSs3jeeluqU": {
    "titulo": "Modo difícil 👤: adivina el personaje sin ayuda #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -99,7 +99,7 @@
   "rwua1ffSZVs": {
    "titulo": "Reto de pistas de anime 🍥 ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -115,7 +115,7 @@
   "Dfes8NVZ3i4": {
    "titulo": "💧🐢🔵 + 5 personajes más para adivinar 👤 #shorts",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -139,14 +139,14 @@
   "lw6qIxn-gYw": {
    "titulo": "Piensa rápido: ¿qué personaje es 💀🎻😂? #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "mdEE4Z_tl9o": {
    "titulo": "🔎 Solo una pista: ¿qué anime o personaje es? #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -154,7 +154,7 @@
   },
   "9v-NaTDKSE4": {
    "titulo": "¿Reconoces el anime en 🗡️❌🏯? 🍥 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -162,7 +162,7 @@
   },
   "wdqVRZQgqqs": {
    "titulo": "🚬🦵🍳 Empieza fácil… y acaba en 🕶️🍡🌸 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,

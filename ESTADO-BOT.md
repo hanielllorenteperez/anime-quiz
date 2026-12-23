@@ -39,3 +39,11 @@
 
 ### 2026-12-22 20:34 UTC · pedidos 1 · montados 1 · subida: no · [run](https://github.com/hanielllorenteperez/anime-quiz/actions/runs/51162881326)
 - (nada subido)
+
+### 2026-12-23 01:07 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/anime-quiz/actions/runs/51213331065)
+- Adivina el jugador con emojis 👟 ¿Llegas a la 4? #shorts → https://youtube.com/shorts/YQ91Axi__QE (público el 2026-12-23T18:00:00.000Z UTC)
+- Reto de pistas de fútbol ⚽ ¿Llegas a la 6? #shorts → https://youtube.com/shorts/0b12dbKVJl8 (público el 2026-12-23T20:30:00.000Z UTC)
+- 🔴🦅🌊 + 5 equipos más para adivinar ⚽ #shorts → https://youtube.com/shorts/u4A9P3cN9yc (público el 2026-12-23T23:00:00.000Z UTC)
+- 🇲🇽🧤🧱 ¿Qué jugador es? 6 retos de emojis #shorts → https://youtube.com/shorts/DV4OkWxOrnY (público el 2026-12-24T01:30:00.000Z UTC)
+- 🔎 4 pistas de fútbol: ¿cuántas sabes? #shorts → https://youtube.com/shorts/FBf3jWEz5BY (público el 2026-12-24T13:00:00.000Z UTC)
+- Piensa rápido: ¿qué equipo es ⚪🐓🏟️? #shorts → https://youtube.com/shorts/RKRQX5DgD7c (público el 2026-12-24T15:30:00.000Z UTC)

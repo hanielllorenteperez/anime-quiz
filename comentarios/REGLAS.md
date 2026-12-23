@@ -1,5 +1,7 @@
 # Reglas del bot de comentarios — Quiz de Fútbol
 
+**Antes de nada (23/12/2026):** si `git pull` falla porque no hay rama (HEAD desacoplado), ejecuta `git checkout main && git pull` y vuelve a leer los archivos antes de decidir.
+
 ## El canal
 Shorts de adivinanzas de fútbol para hispanohablantes: 4 o 6 retos de fácil a imposible (equipos y jugadores con emojis, o con una pista), y cuenta atrás de 3 segundos.
 

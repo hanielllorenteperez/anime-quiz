@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-23T11:23:38Z",
+ "leido": "2026-12-23T19:15:39Z",
  "canal": {
   "nombre": "Quiz de Fútbol",
   "suscriptores": 0,
   "suscriptores_ocultos": false,
-  "vistas": 335,
-  "videos": 22
+  "vistas": 350,
+  "videos": 25
  },
  "videos": {
   "12OwoyFwF6E": {
@@ -51,7 +51,7 @@
   "RSs3jeeluqU": {
    "titulo": "Modo difícil 👤: adivina el personaje sin ayuda #shorts",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -171,7 +171,7 @@
   "iLUBnaRXWqU": {
    "titulo": "¿Sabes de anime? Pistas de fácil a imposible 🔎 #shorts",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -194,7 +194,7 @@
   },
   "2ZuwcN8iwPE": {
    "titulo": "🔎 Adivina el anime con una pista ¿Llegas a la 4? #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -202,7 +202,7 @@
   },
   "UG-f8Gch8SE": {
    "titulo": "🤖🔵🚪 Empieza fácil… y acaba en 🐺🍎💰 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -210,8 +210,8 @@
   },
   "YQ91Axi__QE": {
    "titulo": "Adivina el jugador con emojis 👟 ¿Llegas a la 4? #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []

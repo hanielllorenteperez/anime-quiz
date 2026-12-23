@@ -102,19 +102,21 @@ def main():
             "videos": {v: {"titulo": videos.get(v, {}).get("titulo", ""),
                            "descripcion": videos.get(v, {}).get("descripcion", "")[:500]}
                        for v in {c["video"] for c in tanda}},
-            "comentarios": [{"id": c["id"], "video": c["video"], "autor": c["autor"], "texto": c["texto"][:300],
-                             "respuestas_de_otros": c.get("respuestas_de_otros", [])} for c in tanda],
+            "comentarios": [{"id": str(n), "video": c["video"], "autor": c["autor"], "texto": c["texto"][:300],
+                             "respuestas_de_otros": c.get("respuestas_de_otros", [])} for n, c in enumerate(tanda, 1)],
         }
         r = preguntar(sistema, json.dumps(datos, ensure_ascii=False))
         if r is None:
             print("::warning::La IA no contestó; lo que falte queda para la próxima.")
             break
-        validos, vistos = {c["id"] for c in tanda}, set()
+        reales, vistos = {str(n): c["id"] for n, c in enumerate(tanda, 1)}, set()
         for d in r.get("decisiones", []) if isinstance(r, dict) else []:
-            if not isinstance(d, dict) or d.get("id") not in validos or d["id"] in vistos:
+            num = str(d.get("id")).strip() if isinstance(d, dict) else ""
+            if num not in reales or num in vistos:
                 continue
-            vistos.add(d["id"])
-            accion, texto = d.get("accion"), str(d.get("texto") or "").strip()
+            vistos.add(num)
+            d["id"] = reales[num]
+            accion, texto = str(d.get("accion")).strip().lower(), str(d.get("texto") or "").strip()
             motivo = str(d.get("motivo") or "")[:200]
             if accion == "responder":
                 if not texto or len(texto) > 250 or PROHIBIDO.search(texto):
@@ -123,6 +125,8 @@ def main():
                     plan["responder"].append({"id": d["id"], "texto": texto})
             elif accion in ("avisar", "ignorar"):
                 plan[accion].append({"id": d["id"], "motivo": motivo})
+        if not vistos:
+            print("::warning::La IA contestó sin decisiones válidas:", json.dumps(r, ensure_ascii=False)[:300])
     total = sum(len(plan[k]) for k in ("responder", "avisar", "ignorar"))
     if total:
         json.dump(plan, open(P_RESP, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-22T20:32:40Z",
+ "leido": "2026-12-23T01:41:44Z",
  "canal": {
   "nombre": "Quiz de Fútbol",
   "suscriptores": 0,
   "suscriptores_ocultos": false,
   "vistas": 327,
-  "videos": 20
+  "videos": 22
  },
  "videos": {
   "12OwoyFwF6E": {
@@ -19,7 +19,7 @@
   "XmVmHH65m4M": {
    "titulo": "Adivina el personaje por su silueta 👤 ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 286,
+   "vistas": 287,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -115,7 +115,7 @@
   "Dfes8NVZ3i4": {
    "titulo": "💧🐢🔵 + 5 personajes más para adivinar 👤 #shorts",
    "visible": "public",
-   "vistas": 5,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -147,7 +147,7 @@
   "mdEE4Z_tl9o": {
    "titulo": "🔎 Solo una pista: ¿qué anime o personaje es? #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -171,14 +171,14 @@
   "iLUBnaRXWqU": {
    "titulo": "¿Sabes de anime? Pistas de fácil a imposible 🔎 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "Ti1tqnd_LWk": {
    "titulo": "🐺🏹🌲 + 5 animes más para adivinar 🍥 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -186,7 +186,7 @@
   },
   "qLX44WOvWdU": {
    "titulo": "¿Cuánto sabes de personajes? Pruébalo con emojis 👤 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -202,6 +202,54 @@
   },
   "UG-f8Gch8SE": {
    "titulo": "🤖🔵🚪 Empieza fácil… y acaba en 🐺🍎💰 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "YQ91Axi__QE": {
+   "titulo": "Adivina el jugador con emojis 👟 ¿Llegas a la 4? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "0b12dbKVJl8": {
+   "titulo": "Reto de pistas de fútbol ⚽ ¿Llegas a la 6? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "u4A9P3cN9yc": {
+   "titulo": "🔴🦅🌊 + 5 equipos más para adivinar ⚽ #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "DV4OkWxOrnY": {
+   "titulo": "🇲🇽🧤🧱 ¿Qué jugador es? 6 retos de emojis #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "FBf3jWEz5BY": {
+   "titulo": "🔎 4 pistas de fútbol: ¿cuántas sabes? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "RKRQX5DgD7c": {
+   "titulo": "Piensa rápido: ¿qué equipo es ⚪🐓🏟️? #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,

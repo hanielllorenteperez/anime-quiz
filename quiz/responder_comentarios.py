@@ -24,6 +24,8 @@ por eso el límite es de 7 respuestas al día. Si YouTube dice que no hay cupo, 
 """
 import json
 import os
+import random
+import time
 import sys
 from datetime import datetime, timezone
 
@@ -147,6 +149,8 @@ def responder():
         if hechas_hoy >= MAX_RESPUESTAS:
             quedan.append(cid)
             continue
+        if publicadas:
+            time.sleep(random.randint(40, 170))  # pausa como de persona
         try:
             yt = yt or youtube()
             yt.comments().insert(part="snippet", body={"snippet": {"parentId": cid, "textOriginal": texto[:900]}}).execute()
@@ -164,7 +168,7 @@ def responder():
             print(f"::warning::No se pudo responder a {cid}: {e}")
             continue
         hechas_hoy += 1
-        hechos[cid] = {"accion": "respondido", "fecha": hoy, "texto": texto}
+        hechos[cid] = {"accion": "respondido", "fecha": hoy, "texto": texto, "autor": pend.get(cid, {}).get("autor", "")}
         publicadas.append((cid, texto))
 
     for clave, lista, accion in (("avisar", avisos, "avisado"), ("ignorar", ignorados, "ignorado")):
@@ -189,6 +193,12 @@ def responder():
         md += [f"## ⏳ Para mañana ({len(quedan)})", "Límite diario de respuestas o cupo de YouTube.", ""]
     if ignorados:
         md += [f"## 🗑️ Ignorados ({len(ignorados)})", ""] + [f"- {linea(c)} ({m})" for c, m in ignorados] + [""]
+    try:
+        previo = open(P_RESUMEN, encoding="utf-8").read()
+    except FileNotFoundError:
+        previo = ""
+    if previo.startswith(md[0]):  # varias pasadas el mismo día: se acumulan
+        md = [previo.rstrip(), "", f"### Pasada de las {datetime.now(timezone.utc):%H:%M} UTC", ""] + md[2:]
     open(P_RESUMEN, "w", encoding="utf-8").write("\n".join(md))
     print("\n".join(md))
     # Para el paso del Issue: hay algo que contar?

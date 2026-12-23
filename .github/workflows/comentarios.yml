@@ -7,8 +7,13 @@ name: Comentarios
 # (11/12) Reescrito para que GitHub registre de nuevo las horas.
 on:
   schedule:
-    - cron: "30 11 * * *"
-    - cron: "55 11 * * *"   # respaldo (GitHub a veces se salta horas); leer 2 veces no hace daño
+    - cron: "35 11 * * *"
+    - cron: "15 13 * * *"
+    - cron: "55 14 * * *"
+    - cron: "35 16 * * *"
+    - cron: "15 18 * * *"
+    - cron: "55 19 * * *"
+    - cron: "35 21 * * *"
   push:
     paths:
       - "comentarios/respuestas.json"
@@ -29,7 +34,7 @@ concurrency:
 jobs:
   comentarios:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     env:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -58,7 +63,7 @@ jobs:
           echo "::warning::No se pudo guardar"
 
       - name: Avisar a Haniel
-        if: env.ACCION == 'responder' && steps.bot.outputs.hay == '1'
+        if: env.ACCION == 'responder' && steps.bot.outputs.avisos != '0' && steps.bot.outputs.hay == '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -87,7 +92,7 @@ jobs:
           echo "::warning::No se pudo guardar"
 
       - name: Avisar de las respuestas
-        if: steps.pub.outputs.hay == '1'
+        if: steps.pub.outputs.hay == '1' && steps.pub.outputs.avisos != '0'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

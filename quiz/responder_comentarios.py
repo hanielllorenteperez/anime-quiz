@@ -20,7 +20,7 @@ Necesita los secretos YT_CLIENT_ID, YT_CLIENT_SECRET y YT_REFRESH_TOKEN, con un 
 el alcance youtube.force-ssl (el de solo subir vídeos NO deja leer ni responder comentarios).
 
 Cupo de YouTube: leer = 1-3 unidades; cada respuesta = 50. Las subidas de vídeos gastan ~9.600 de 10.000,
-por eso el límite es de 7 respuestas al día. Si YouTube dice que no hay cupo, para y lo deja para mañana.
+las subidas tienen cupo aparte; tope: 20 respuestas al día (23/12, no subir sin permiso). Si YouTube dice que no hay cupo, para y lo deja para mañana.
 """
 import json
 import os
@@ -34,7 +34,7 @@ from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
 
 CANAL = os.environ.get("YT_CANAL", "UCKMzK_QUegb78pY4qHF8Kdw")  # Quiz de Fútbol
-MAX_RESPUESTAS = int(os.environ.get("MAX_RESPUESTAS", "7"))
+MAX_RESPUESTAS = int(os.environ.get("MAX_RESPUESTAS", "20"))
 CARPETA = "comentarios"
 P_PEND = os.path.join(CARPETA, "pendientes.json")
 P_RESP = os.path.join(CARPETA, "respuestas.json")

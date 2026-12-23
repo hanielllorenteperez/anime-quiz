@@ -34,6 +34,7 @@ jobs:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       ACCION: ${{ github.event_name == 'push' && 'responder' || github.event.inputs.accion || 'leer' }}
     steps:
       - uses: actions/checkout@v4
@@ -63,6 +64,35 @@ jobs:
         run: |
           T="💬 Comentarios $(date -u +%d/%m)"
           [ "${{ steps.bot.outputs.avisos }}" != "0" ] && T="⚠️ $T: ${{ steps.bot.outputs.avisos }} para ti"
+          gh issue create --title "$T" --body-file comentarios/resumen.md
+
+      # (23/12) Responde solo con la IA gratis de Groq; si no hay clave, estos pasos se saltan
+      - name: Decidir respuestas con IA gratis
+        id: ia
+        if: env.ACCION == 'leer' && env.GROQ_API_KEY != ''
+        run: python comentarios/responder_ia.py
+
+      - name: Publicar las respuestas
+        id: pub
+        if: steps.ia.outputs.hay_plan == '1'
+        run: python quiz/responder_comentarios.py responder
+
+      - name: Guardar las respuestas
+        if: steps.ia.outputs.hay_plan == '1'
+        run: |
+          git add comentarios/
+          if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
+          git commit -m "Comentarios: respondidos con IA"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          echo "::warning::No se pudo guardar"
+
+      - name: Avisar de las respuestas
+        if: steps.pub.outputs.hay == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          T="💬 Comentarios $(date -u +%d/%m)"
+          [ "${{ steps.pub.outputs.avisos }}" != "0" ] && T="⚠️ $T: ${{ steps.pub.outputs.avisos }} para ti"
           gh issue create --title "$T" --body-file comentarios/resumen.md
 
       - name: Avisar si falla

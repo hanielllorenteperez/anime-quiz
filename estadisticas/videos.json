@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-24T11:22:53Z",
+ "leido": "2026-12-24T19:11:53Z",
  "canal": {
   "nombre": "Quiz de Fútbol",
-  "suscriptores": 7,
+  "suscriptores": 8,
   "suscriptores_ocultos": false,
-  "vistas": 364,
-  "videos": 28
+  "vistas": 8573,
+  "videos": 31
  },
  "videos": {
   "12OwoyFwF6E": {
@@ -147,7 +147,7 @@
   "mdEE4Z_tl9o": {
    "titulo": "🔎 Solo una pista: ¿qué anime o personaje es? #shorts",
    "visible": "public",
-   "vistas": 822,
+   "vistas": 821,
    "likes": 15,
    "comentarios": 0,
    "ultimos": []
@@ -155,7 +155,7 @@
   "9v-NaTDKSE4": {
    "titulo": "¿Reconoces el anime en 🗡️❌🏯? 🍥 #shorts",
    "visible": "public",
-   "vistas": 840,
+   "vistas": 841,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -163,7 +163,7 @@
   "wdqVRZQgqqs": {
    "titulo": "🚬🦵🍳 Empieza fácil… y acaba en 🕶️🍡🌸 #shorts",
    "visible": "public",
-   "vistas": 424,
+   "vistas": 438,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -171,7 +171,7 @@
   "iLUBnaRXWqU": {
    "titulo": "¿Sabes de anime? Pistas de fácil a imposible 🔎 #shorts",
    "visible": "public",
-   "vistas": 524,
+   "vistas": 534,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -179,7 +179,7 @@
   "Ti1tqnd_LWk": {
    "titulo": "🐺🏹🌲 + 5 animes más para adivinar 🍥 #shorts",
    "visible": "public",
-   "vistas": 313,
+   "vistas": 323,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -187,7 +187,7 @@
   "qLX44WOvWdU": {
    "titulo": "¿Cuánto sabes de personajes? Pruébalo con emojis 👤 #shorts",
    "visible": "public",
-   "vistas": 141,
+   "vistas": 170,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -195,7 +195,7 @@
   "2ZuwcN8iwPE": {
    "titulo": "🔎 Adivina el anime con una pista ¿Llegas a la 4? #shorts",
    "visible": "public",
-   "vistas": 833,
+   "vistas": 835,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -203,7 +203,7 @@
   "UG-f8Gch8SE": {
    "titulo": "🤖🔵🚪 Empieza fácil… y acaba en 🐺🍎💰 #shorts",
    "visible": "public",
-   "vistas": 809,
+   "vistas": 814,
    "likes": 6,
    "comentarios": 1,
    "ultimos": [
@@ -221,7 +221,7 @@
   "YQ91Axi__QE": {
    "titulo": "Adivina el jugador con emojis 👟 ¿Llegas a la 4? #shorts",
    "visible": "public",
-   "vistas": 966,
+   "vistas": 969,
    "likes": 11,
    "comentarios": 0,
    "ultimos": []
@@ -229,7 +229,7 @@
   "0b12dbKVJl8": {
    "titulo": "Reto de pistas de fútbol ⚽ ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 712,
+   "vistas": 754,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -237,7 +237,7 @@
   "u4A9P3cN9yc": {
    "titulo": "🔴🦅🌊 + 5 equipos más para adivinar ⚽ #shorts",
    "visible": "public",
-   "vistas": 1035,
+   "vistas": 1060,
    "likes": 13,
    "comentarios": 0,
    "ultimos": []
@@ -245,9 +245,9 @@
   "DV4OkWxOrnY": {
    "titulo": "🇲🇽🧤🧱 ¿Qué jugador es? 6 retos de emojis #shorts",
    "visible": "public",
-   "vistas": 755,
+   "vistas": 770,
    "likes": 7,
-   "comentarios": 2,
+   "comentarios": 3,
    "ultimos": [
     {
      "autor": "@EmilySontay-f2k",
@@ -264,30 +264,58 @@
      "likes": 1,
      "fecha": "2026-12-24T02:47:53Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Qué bien, parece que te resultó fácil! 🎉"
     }
    ]
   },
   "FBf3jWEz5BY": {
    "titulo": "🔎 4 pistas de fútbol: ¿cuántas sabes? #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
-   "comentarios": 0,
-   "ultimos": []
+   "visible": "public",
+   "vistas": 818,
+   "likes": 9,
+   "comentarios": 5,
+   "ultimos": [
+    {
+     "autor": "@soy_santino-8",
+     "texto": "Como que el único y Harri kane😊",
+     "likes": 0,
+     "fecha": "2026-12-24T15:13:43Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "En realidad, el único portero con Balón de Oro es Yashin."
+    },
+    {
+     "autor": "@KevinAlarcon-r8m",
+     "texto": "3 con lev yashin",
+     "likes": 0,
+     "fecha": "2026-12-24T15:00:09Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡3 aciertos, buen trabajo! ⚽"
+    },
+    {
+     "autor": "@KevinTrejo-q1e",
+     "texto": "Yo pensé que era el Toluca",
+     "likes": 0,
+     "fecha": "2026-12-24T14:52:50Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "RKRQX5DgD7c": {
    "titulo": "Piensa rápido: ¿qué equipo es ⚪🐓🏟️? #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "kUh4_ivCwUk": {
    "titulo": "Piensa rápido: ¿qué jugador es 🇺🇾🤴🎯? #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,

@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-26T18:00:24Z",
+ "leido": "2026-12-26T22:20:43Z",
  "canal": {
   "nombre": "Quiz de Fútbol",
-  "suscriptores": 11,
+  "suscriptores": 13,
   "suscriptores_ocultos": false,
   "vistas": 12942,
-  "videos": 42
+  "videos": 44
  },
  "videos": {
   "12OwoyFwF6E": {
@@ -171,7 +171,7 @@
   "iLUBnaRXWqU": {
    "titulo": "¿Sabes de anime? Pistas de fácil a imposible 🔎 #shorts",
    "visible": "public",
-   "vistas": 538,
+   "vistas": 539,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -203,7 +203,7 @@
   "UG-f8Gch8SE": {
    "titulo": "🤖🔵🚪 Empieza fácil… y acaba en 🐺🍎💰 #shorts",
    "visible": "public",
-   "vistas": 879,
+   "vistas": 883,
    "likes": 7,
    "comentarios": 2,
    "ultimos": [
@@ -390,7 +390,7 @@
   "T_26vvoZPbo": {
    "titulo": "Piensa rápido: ¿qué equipo es 🔵⚪🏰? #shorts",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -398,7 +398,7 @@
   "il7g0mrW0sg": {
    "titulo": "6 jugadores escondidos en emojis 👟 #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 9,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -406,7 +406,7 @@
   "hIM1-cq1WCA": {
    "titulo": "🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 4? #shorts",
    "visible": "public",
-   "vistas": 739,
+   "vistas": 809,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -414,9 +414,9 @@
   "KvqhGt5-8Ng": {
    "titulo": "6 equipos escondidos en emojis ⚽ #shorts",
    "visible": "public",
-   "vistas": 411,
-   "likes": 7,
-   "comentarios": 3,
+   "vistas": 808,
+   "likes": 17,
+   "comentarios": 4,
    "ultimos": [
     {
      "autor": "@giselaarguello370",
@@ -424,8 +424,8 @@
      "likes": 0,
      "fecha": "2026-12-26T17:33:18Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Excelente, acertaste los 6! ⚽"
     },
     {
      "autor": "@giceldalajara5171",
@@ -441,16 +441,44 @@
   "x5hiTqHBCAg": {
    "titulo": "¿Reconoces el jugador en 🇲🇽🫛🎯? 👟 #shorts",
    "visible": "public",
-   "vistas": 0,
-   "likes": 0,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 673,
+   "likes": 10,
+   "comentarios": 4,
+   "ultimos": [
+    {
+     "autor": "@dorisestropio1101",
+     "texto": "3",
+     "likes": 0,
+     "fecha": "2026-12-26T20:38:44Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡3 aciertos, muy bien! 🎉"
+    },
+    {
+     "autor": "@KevinTrejo-q1e",
+     "texto": "LIKE, GUARDAR Y COMENTAR",
+     "likes": 0,
+     "fecha": "2026-12-26T19:17:25Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    },
+    {
+     "autor": "@KevinTrejo-q1e",
+     "texto": "PRIMERO EN DAR TODO",
+     "likes": 0,
+     "fecha": "2026-12-26T19:17:00Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "MuD8pWHGojg": {
    "titulo": "🔎 6 pistas de fútbol: ¿cuántas sabes? #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 323,
+   "likes": 5,
    "comentarios": 0,
    "ultimos": []
   },

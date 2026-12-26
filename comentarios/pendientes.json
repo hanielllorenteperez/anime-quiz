@@ -1,6 +1,22 @@
 {
- "leido": "2026-12-26 01:41 UTC",
+ "leido": "2026-12-26 16:57 UTC",
  "max_respuestas_hoy": 20,
- "videos": {},
- "comentarios": []
+ "videos": {
+  "KvqhGt5-8Ng": {
+   "titulo": "6 equipos escondidos en emojis ⚽ #shorts",
+   "descripcion": "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\n\nRespuestas:\n1. 💙💛🚤 → Boca Juniors\n2. 🗼🔴🔵 → Paris Saint-Germain\n3. 🟡🐝🧱 → Borussia Dortmund\n4. 🔴⚪🦁 → Athletic Club\n5. 🔴🔵🦁 → Olympique de Lyon\n6. 🔵🦉🎓 → Universidad de Chile\n\n#futbol #quiz #adivina #shorts\n\nMúsica: «Sneaky Snitch» Kevin MacLeod (incompetech.com), licencia CC BY 4.0."
+  }
+ },
+ "comentarios": [
+  {
+   "id": "UgzRYUwXtt4L44u7JZt4AaABAg",
+   "video": "KvqhGt5-8Ng",
+   "autor": "@giceldalajara5171",
+   "texto": "Todas",
+   "me_gusta": 1,
+   "fecha": "2026-12-26T16:34:09Z",
+   "respuestas_de_otros": [],
+   "video_titulo": "6 equipos escondidos en emojis ⚽ #shorts"
+  }
+ ]
 }

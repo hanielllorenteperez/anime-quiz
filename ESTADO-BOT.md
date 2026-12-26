@@ -63,3 +63,9 @@
 - 6 jugadores escondidos en emojis 👟 #shorts → https://youtube.com/shorts/il7g0mrW0sg (público el 2026-12-26T01:30:00.000Z UTC)
 - 🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 4? #shorts → https://youtube.com/shorts/hIM1-cq1WCA (público el 2026-12-26T13:00:00.000Z UTC)
 - 6 equipos escondidos en emojis ⚽ #shorts → https://youtube.com/shorts/KvqhGt5-8Ng (público el 2026-12-26T15:30:00.000Z UTC)
+
+### 2026-12-26 01:01 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/anime-quiz/actions/runs/51873197709)
+- ¿Reconoces el jugador en 🇲🇽🫛🎯? 👟 #shorts → https://youtube.com/shorts/x5hiTqHBCAg (público el 2026-12-26T18:00:00.000Z UTC)
+- 🔎 6 pistas de fútbol: ¿cuántas sabes? #shorts → https://youtube.com/shorts/MuD8pWHGojg (público el 2026-12-26T20:30:00.000Z UTC)
+- De ⚪⚫👵 a 🟡🚢🌴: reto de equipos ⚽ #shorts → https://youtube.com/shorts/00PbnbuxS-c (público el 2026-12-26T23:00:00.000Z UTC)
+- Piensa rápido: ¿qué jugador es 🇨🇴🐯⚽? #shorts → https://youtube.com/shorts/iZEKR23jaR8 (público el 2026-12-27T01:30:00.000Z UTC)

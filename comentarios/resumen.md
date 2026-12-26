@@ -1,6 +1,6 @@
-Resumen del bot de comentarios (2026-12-25)
+Resumen del bot de comentarios (2026-12-26)
 
 ## 💬 Respondidos (1)
 
-- **@SheylaSierraltasantilan** en «Piensa rápido: ¿qué equipo es ⚪🐓🏟️? #shorts»: _Hola primero❤😊_ — [ver](https://www.youtube.com/watch?v=RKRQX5DgD7c&lc=Ugy1i1ryZnTCTSVERnV4AaABAg)
-  - ➜ ¡Hola! 😊
+- **@giceldalajara5171** en «6 equipos escondidos en emojis ⚽ #shorts»: _Todas_ — [ver](https://www.youtube.com/watch?v=KvqhGt5-8Ng&lc=UgzRYUwXtt4L44u7JZt4AaABAg)
+  - ➜ ¡Impresionante, acertaste todo! ⚽

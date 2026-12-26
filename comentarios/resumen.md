@@ -21,3 +21,10 @@ Resumen del bot de comentarios (2026-12-26)
 
 - **@KevinTrejo-q1e** en «¿Reconoces el jugador en 🇲🇽🫛🎯? 👟 #shorts»: _LIKE, GUARDAR Y COMENTAR_ — [ver](https://www.youtube.com/watch?v=x5hiTqHBCAg&lc=UgzbZalBWhgLruDf3F14AaABAg) (spam)
 - **@KevinTrejo-q1e** en «¿Reconoces el jugador en 🇲🇽🫛🎯? 👟 #shorts»: _PRIMERO EN DAR TODO_ — [ver](https://www.youtube.com/watch?v=x5hiTqHBCAg&lc=Ugxdyh8Ythrnlkclr_N4AaABAg) (spam)
+
+### Pasada de las 21:50 UTC
+
+## 💬 Respondidos (1)
+
+- **@dorisestropio1101** en «¿Reconoces el jugador en 🇲🇽🫛🎯? 👟 #shorts»: _3_ — [ver](https://www.youtube.com/watch?v=x5hiTqHBCAg&lc=UgwIqw0jk_A8MbFmwe54AaABAg)
+  - ➜ ¡3 aciertos, muy bien! 🎉

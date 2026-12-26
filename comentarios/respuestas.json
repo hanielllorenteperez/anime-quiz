@@ -1,15 +1,11 @@
 {
  "fecha": "2026-12-26",
- "responder": [],
- "avisar": [],
- "ignorar": [
+ "responder": [
   {
-   "id": "UgzbZalBWhgLruDf3F14AaABAg",
-   "motivo": "spam"
-  },
-  {
-   "id": "Ugxdyh8Ythrnlkclr_N4AaABAg",
-   "motivo": "spam"
+   "id": "UgwIqw0jk_A8MbFmwe54AaABAg",
+   "texto": "¡3 aciertos, muy bien! 🎉"
   }
- ]
+ ],
+ "avisar": [],
+ "ignorar": []
 }

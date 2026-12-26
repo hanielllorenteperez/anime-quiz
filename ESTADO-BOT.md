@@ -69,3 +69,7 @@
 - 🔎 6 pistas de fútbol: ¿cuántas sabes? #shorts → https://youtube.com/shorts/MuD8pWHGojg (público el 2026-12-26T20:30:00.000Z UTC)
 - De ⚪⚫👵 a 🟡🚢🌴: reto de equipos ⚽ #shorts → https://youtube.com/shorts/00PbnbuxS-c (público el 2026-12-26T23:00:00.000Z UTC)
 - Piensa rápido: ¿qué jugador es 🇨🇴🐯⚽? #shorts → https://youtube.com/shorts/iZEKR23jaR8 (público el 2026-12-27T01:30:00.000Z UTC)
+
+### 2026-12-26 15:59 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/anime-quiz/actions/runs/51971354558)
+- 🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 4? #shorts → https://youtube.com/shorts/b5ymAsU3eis (público el 2026-12-27T13:00:00.000Z UTC)
+- 👑⚪🏰 Empieza fácil… y acaba en 🔵⚪🏰 #shorts → https://youtube.com/shorts/wrk10A0wuSE (público el 2026-12-27T15:30:00.000Z UTC)

@@ -1,11 +1,15 @@
 {
  "fecha": "2026-12-26",
- "responder": [
-  {
-   "id": "UgymlaqONBoM_o9B8O54AaABAg",
-   "texto": "¡Excelente, acertaste los 6! ⚽"
-  }
- ],
+ "responder": [],
  "avisar": [],
- "ignorar": []
+ "ignorar": [
+  {
+   "id": "UgzbZalBWhgLruDf3F14AaABAg",
+   "motivo": "spam"
+  },
+  {
+   "id": "Ugxdyh8Ythrnlkclr_N4AaABAg",
+   "motivo": "spam"
+  }
+ ]
 }

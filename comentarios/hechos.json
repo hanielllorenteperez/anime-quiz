@@ -52,5 +52,15 @@
   "fecha": "2026-12-26",
   "texto": "¡Excelente, acertaste los 6! ⚽",
   "autor": "@giselaarguello370"
+ },
+ "UgzbZalBWhgLruDf3F14AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-26",
+  "motivo": "spam"
+ },
+ "Ugxdyh8Ythrnlkclr_N4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-26",
+  "motivo": "spam"
  }
 }

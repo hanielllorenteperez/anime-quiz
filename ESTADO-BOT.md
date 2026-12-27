@@ -73,3 +73,11 @@
 ### 2026-12-26 15:59 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/anime-quiz/actions/runs/51971354558)
 - 🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 4? #shorts → https://youtube.com/shorts/b5ymAsU3eis (público el 2026-12-27T13:00:00.000Z UTC)
 - 👑⚪🏰 Empieza fácil… y acaba en 🔵⚪🏰 #shorts → https://youtube.com/shorts/wrk10A0wuSE (público el 2026-12-27T15:30:00.000Z UTC)
+
+### 2026-12-27 00:28 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/anime-quiz/actions/runs/52030407452)
+- De 🇧🇷😁🤙 a 🇺🇾🤴🎯: reto de jugadores 👟 #shorts → https://youtube.com/shorts/aDJQ3A5xed8 (público el 2026-12-27T18:00:00.000Z UTC)
+- 🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 6? #shorts → https://youtube.com/shorts/WikoCUwxtcA (público el 2026-12-27T20:30:00.000Z UTC)
+- ¿Cuánto sabes de equipos? Pruébalo con emojis ⚽ #shorts → https://youtube.com/shorts/uBu_cU1mXoM (público el 2026-12-27T23:00:00.000Z UTC)
+- ¿Reconoces el jugador en 🇧🇷⚡💃? 👟 #shorts → https://youtube.com/shorts/ldVUe2UL-Ik (público el 2026-12-28T01:30:00.000Z UTC)
+- 🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 4? #shorts → https://youtube.com/shorts/c4RfBk02TQk (público el 2026-12-28T13:00:00.000Z UTC)
+- ¿Reconoces el equipo en 🐐🔴⚪? ⚽ #shorts → https://youtube.com/shorts/ItTeyFcTVww (público el 2026-12-28T15:30:00.000Z UTC)

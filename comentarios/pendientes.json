@@ -1,6 +1,36 @@
 {
- "leido": "2026-12-27 01:00 UTC",
+ "leido": "2026-12-27 17:29 UTC",
  "max_respuestas_hoy": 20,
- "videos": {},
- "comentarios": []
+ "videos": {
+  "00PbnbuxS-c": {
+   "titulo": "De ⚪⚫👵 a 🟡🚢🌴: reto de equipos ⚽ #shorts",
+   "descripcion": "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\n\nRespuestas:\n1. ⚪⚫👵 → Juventus\n2. ⚪⚫🐳 → Santos\n3. 🟢🐷🌿 → Palmeiras\n4. 🟡🚢🌴 → Barcelona de Guayaquil\n\n#futbol #quiz #adivina #shorts\n\nMúsica: «Carefree» Kevin MacLeod (incompetech.com), licencia CC BY 4.0."
+  },
+  "iZEKR23jaR8": {
+   "titulo": "Piensa rápido: ¿qué jugador es 🇨🇴🐯⚽? #shorts",
+   "descripcion": "¿Cuál fue la más difícil? 👇 Cuéntamelo abajo.\n\nRespuestas:\n1. 🐐🇦🇷🏆 → Messi\n2. 🇫🇷🐢⚡ → Mbappé\n3. 🇪🇬👑🔴 → Salah\n4. 🇨🇴🐯⚽ → Falcao\n5. 🇧🇷🚀🦵 → Roberto Carlos\n6. 🇷🇺🕷️🧤 → Yashin\n\n#futbol #quiz #adivina #shorts\n\nMúsica: «Jaunty Gumption» Kevin MacLeod (incompetech.com), licencia CC BY 4.0."
+  }
+ },
+ "comentarios": [
+  {
+   "id": "Ugwa2YrXvwnf2JIOntx4AaABAg",
+   "video": "iZEKR23jaR8",
+   "autor": "@FabianAlejandroLinerodias",
+   "texto": "Yashin",
+   "me_gusta": 0,
+   "fecha": "2026-12-27T02:46:37Z",
+   "respuestas_de_otros": [],
+   "video_titulo": "Piensa rápido: ¿qué jugador es 🇨🇴🐯⚽? #shorts"
+  },
+  {
+   "id": "UgynjSN-WXDFnONTJOF4AaABAg",
+   "video": "00PbnbuxS-c",
+   "autor": "@Amalia-h4x",
+   "texto": "0.❤",
+   "me_gusta": 0,
+   "fecha": "2026-12-27T01:09:12Z",
+   "respuestas_de_otros": [],
+   "video_titulo": "De ⚪⚫👵 a 🟡🚢🌴: reto de equipos ⚽ #shorts"
+  }
+ ]
 }

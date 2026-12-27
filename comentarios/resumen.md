@@ -15,3 +15,10 @@ Resumen del bot de comentarios (2026-12-27)
   - ➜ ¡Gracias por el comentario! La última opción era Francescoli, ¿qué te pareció? 😊
 - **@houstonbellaire7816** en «De 🇧🇷😁🤙 a 🇺🇾🤴🎯: reto de jugadores 👟 #shorts»: _Ninguna_ — [ver](https://www.youtube.com/watch?v=aDJQ3A5xed8&lc=Ugxql8sWuzlPoldDU994AaABAg)
   - ➜ ¡No te desanimes, la próxima ronda será más fácil! ⚽
+
+### Pasada de las 20:57 UTC
+
+## 💬 Respondidos (1)
+
+- **@anamunoz7335** en «De 🇧🇷😁🤙 a 🇺🇾🤴🎯: reto de jugadores 👟 #shorts»: _La primera:_ — [ver](https://www.youtube.com/watch?v=aDJQ3A5xed8&lc=UgyiuoB4WYBtRaOiJKp4AaABAg)
+  - ➜ ¡La primera es Ronaldinho! ⚽

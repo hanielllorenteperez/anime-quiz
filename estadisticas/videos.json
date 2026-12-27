@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-27T14:27:19Z",
+ "leido": "2026-12-27T19:58:10Z",
  "canal": {
   "nombre": "Quiz de Fútbol",
-  "suscriptores": 19,
+  "suscriptores": 25,
   "suscriptores_ocultos": false,
-  "vistas": 15565,
-  "videos": 47
+  "vistas": 20213,
+  "videos": 49
  },
  "videos": {
   "12OwoyFwF6E": {
@@ -237,7 +237,7 @@
   "u4A9P3cN9yc": {
    "titulo": "🔴🦅🌊 + 5 equipos más para adivinar ⚽ #shorts",
    "visible": "public",
-   "vistas": 1124,
+   "vistas": 1126,
    "likes": 14,
    "comentarios": 0,
    "ultimos": []
@@ -245,7 +245,7 @@
   "DV4OkWxOrnY": {
    "titulo": "🇲🇽🧤🧱 ¿Qué jugador es? 6 retos de emojis #shorts",
    "visible": "public",
-   "vistas": 1085,
+   "vistas": 1087,
    "likes": 10,
    "comentarios": 4,
    "ultimos": [
@@ -350,7 +350,7 @@
   "Dk2CP3L-vGg": {
    "titulo": "De 🇫🇷🐢⚡ a 🇵🇾🧤👟: reto de jugadores 👟 #shorts",
    "visible": "public",
-   "vistas": 315,
+   "vistas": 313,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -358,7 +358,7 @@
   "RreHkQxlVPc": {
    "titulo": "🔎 Solo una pista: ¿qué equipo o jugador es? #shorts",
    "visible": "public",
-   "vistas": 825,
+   "vistas": 823,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -366,7 +366,7 @@
   "feOEE8ZyrPg": {
    "titulo": "⚪🔵🔴 ¿Puedes con la última? ⚽ #shorts",
    "visible": "public",
-   "vistas": 878,
+   "vistas": 876,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -374,7 +374,7 @@
   "tjhB88gxlb4": {
    "titulo": "🇧🇷😁🤙 Empieza fácil… y acaba en 🇷🇺🕷️🧤 #shorts",
    "visible": "public",
-   "vistas": 1076,
+   "vistas": 1078,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -382,7 +382,7 @@
   "vKRFqnxZx3E": {
    "titulo": "🔎 Lee la pista y adivina ⚽ #shorts",
    "visible": "public",
-   "vistas": 805,
+   "vistas": 807,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -398,7 +398,7 @@
   "il7g0mrW0sg": {
    "titulo": "6 jugadores escondidos en emojis 👟 #shorts",
    "visible": "public",
-   "vistas": 823,
+   "vistas": 820,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -406,7 +406,7 @@
   "hIM1-cq1WCA": {
    "titulo": "🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 4? #shorts",
    "visible": "public",
-   "vistas": 877,
+   "vistas": 878,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -414,7 +414,7 @@
   "KvqhGt5-8Ng": {
    "titulo": "6 equipos escondidos en emojis ⚽ #shorts",
    "visible": "public",
-   "vistas": 856,
+   "vistas": 861,
    "likes": 18,
    "comentarios": 4,
    "ultimos": [
@@ -441,8 +441,8 @@
   "x5hiTqHBCAg": {
    "titulo": "¿Reconoces el jugador en 🇲🇽🫛🎯? 👟 #shorts",
    "visible": "public",
-   "vistas": 998,
-   "likes": 12,
+   "vistas": 1012,
+   "likes": 13,
    "comentarios": 4,
    "ultimos": [
     {
@@ -477,7 +477,7 @@
   "MuD8pWHGojg": {
    "titulo": "🔎 6 pistas de fútbol: ¿cuántas sabes? #shorts",
    "visible": "public",
-   "vistas": 947,
+   "vistas": 946,
    "likes": 16,
    "comentarios": 0,
    "ultimos": []
@@ -485,9 +485,9 @@
   "00PbnbuxS-c": {
    "titulo": "De ⚪⚫👵 a 🟡🚢🌴: reto de equipos ⚽ #shorts",
    "visible": "public",
-   "vistas": 903,
+   "vistas": 904,
    "likes": 6,
-   "comentarios": 1,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@Amalia-h4x",
@@ -495,17 +495,17 @@
      "likes": 0,
      "fecha": "2026-12-27T01:09:12Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡0 aciertos, ánimo para el próximo intento! ⚽"
     }
    ]
   },
   "iZEKR23jaR8": {
    "titulo": "Piensa rápido: ¿qué jugador es 🇨🇴🐯⚽? #shorts",
    "visible": "public",
-   "vistas": 955,
+   "vistas": 958,
    "likes": 7,
-   "comentarios": 1,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@FabianAlejandroLinerodias",
@@ -513,34 +513,62 @@
      "likes": 0,
      "fecha": "2026-12-27T02:46:37Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Casi! La respuesta era Falcao. ⚽"
     }
    ]
   },
   "b5ymAsU3eis": {
    "titulo": "🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 4? #shorts",
    "visible": "public",
-   "vistas": 38,
-   "likes": 1,
+   "vistas": 736,
+   "likes": 8,
    "comentarios": 0,
    "ultimos": []
   },
   "wrk10A0wuSE": {
    "titulo": "👑⚪🏰 Empieza fácil… y acaba en 🔵⚪🏰 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 1081,
+   "likes": 8,
    "comentarios": 0,
    "ultimos": []
   },
   "aDJQ3A5xed8": {
    "titulo": "De 🇧🇷😁🤙 a 🇺🇾🤴🎯: reto de jugadores 👟 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
-   "comentarios": 0,
-   "ultimos": []
+   "visible": "public",
+   "vistas": 767,
+   "likes": 8,
+   "comentarios": 5,
+   "ultimos": [
+    {
+     "autor": "@anamunoz7335",
+     "texto": "La primera:",
+     "likes": 0,
+     "fecha": "2026-12-27T19:30:25Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    },
+    {
+     "autor": "@SofiaHerreraMelendez",
+     "texto": "La última pero muy poco",
+     "likes": 0,
+     "fecha": "2026-12-27T19:11:08Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Gracias por el comentario! La última opción era Francescoli, ¿qué te pareció? 😊"
+    },
+    {
+     "autor": "@houstonbellaire7816",
+     "texto": "Ninguna",
+     "likes": 0,
+     "fecha": "2026-12-27T18:45:58Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡No te desanimes, la próxima ronda será más fácil! ⚽"
+    }
+   ]
   },
   "WikoCUwxtcA": {
    "titulo": "🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 6? #shorts",

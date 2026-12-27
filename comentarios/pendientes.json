@@ -1,6 +1,32 @@
 {
- "leido": "2026-12-27 18:29 UTC",
+ "leido": "2026-12-27 19:14 UTC",
  "max_respuestas_hoy": 20,
- "videos": {},
- "comentarios": []
+ "videos": {
+  "aDJQ3A5xed8": {
+   "titulo": "De 🇧🇷😁🤙 a 🇺🇾🤴🎯: reto de jugadores 👟 #shorts",
+   "descripcion": "¿Cuál fue la más difícil? 👇 Cuéntamelo abajo.\n\nRespuestas:\n1. 🇧🇷😁🤙 → Ronaldinho\n2. 🇪🇸👶🪄 → Lamine Yamal\n3. 🇦🇷🕷️🏃 → Julián Álvarez\n4. 🇺🇾🤴🎯 → Francescoli\n\n#futbol #quiz #adivina #shorts\n\nMúsica: «Quirky Dog» Kevin MacLeod (incompetech.com), licencia CC BY 4.0."
+  }
+ },
+ "comentarios": [
+  {
+   "id": "UgxaL814f7FQ9ZS5cId4AaABAg",
+   "video": "aDJQ3A5xed8",
+   "autor": "@SofiaHerreraMelendez",
+   "texto": "La última pero muy poco",
+   "me_gusta": 0,
+   "fecha": "2026-12-27T19:11:08Z",
+   "respuestas_de_otros": [],
+   "video_titulo": "De 🇧🇷😁🤙 a 🇺🇾🤴🎯: reto de jugadores 👟 #shorts"
+  },
+  {
+   "id": "Ugxql8sWuzlPoldDU994AaABAg",
+   "video": "aDJQ3A5xed8",
+   "autor": "@houstonbellaire7816",
+   "texto": "Ninguna",
+   "me_gusta": 0,
+   "fecha": "2026-12-27T18:45:58Z",
+   "respuestas_de_otros": [],
+   "video_titulo": "De 🇧🇷😁🤙 a 🇺🇾🤴🎯: reto de jugadores 👟 #shorts"
+  }
+ ]
 }

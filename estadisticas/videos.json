@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-27T19:58:10Z",
+ "leido": "2026-12-27T20:35:54Z",
  "canal": {
   "nombre": "Quiz de Fútbol",
   "suscriptores": 25,
   "suscriptores_ocultos": false,
   "vistas": 20213,
-  "videos": 49
+  "videos": 50
  },
  "videos": {
   "12OwoyFwF6E": {
@@ -374,7 +374,7 @@
   "tjhB88gxlb4": {
    "titulo": "🇧🇷😁🤙 Empieza fácil… y acaba en 🇷🇺🕷️🧤 #shorts",
    "visible": "public",
-   "vistas": 1078,
+   "vistas": 1079,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -398,7 +398,7 @@
   "il7g0mrW0sg": {
    "titulo": "6 jugadores escondidos en emojis 👟 #shorts",
    "visible": "public",
-   "vistas": 820,
+   "vistas": 821,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -441,7 +441,7 @@
   "x5hiTqHBCAg": {
    "titulo": "¿Reconoces el jugador en 🇲🇽🫛🎯? 👟 #shorts",
    "visible": "public",
-   "vistas": 1012,
+   "vistas": 1014,
    "likes": 13,
    "comentarios": 4,
    "ultimos": [
@@ -477,7 +477,7 @@
   "MuD8pWHGojg": {
    "titulo": "🔎 6 pistas de fútbol: ¿cuántas sabes? #shorts",
    "visible": "public",
-   "vistas": 946,
+   "vistas": 945,
    "likes": 16,
    "comentarios": 0,
    "ultimos": []
@@ -485,7 +485,7 @@
   "00PbnbuxS-c": {
    "titulo": "De ⚪⚫👵 a 🟡🚢🌴: reto de equipos ⚽ #shorts",
    "visible": "public",
-   "vistas": 904,
+   "vistas": 905,
    "likes": 6,
    "comentarios": 2,
    "ultimos": [
@@ -521,7 +521,7 @@
   "b5ymAsU3eis": {
    "titulo": "🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 4? #shorts",
    "visible": "public",
-   "vistas": 736,
+   "vistas": 821,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -529,7 +529,7 @@
   "wrk10A0wuSE": {
    "titulo": "👑⚪🏰 Empieza fácil… y acaba en 🔵⚪🏰 #shorts",
    "visible": "public",
-   "vistas": 1081,
+   "vistas": 1082,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -572,7 +572,7 @@
   },
   "WikoCUwxtcA": {
    "titulo": "🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 6? #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,

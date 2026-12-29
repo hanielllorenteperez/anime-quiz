@@ -13,3 +13,10 @@ Resumen del bot de comentarios (2026-12-29)
 
 - **@GabyMar-p6d** en «🇦🇷💨🤍 Esta es de nivel experto 👟 #shorts»: _El di festano_ — [ver](https://www.youtube.com/watch?v=IeiZ2URTF3Y&lc=Ugw_dlHtT_HLPcWeWP94AaABAg)
   - ➜ ¡Exacto, Di Stéfano! 🎉
+
+### Pasada de las 23:39 UTC
+
+## 💬 Respondidos (1)
+
+- **@monicabautista6751** en «¿Sabes de fútbol? Pistas de fácil a imposible ⚽ #shorts»: _5 por que en el del gallo pensé que era france_ — [ver](https://www.youtube.com/watch?v=5RnpVy7YvN4&lc=Ugy3fYmvQPj-DmR2GQ94AaABAg)
+  - ➜ ¡Casi perfecto, 5/6! El gallo pertenece al Tottenham. ⚽

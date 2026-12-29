@@ -1,15 +1,8 @@
-Resumen del bot de comentarios (2026-12-28)
+Resumen del bot de comentarios (2026-12-29)
 
 ## 💬 Respondidos (2)
 
-- **@lydiamariarosariofortunato404** en «¿Reconoces el jugador en 🇦🇷🫶🐟? 👟 #shorts»: _Puskas pero lo dije , primero dude_ — [ver](https://www.youtube.com/watch?v=LZ82oU-IVkg&lc=UgzHIsCOC-8V7JvuQU14AaABAg)
-  - ➜ ¡Exacto, Puskás! ⚽
-- **@AdamAmgar-p2s** en «¿Reconoces el jugador en 🇦🇷🫶🐟? 👟 #shorts»: _Ninguna😊😊❤_ — [ver](https://www.youtube.com/watch?v=LZ82oU-IVkg&lc=UgzRF5YgWymw3ayfgHd4AaABAg)
-  - ➜ ¡Ánimo, la próxima ronda será más fácil! ⚽
-
-### Pasada de las 23:23 UTC
-
-## 💬 Respondidos (1)
-
-- **@googleyoutuv** en «¿Reconoces el jugador en 🇦🇷🫶🐟? 👟 #shorts»: _Adivine todas pero me costó más di María porque vi el pescao y no lo demás y me raye_ — [ver](https://www.youtube.com/watch?v=LZ82oU-IVkg&lc=Ugyw5-uLshiBVl409Dl4AaABAg)
-  - ➜ ¡Genial, casi todo! ¿Cuántos acertaste al final? ⚽
+- **@pollitogamer217-yt** en «🇫🇷🏹🚄 Esta es de nivel experto 👟 #shorts»: _Falle 1 la de Thierry Henry_ — [ver](https://www.youtube.com/watch?v=B5-j333r9Hk&lc=UgxkdnJVwqkEL1fW4kd4AaABAg)
+  - ➜ ¡Casi! La correcta era Thierry Henry. ⚽
+- **@AbrahamLara-q4o** en «🇫🇷🏹🚄 Esta es de nivel experto 👟 #shorts»: _6 de 6_ — [ver](https://www.youtube.com/watch?v=B5-j333r9Hk&lc=UgzJ294xmP3hLAoNtOR4AaABAg)
+  - ➜ ¡Perfecto, 6/6! 🎉

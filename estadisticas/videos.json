@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-29T17:54:20Z",
+ "leido": "2026-12-29T23:53:53Z",
  "canal": {
   "nombre": "Quiz de Fútbol",
-  "suscriptores": 30,
+  "suscriptores": 32,
   "suscriptores_ocultos": false,
   "vistas": 35631,
-  "videos": 60
+  "videos": 63
  },
  "videos": {
   "12OwoyFwF6E": {
@@ -366,7 +366,7 @@
   "feOEE8ZyrPg": {
    "titulo": "⚪🔵🔴 ¿Puedes con la última? ⚽ #shorts",
    "visible": "public",
-   "vistas": 879,
+   "vistas": 878,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -382,7 +382,7 @@
   "vKRFqnxZx3E": {
    "titulo": "🔎 Lee la pista y adivina ⚽ #shorts",
    "visible": "public",
-   "vistas": 807,
+   "vistas": 806,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -521,7 +521,7 @@
   "b5ymAsU3eis": {
    "titulo": "🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 4? #shorts",
    "visible": "public",
-   "vistas": 1001,
+   "vistas": 1002,
    "likes": 13,
    "comentarios": 0,
    "ultimos": []
@@ -537,7 +537,7 @@
   "aDJQ3A5xed8": {
    "titulo": "De 🇧🇷😁🤙 a 🇺🇾🤴🎯: reto de jugadores 👟 #shorts",
    "visible": "public",
-   "vistas": 1156,
+   "vistas": 1158,
    "likes": 7,
    "comentarios": 6,
    "ultimos": [
@@ -597,7 +597,7 @@
   "c4RfBk02TQk": {
    "titulo": "🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 4? #shorts",
    "visible": "public",
-   "vistas": 927,
+   "vistas": 930,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -605,7 +605,7 @@
   "ItTeyFcTVww": {
    "titulo": "¿Reconoces el equipo en 🐐🔴⚪? ⚽ #shorts",
    "visible": "public",
-   "vistas": 1167,
+   "vistas": 1171,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -613,7 +613,7 @@
   "LZ82oU-IVkg": {
    "titulo": "¿Reconoces el jugador en 🇦🇷🫶🐟? 👟 #shorts",
    "visible": "public",
-   "vistas": 1193,
+   "vistas": 1203,
    "likes": 9,
    "comentarios": 6,
    "ultimos": [
@@ -649,7 +649,7 @@
   "qChHfZv-RzM": {
    "titulo": "Reto de pistas de fútbol ⚽ ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -657,7 +657,7 @@
   "aBRbURmebx8": {
    "titulo": "🔵🔴⛪ Empieza fácil… y acaba en ⚪🔵🔴 #shorts",
    "visible": "public",
-   "vistas": 808,
+   "vistas": 820,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -665,7 +665,7 @@
   "B5-j333r9Hk": {
    "titulo": "🇫🇷🏹🚄 Esta es de nivel experto 👟 #shorts",
    "visible": "public",
-   "vistas": 1034,
+   "vistas": 1037,
    "likes": 16,
    "comentarios": 4,
    "ultimos": [
@@ -692,39 +692,59 @@
   "dBfxYBdbJlA": {
    "titulo": "¿Sabes de fútbol? Pistas de fácil a imposible ⚽ #shorts",
    "visible": "public",
-   "vistas": 897,
-   "likes": 11,
+   "vistas": 909,
+   "likes": 10,
    "comentarios": 0,
    "ultimos": []
   },
   "urFS6QOiwtk": {
    "titulo": "⚪❤️🏞️ Empieza fácil… y acaba en 🔵🦉🎓 #shorts",
    "visible": "public",
-   "vistas": 1,
-   "likes": 0,
+   "vistas": 653,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "IeiZ2URTF3Y": {
    "titulo": "🇦🇷💨🤍 Esta es de nivel experto 👟 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
-   "comentarios": 0,
-   "ultimos": []
+   "visible": "public",
+   "vistas": 1056,
+   "likes": 12,
+   "comentarios": 2,
+   "ultimos": [
+    {
+     "autor": "@GabyMar-p6d",
+     "texto": "El di festano",
+     "likes": 1,
+     "fecha": "2026-12-29T19:23:28Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Exacto, Di Stéfano! 🎉"
+    }
+   ]
   },
   "5RnpVy7YvN4": {
    "titulo": "¿Sabes de fútbol? Pistas de fácil a imposible ⚽ #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
-   "comentarios": 0,
-   "ultimos": []
+   "visible": "public",
+   "vistas": 607,
+   "likes": 15,
+   "comentarios": 2,
+   "ultimos": [
+    {
+     "autor": "@monicabautista6751",
+     "texto": "5 por que en el del gallo pensé que era france",
+     "likes": 0,
+     "fecha": "2026-12-29T23:22:10Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Casi perfecto, 5/6! El gallo pertenece al Tottenham. ⚽"
+    }
+   ]
   },
   "u35-LUrSJrg": {
    "titulo": "De 🔴👹🏭 a 🟡🚢🌴: reto de equipos ⚽ #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 24,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []

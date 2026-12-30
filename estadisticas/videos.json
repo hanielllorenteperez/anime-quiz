@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-30T17:38:18Z",
+ "leido": "2026-12-30T23:57:20Z",
  "canal": {
   "nombre": "Quiz de Fútbol",
   "suscriptores": 34,
   "suscriptores_ocultos": false,
   "vistas": 41535,
-  "videos": 66
+  "videos": 69
  },
  "videos": {
   "12OwoyFwF6E": {
@@ -383,7 +383,7 @@
    "titulo": "🔎 Lee la pista y adivina ⚽ #shorts",
    "visible": "public",
    "vistas": 806,
-   "likes": 9,
+   "likes": 8,
    "comentarios": 0,
    "ultimos": []
   },
@@ -589,7 +589,7 @@
   "ldVUe2UL-Ik": {
    "titulo": "¿Reconoces el jugador en 🇧🇷⚡💃? 👟 #shorts",
    "visible": "public",
-   "vistas": 1157,
+   "vistas": 1163,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -597,7 +597,7 @@
   "c4RfBk02TQk": {
    "titulo": "🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 4? #shorts",
    "visible": "public",
-   "vistas": 1052,
+   "vistas": 1055,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -613,7 +613,7 @@
   "LZ82oU-IVkg": {
    "titulo": "¿Reconoces el jugador en 🇦🇷🫶🐟? 👟 #shorts",
    "visible": "public",
-   "vistas": 1227,
+   "vistas": 1229,
    "likes": 10,
    "comentarios": 6,
    "ultimos": [
@@ -649,7 +649,7 @@
   "qChHfZv-RzM": {
    "titulo": "Reto de pistas de fútbol ⚽ ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -657,7 +657,7 @@
   "aBRbURmebx8": {
    "titulo": "🔵🔴⛪ Empieza fácil… y acaba en ⚪🔵🔴 #shorts",
    "visible": "public",
-   "vistas": 1000,
+   "vistas": 1002,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -692,7 +692,7 @@
   "dBfxYBdbJlA": {
    "titulo": "¿Sabes de fútbol? Pistas de fácil a imposible ⚽ #shorts",
    "visible": "public",
-   "vistas": 920,
+   "vistas": 921,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -700,7 +700,7 @@
   "urFS6QOiwtk": {
    "titulo": "⚪❤️🏞️ Empieza fácil… y acaba en 🔵🦉🎓 #shorts",
    "visible": "public",
-   "vistas": 777,
+   "vistas": 807,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -708,7 +708,7 @@
   "IeiZ2URTF3Y": {
    "titulo": "🇦🇷💨🤍 Esta es de nivel experto 👟 #shorts",
    "visible": "public",
-   "vistas": 1103,
+   "vistas": 1106,
    "likes": 12,
    "comentarios": 2,
    "ultimos": [
@@ -744,7 +744,7 @@
   "u35-LUrSJrg": {
    "titulo": "De 🔴👹🏭 a 🟡🚢🌴: reto de equipos ⚽ #shorts",
    "visible": "public",
-   "vistas": 900,
+   "vistas": 903,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -752,7 +752,7 @@
   "b6tpu7tCYAk": {
    "titulo": "🇧🇷🙏👼 ¿Qué jugador es? 6 retos de emojis #shorts",
    "visible": "public",
-   "vistas": 816,
+   "vistas": 824,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -760,7 +760,7 @@
   "hvAbgOQWRPE": {
    "titulo": "Reto de pistas de fútbol ⚽ ¿Llegas a la 4? #shorts",
    "visible": "public",
-   "vistas": 422,
+   "vistas": 757,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -768,22 +768,22 @@
   "me0lHXmCXaM": {
    "titulo": "Adivina el equipo con emojis ⚽ ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 317,
-   "likes": 8,
+   "vistas": 783,
+   "likes": 13,
    "comentarios": 0,
    "ultimos": []
   },
   "3N5AozYIWrU": {
    "titulo": "¿Reconoces el jugador en 🏴󠁧󠁢󠁥󠁮󠁧󠁿🌪️🎯? 👟 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "pP82_kVMthk": {
    "titulo": "🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 6? #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -791,7 +791,7 @@
   },
   "dniGre9PaBk": {
    "titulo": "🔴🐦🎸 Empieza fácil… y acaba en ⚪🔵🔴 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,

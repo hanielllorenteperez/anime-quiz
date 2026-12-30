@@ -97,3 +97,11 @@
 - 🇧🇷🙏👼 ¿Qué jugador es? 6 retos de emojis #shorts → https://youtube.com/shorts/b6tpu7tCYAk (público el 2026-12-30T01:30:00.000Z UTC)
 - Reto de pistas de fútbol ⚽ ¿Llegas a la 4? #shorts → https://youtube.com/shorts/hvAbgOQWRPE (público el 2026-12-30T13:00:00.000Z UTC)
 - Adivina el equipo con emojis ⚽ ¿Llegas a la 6? #shorts → https://youtube.com/shorts/me0lHXmCXaM (público el 2026-12-30T15:30:00.000Z UTC)
+
+### 2026-12-30 01:53 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/anime-quiz/actions/runs/52657051291)
+- ¿Reconoces el jugador en 🏴󠁧󠁢󠁥󠁮󠁧󠁿🌪️🎯? 👟 #shorts → https://youtube.com/shorts/3N5AozYIWrU (público el 2026-12-30T18:00:00.000Z UTC)
+- 🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 6? #shorts → https://youtube.com/shorts/pP82_kVMthk (público el 2026-12-30T20:30:00.000Z UTC)
+- 🔴🐦🎸 Empieza fácil… y acaba en ⚪🔵🔴 #shorts → https://youtube.com/shorts/dniGre9PaBk (público el 2026-12-30T23:00:00.000Z UTC)
+- 🇧🇷👑⚽ Tienes 3 segundos: adivina el jugador #shorts → https://youtube.com/shorts/eSRYSsmA2OM (público el 2026-12-31T01:30:00.000Z UTC)
+- ¿Sabes de fútbol? Pistas de fácil a imposible ⚽ #shorts → https://youtube.com/shorts/k1lDyvcNf0o (público el 2026-12-31T13:00:00.000Z UTC)
+- De 💙💛🚤 a 🔵⚪🏰: reto de equipos ⚽ #shorts → https://youtube.com/shorts/xD03wumHyoI (público el 2026-12-31T15:30:00.000Z UTC)

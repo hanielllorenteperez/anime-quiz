@@ -105,3 +105,11 @@
 - 🇧🇷👑⚽ Tienes 3 segundos: adivina el jugador #shorts → https://youtube.com/shorts/eSRYSsmA2OM (público el 2026-12-31T01:30:00.000Z UTC)
 - ¿Sabes de fútbol? Pistas de fácil a imposible ⚽ #shorts → https://youtube.com/shorts/k1lDyvcNf0o (público el 2026-12-31T13:00:00.000Z UTC)
 - De 💙💛🚤 a 🔵⚪🏰: reto de equipos ⚽ #shorts → https://youtube.com/shorts/xD03wumHyoI (público el 2026-12-31T15:30:00.000Z UTC)
+
+### 2026-12-31 01:36 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/anime-quiz/actions/runs/52878769077)
+- 🇦🇷🧤🕺 Tienes 3 segundos: adivina el jugador #shorts → https://youtube.com/shorts/clJtLcrsIdE (público el 2026-12-31T18:00:00.000Z UTC)
+- 🔎 Solo una pista: ¿qué equipo o jugador es? #shorts → https://youtube.com/shorts/5NFCZX9QZxw (público el 2026-12-31T20:30:00.000Z UTC)
+- De 🔴⚫👗 a 🔵🦉🎓: reto de equipos ⚽ #shorts → https://youtube.com/shorts/zZlVrH3d6ZE (público el 2026-12-31T23:00:00.000Z UTC)
+- 🇪🇸🧠🎨 ¿Qué jugador es? 6 retos de emojis #shorts → https://youtube.com/shorts/VOcY2D-k8eY (público el 2027-01-01T01:30:00.000Z UTC)
+- Reto de pistas de fútbol ⚽ ¿Llegas a la 4? #shorts → https://youtube.com/shorts/hu6t-14sphw (público el 2027-01-01T13:00:00.000Z UTC)
+- 🔴⚪⚫ Esta es de nivel experto ⚽ #shorts → https://youtube.com/shorts/6OMSzPs-cxA (público el 2027-01-01T15:30:00.000Z UTC)

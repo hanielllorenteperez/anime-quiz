@@ -54,6 +54,7 @@
   "anime:Trigun",
   "anime:Yo-kai Watch",
   "anime:Yu-Gi-Oh",
+  "equipo:Ajax",
   "equipo:Al-Nassr",
   "equipo:América de Cali",
   "equipo:América de México",
@@ -99,6 +100,8 @@
   "equipo:Santos",
   "equipo:Sevilla",
   "equipo:Sporting de Lisboa",
+  "equipo:São Paulo",
+  "equipo:Tigres",
   "equipo:Tottenham",
   "equipo:Universidad de Chile",
   "equipo:Valencia",
@@ -146,6 +149,7 @@
   "jugador:Sadio Mané",
   "jugador:Salah",
   "jugador:Sergio Ramos",
+  "jugador:Son Heung-min",
   "jugador:Thierry Henry",
   "jugador:Totti",
   "jugador:Vinícius Júnior",
@@ -222,6 +226,7 @@
   "pista:Chivas de Guadalajara",
   "pista:Corinthians",
   "pista:Cristiano Ronaldo",
+  "pista:Cruz Azul",
   "pista:Death Parade",
   "pista:Di María",
   "pista:Dibu Martínez",
@@ -1583,6 +1588,114 @@
    "url": "https://youtube.com/shorts/xD03wumHyoI",
    "modo": "programado",
    "publica": "2026-12-31T15:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20261231-0128-1",
+   "fecha": "2026-12-31T01:36:41.000Z",
+   "tema": "jugador",
+   "palabras": [
+    "Ronaldinho",
+    "Dibu Martínez",
+    "Griezmann",
+    "Puskás"
+   ],
+   "titulo": "🇦🇷🧤🕺 Tienes 3 segundos: adivina el jugador #shorts",
+   "url": "https://youtube.com/shorts/clJtLcrsIdE",
+   "modo": "programado",
+   "publica": "2026-12-31T18:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261231-0128-2",
+   "fecha": "2026-12-31T01:36:43.000Z",
+   "tema": "pista",
+   "palabras": [
+    "Manchester United",
+    "Ronaldinho",
+    "América de México",
+    "Cruz Azul",
+    "Celtic",
+    "Chilavert"
+   ],
+   "titulo": "🔎 Solo una pista: ¿qué equipo o jugador es? #shorts",
+   "url": "https://youtube.com/shorts/5NFCZX9QZxw",
+   "modo": "programado",
+   "publica": "2026-12-31T20:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20261231-0128-3",
+   "fecha": "2026-12-31T01:36:46.000Z",
+   "tema": "equipo",
+   "palabras": [
+    "Milan",
+    "Santos",
+    "Tigres",
+    "Universidad de Chile"
+   ],
+   "titulo": "De 🔴⚫👗 a 🔵🦉🎓: reto de equipos ⚽ #shorts",
+   "url": "https://youtube.com/shorts/zZlVrH3d6ZE",
+   "modo": "programado",
+   "publica": "2026-12-31T23:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261231-0128-4",
+   "fecha": "2026-12-31T01:36:49.000Z",
+   "tema": "jugador",
+   "palabras": [
+    "Pelé",
+    "Maradona",
+    "Zidane",
+    "Iniesta",
+    "Son Heung-min",
+    "Francescoli"
+   ],
+   "titulo": "🇪🇸🧠🎨 ¿Qué jugador es? 6 retos de emojis #shorts",
+   "url": "https://youtube.com/shorts/VOcY2D-k8eY",
+   "modo": "programado",
+   "publica": "2027-01-01T01:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20261231-0128-5",
+   "fecha": "2026-12-31T01:36:51.000Z",
+   "tema": "pista",
+   "palabras": [
+    "Pelé",
+    "Modrić",
+    "Di María",
+    "Yashin"
+   ],
+   "titulo": "Reto de pistas de fútbol ⚽ ¿Llegas a la 4? #shorts",
+   "url": "https://youtube.com/shorts/hu6t-14sphw",
+   "modo": "programado",
+   "publica": "2027-01-01T13:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261231-0128-6",
+   "fecha": "2026-12-31T01:36:54.000Z",
+   "tema": "equipo",
+   "palabras": [
+    "Juventus",
+    "River Plate",
+    "Atlético de Madrid",
+    "Ajax",
+    "São Paulo",
+    "Nacional de Montevideo"
+   ],
+   "titulo": "🔴⚪⚫ Esta es de nivel experto ⚽ #shorts",
+   "url": "https://youtube.com/shorts/6OMSzPs-cxA",
+   "modo": "programado",
+   "publica": "2027-01-01T15:30:00.000Z",
    "variante": "largo-intro",
    "retos": 6
   }

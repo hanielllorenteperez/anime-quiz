@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-31T07:53:58Z",
+ "leido": "2026-12-31T17:28:26Z",
  "canal": {
   "nombre": "Quiz de Fútbol",
-  "suscriptores": 35,
+  "suscriptores": 37,
   "suscriptores_ocultos": false,
-  "vistas": 41535,
-  "videos": 70
+  "vistas": 44443,
+  "videos": 72
  },
  "videos": {
   "12OwoyFwF6E": {
@@ -692,7 +692,7 @@
   "dBfxYBdbJlA": {
    "titulo": "¿Sabes de fútbol? Pistas de fácil a imposible ⚽ #shorts",
    "visible": "public",
-   "vistas": 949,
+   "vistas": 1068,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -700,7 +700,7 @@
   "urFS6QOiwtk": {
    "titulo": "⚪❤️🏞️ Empieza fácil… y acaba en 🔵🦉🎓 #shorts",
    "visible": "public",
-   "vistas": 854,
+   "vistas": 858,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -708,8 +708,8 @@
   "IeiZ2URTF3Y": {
    "titulo": "🇦🇷💨🤍 Esta es de nivel experto 👟 #shorts",
    "visible": "public",
-   "vistas": 1111,
-   "likes": 12,
+   "vistas": 1213,
+   "likes": 14,
    "comentarios": 2,
    "ultimos": [
     {
@@ -726,7 +726,7 @@
   "5RnpVy7YvN4": {
    "titulo": "¿Sabes de fútbol? Pistas de fácil a imposible ⚽ #shorts",
    "visible": "public",
-   "vistas": 873,
+   "vistas": 943,
    "likes": 17,
    "comentarios": 2,
    "ultimos": [
@@ -744,16 +744,16 @@
   "u35-LUrSJrg": {
    "titulo": "De 🔴👹🏭 a 🟡🚢🌴: reto de equipos ⚽ #shorts",
    "visible": "public",
-   "vistas": 1170,
-   "likes": 10,
+   "vistas": 1174,
+   "likes": 11,
    "comentarios": 0,
    "ultimos": []
   },
   "b6tpu7tCYAk": {
    "titulo": "🇧🇷🙏👼 ¿Qué jugador es? 6 retos de emojis #shorts",
    "visible": "public",
-   "vistas": 832,
-   "likes": 6,
+   "vistas": 974,
+   "likes": 7,
    "comentarios": 0,
    "ultimos": []
   },
@@ -768,7 +768,7 @@
   "me0lHXmCXaM": {
    "titulo": "Adivina el equipo con emojis ⚽ ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 804,
+   "vistas": 806,
    "likes": 13,
    "comentarios": 0,
    "ultimos": []
@@ -800,14 +800,14 @@
   "eSRYSsmA2OM": {
    "titulo": "🇧🇷👑⚽ Tienes 3 segundos: adivina el jugador #shorts",
    "visible": "public",
-   "vistas": 397,
-   "likes": 3,
+   "vistas": 568,
+   "likes": 6,
    "comentarios": 0,
    "ultimos": []
   },
   "k1lDyvcNf0o": {
    "titulo": "¿Sabes de fútbol? Pistas de fácil a imposible ⚽ #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -815,9 +815,9 @@
   },
   "xD03wumHyoI": {
    "titulo": "De 💙💛🚤 a 🔵⚪🏰: reto de equipos ⚽ #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 153,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },

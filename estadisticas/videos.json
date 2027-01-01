@@ -1,11 +1,11 @@
 {
- "leido": "2027-01-01T00:19:50Z",
+ "leido": "2027-01-01T07:32:22Z",
  "canal": {
   "nombre": "Quiz de Fútbol",
-  "suscriptores": 40,
+  "suscriptores": 42,
   "suscriptores_ocultos": false,
-  "vistas": 44443,
-  "videos": 75
+  "vistas": 46089,
+  "videos": 76
  },
  "videos": {
   "12OwoyFwF6E": {
@@ -657,7 +657,7 @@
   "aBRbURmebx8": {
    "titulo": "🔵🔴⛪ Empieza fácil… y acaba en ⚪🔵🔴 #shorts",
    "visible": "public",
-   "vistas": 1006,
+   "vistas": 1007,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -665,7 +665,7 @@
   "B5-j333r9Hk": {
    "titulo": "🇫🇷🏹🚄 Esta es de nivel experto 👟 #shorts",
    "visible": "public",
-   "vistas": 1052,
+   "vistas": 1053,
    "likes": 17,
    "comentarios": 4,
    "ultimos": [
@@ -708,7 +708,7 @@
   "IeiZ2URTF3Y": {
    "titulo": "🇦🇷💨🤍 Esta es de nivel experto 👟 #shorts",
    "visible": "public",
-   "vistas": 1220,
+   "vistas": 1224,
    "likes": 14,
    "comentarios": 2,
    "ultimos": [
@@ -726,7 +726,7 @@
   "5RnpVy7YvN4": {
    "titulo": "¿Sabes de fútbol? Pistas de fácil a imposible ⚽ #shorts",
    "visible": "public",
-   "vistas": 974,
+   "vistas": 982,
    "likes": 17,
    "comentarios": 2,
    "ultimos": [
@@ -744,7 +744,7 @@
   "u35-LUrSJrg": {
    "titulo": "De 🔴👹🏭 a 🟡🚢🌴: reto de equipos ⚽ #shorts",
    "visible": "public",
-   "vistas": 1177,
+   "vistas": 1178,
    "likes": 11,
    "comentarios": 0,
    "ultimos": []
@@ -752,7 +752,7 @@
   "b6tpu7tCYAk": {
    "titulo": "🇧🇷🙏👼 ¿Qué jugador es? 6 retos de emojis #shorts",
    "visible": "public",
-   "vistas": 974,
+   "vistas": 976,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -768,15 +768,15 @@
   "me0lHXmCXaM": {
    "titulo": "Adivina el equipo con emojis ⚽ ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 812,
-   "likes": 13,
+   "vistas": 816,
+   "likes": 14,
    "comentarios": 0,
    "ultimos": []
   },
   "3N5AozYIWrU": {
    "titulo": "¿Reconoces el jugador en 🏴󠁧󠁢󠁥󠁮󠁧󠁿🌪️🎯? 👟 #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -800,8 +800,8 @@
   "eSRYSsmA2OM": {
    "titulo": "🇧🇷👑⚽ Tienes 3 segundos: adivina el jugador #shorts",
    "visible": "public",
-   "vistas": 744,
-   "likes": 6,
+   "vistas": 749,
+   "likes": 7,
    "comentarios": 0,
    "ultimos": []
   },
@@ -816,7 +816,7 @@
   "xD03wumHyoI": {
    "titulo": "De 💙💛🚤 a 🔵⚪🏰: reto de equipos ⚽ #shorts",
    "visible": "public",
-   "vistas": 542,
+   "vistas": 705,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -824,15 +824,15 @@
   "clJtLcrsIdE": {
    "titulo": "🇦🇷🧤🕺 Tienes 3 segundos: adivina el jugador #shorts",
    "visible": "public",
-   "vistas": 818,
-   "likes": 7,
+   "vistas": 1085,
+   "likes": 6,
    "comentarios": 0,
    "ultimos": []
   },
   "5NFCZX9QZxw": {
    "titulo": "🔎 Solo una pista: ¿qué equipo o jugador es? #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -840,28 +840,47 @@
   "zZlVrH3d6ZE": {
    "titulo": "De 🔴⚫👗 a 🔵🦉🎓: reto de equipos ⚽ #shorts",
    "visible": "public",
-   "vistas": 126,
-   "likes": 3,
-   "comentarios": 1,
+   "vistas": 880,
+   "likes": 14,
+   "comentarios": 4,
    "ultimos": [
+    {
+     "autor": "@sayayinxd23",
+     "texto": "Que tiene que ver una ballena con el santos",
+     "likes": 0,
+     "fecha": "2027-01-01T01:37:30Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Buena pregunta! En este reto usamos el emoji de la ballena 🐳 como pista para Santos, según la descripción del vídeo."
+    },
     {
      "autor": "@JimeYBebePacheco",
      "texto": "Ninguno",
      "likes": 0,
      "fecha": "2027-01-01T00:18:57Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Vaya, 0/4! No te desanimes, la próxima ronda será mejor 😊"
     }
    ]
   },
   "VOcY2D-k8eY": {
    "titulo": "🇪🇸🧠🎨 ¿Qué jugador es? 6 retos de emojis #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
-   "comentarios": 0,
-   "ultimos": []
+   "visible": "public",
+   "vistas": 882,
+   "likes": 17,
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@ClaudiaGarcia-cv1qc",
+     "texto": "Acerté 5",
+     "likes": 1,
+     "fecha": "2027-01-01T03:29:54Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "hu6t-14sphw": {
    "titulo": "Reto de pistas de fútbol ⚽ ¿Llegas a la 4? #shorts",
@@ -873,6 +892,54 @@
   },
   "6OMSzPs-cxA": {
    "titulo": "🔴⚪⚫ Esta es de nivel experto ⚽ #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "6Bq1jviq3k8": {
+   "titulo": "🇫🇷🎩🗣️ Tienes 3 segundos: adivina el jugador #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "MMA9YrFMzBM": {
+   "titulo": "🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 6? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "Tp43XHQubYs": {
+   "titulo": "🔴⚫👗 Empieza fácil… y acaba en 🟡🚢🌴 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "BeLNMGhWXmM": {
+   "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿🙆⭐ + 5 jugadores más para adivinar 👟 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "LrDjMM8lgwM": {
+   "titulo": "🔎 Lee la pista y adivina ⚽ #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "PtqBXgzUcdc": {
+   "titulo": "🔴⚫🦅 + 5 equipos más para adivinar ⚽ #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,

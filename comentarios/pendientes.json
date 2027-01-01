@@ -1,6 +1,22 @@
 {
- "leido": "2026-12-31 23:37 UTC",
+ "leido": "2027-01-01 01:04 UTC",
  "max_respuestas_hoy": 20,
- "videos": {},
- "comentarios": []
+ "videos": {
+  "zZlVrH3d6ZE": {
+   "titulo": "De 🔴⚫👗 a 🔵🦉🎓: reto de equipos ⚽ #shorts",
+   "descripcion": "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\n\nRespuestas:\n1. 🔴⚫👗 → Milan\n2. ⚪⚫🐳 → Santos\n3. 🐯💛🏔️ → Tigres\n4. 🔵🦉🎓 → Universidad de Chile\n\n#futbol #quiz #adivina #shorts\n\nMúsica: «Carefree» Kevin MacLeod (incompetech.com), licencia CC BY 4.0."
+  }
+ },
+ "comentarios": [
+  {
+   "id": "Ugw-Mw_s5uxqsn0BvER4AaABAg",
+   "video": "zZlVrH3d6ZE",
+   "autor": "@JimeYBebePacheco",
+   "texto": "Ninguno",
+   "me_gusta": 0,
+   "fecha": "2027-01-01T00:18:57Z",
+   "respuestas_de_otros": [],
+   "video_titulo": "De 🔴⚫👗 a 🔵🦉🎓: reto de equipos ⚽ #shorts"
+  }
+ ]
 }

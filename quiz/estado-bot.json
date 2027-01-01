@@ -91,6 +91,7 @@
   "equipo:Oporto",
   "equipo:Palmeiras",
   "equipo:Paris Saint-Germain",
+  "equipo:Peñarol",
   "equipo:Racing Club",
   "equipo:Rangers",
   "equipo:Real Madrid",
@@ -152,6 +153,7 @@
   "jugador:Son Heung-min",
   "jugador:Thierry Henry",
   "jugador:Totti",
+  "jugador:Valderrama",
   "jugador:Vinícius Júnior",
   "jugador:Yashin",
   "jugador:Zidane",
@@ -1696,6 +1698,114 @@
    "url": "https://youtube.com/shorts/6OMSzPs-cxA",
    "modo": "programado",
    "publica": "2027-01-01T15:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20270101-0146-1",
+   "fecha": "2027-01-01T01:54:35.000Z",
+   "tema": "jugador",
+   "palabras": [
+    "Neymar",
+    "Zidane",
+    "Ronaldo Nazário",
+    "Di Stéfano"
+   ],
+   "titulo": "🇫🇷🎩🗣️ Tienes 3 segundos: adivina el jugador #shorts",
+   "url": "https://youtube.com/shorts/6Bq1jviq3k8",
+   "modo": "programado",
+   "publica": "2027-01-01T18:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20270101-0146-2",
+   "fecha": "2027-01-01T01:54:38.000Z",
+   "tema": "pista",
+   "palabras": [
+    "Neymar",
+    "River Plate",
+    "Santos",
+    "Ronaldo Nazário",
+    "Celtic",
+    "Chilavert"
+   ],
+   "titulo": "🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 6? #shorts",
+   "url": "https://youtube.com/shorts/MMA9YrFMzBM",
+   "modo": "programado",
+   "publica": "2027-01-01T20:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20270101-0146-3",
+   "fecha": "2027-01-01T01:54:41.000Z",
+   "tema": "equipo",
+   "palabras": [
+    "Milan",
+    "América de México",
+    "Tigres",
+    "Barcelona de Guayaquil"
+   ],
+   "titulo": "🔴⚫👗 Empieza fácil… y acaba en 🟡🚢🌴 #shorts",
+   "url": "https://youtube.com/shorts/Tp43XHQubYs",
+   "modo": "programado",
+   "publica": "2027-01-01T23:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20270101-0146-4",
+   "fecha": "2027-01-01T01:54:44.000Z",
+   "tema": "jugador",
+   "palabras": [
+    "Haaland",
+    "Mbappé",
+    "Bellingham",
+    "Sergio Ramos",
+    "Valderrama",
+    "Yashin"
+   ],
+   "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿🙆⭐ + 5 jugadores más para adivinar 👟 #shorts",
+   "url": "https://youtube.com/shorts/BeLNMGhWXmM",
+   "modo": "programado",
+   "publica": "2027-01-02T01:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20270101-0146-5",
+   "fecha": "2027-01-01T01:54:46.000Z",
+   "tema": "pista",
+   "palabras": [
+    "Boca Juniors",
+    "Dibu Martínez",
+    "Valencia",
+    "Yashin"
+   ],
+   "titulo": "🔎 Lee la pista y adivina ⚽ #shorts",
+   "url": "https://youtube.com/shorts/LrDjMM8lgwM",
+   "modo": "programado",
+   "publica": "2027-01-02T13:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20270101-0146-6",
+   "fecha": "2027-01-01T01:54:49.000Z",
+   "tema": "equipo",
+   "palabras": [
+    "Manchester City",
+    "Barcelona",
+    "Flamengo",
+    "Oporto",
+    "Peñarol",
+    "Universidad de Chile"
+   ],
+   "titulo": "🔴⚫🦅 + 5 equipos más para adivinar ⚽ #shorts",
+   "url": "https://youtube.com/shorts/PtqBXgzUcdc",
+   "modo": "programado",
+   "publica": "2027-01-02T15:30:00.000Z",
    "variante": "largo-intro",
    "retos": 6
   }

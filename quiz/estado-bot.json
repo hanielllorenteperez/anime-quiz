@@ -70,6 +70,7 @@
   "equipo:Borussia Dortmund",
   "equipo:Chelsea",
   "equipo:Chivas de Guadalajara",
+  "equipo:Colo-Colo",
   "equipo:Corinthians",
   "equipo:Cruz Azul",
   "equipo:Fiorentina",
@@ -121,6 +122,7 @@
   "jugador:Dibu Martínez",
   "jugador:Falcao",
   "jugador:Francescoli",
+  "jugador:Gareth Bale",
   "jugador:Griezmann",
   "jugador:Guillermo Ochoa",
   "jugador:Haaland",
@@ -1806,6 +1808,114 @@
    "url": "https://youtube.com/shorts/PtqBXgzUcdc",
    "modo": "programado",
    "publica": "2027-01-02T15:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20270102-0148-1",
+   "fecha": "2027-01-02T01:58:45.000Z",
+   "tema": "jugador",
+   "palabras": [
+    "Messi",
+    "Lewandowski",
+    "Griezmann",
+    "Di Stéfano"
+   ],
+   "titulo": "🇫🇷👓🙂 + 5 jugadores más para adivinar 👟 #shorts",
+   "url": "https://youtube.com/shorts/lNT_3iJv6X8",
+   "modo": "programado",
+   "publica": "2027-01-02T18:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20270102-0148-2",
+   "fecha": "2027-01-02T01:58:47.000Z",
+   "tema": "pista",
+   "palabras": [
+    "Liverpool",
+    "Mbappé",
+    "América de México",
+    "Cruz Azul",
+    "Roberto Carlos",
+    "Chilavert"
+   ],
+   "titulo": "🔎 Solo una pista: ¿qué equipo o jugador es? #shorts",
+   "url": "https://youtube.com/shorts/Liqe-o7kwuU",
+   "modo": "programado",
+   "publica": "2027-01-02T20:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20270102-0148-3",
+   "fecha": "2027-01-02T01:58:49.000Z",
+   "tema": "equipo",
+   "palabras": [
+    "Real Madrid",
+    "Inter de Miami",
+    "Corinthians",
+    "Rangers"
+   ],
+   "titulo": "⚪⚫🦅 + 5 equipos más para adivinar ⚽ #shorts",
+   "url": "https://youtube.com/shorts/qjwjz09O234",
+   "modo": "programado",
+   "publica": "2027-01-02T23:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20270102-0148-4",
+   "fecha": "2027-01-02T01:58:52.000Z",
+   "tema": "jugador",
+   "palabras": [
+    "Pelé",
+    "Neymar",
+    "Bellingham",
+    "Falcao",
+    "Gareth Bale",
+    "Francescoli"
+   ],
+   "titulo": "🇧🇷🕺🌈 Tienes 3 segundos: adivina el jugador #shorts",
+   "url": "https://youtube.com/shorts/PhtKzGvJnNI",
+   "modo": "programado",
+   "publica": "2027-01-03T01:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20270102-0148-5",
+   "fecha": "2027-01-02T01:58:53.000Z",
+   "tema": "pista",
+   "palabras": [
+    "Paris Saint-Germain",
+    "Dibu Martínez",
+    "Nápoles",
+    "Yashin"
+   ],
+   "titulo": "🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 4? #shorts",
+   "url": "https://youtube.com/shorts/0RyaYD6N61k",
+   "modo": "programado",
+   "publica": "2027-01-03T13:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20270102-0148-6",
+   "fecha": "2027-01-02T01:58:56.000Z",
+   "tema": "equipo",
+   "palabras": [
+    "Barcelona",
+    "Juventus",
+    "Borussia Dortmund",
+    "Tottenham",
+    "Colo-Colo",
+    "Universidad de Chile"
+   ],
+   "titulo": "🔵🦉🎓 ¿Puedes con la última? ⚽ #shorts",
+   "url": "https://youtube.com/shorts/lmZuhPr0pNc",
+   "modo": "programado",
+   "publica": "2027-01-03T15:30:00.000Z",
    "variante": "largo-intro",
    "retos": 6
   }

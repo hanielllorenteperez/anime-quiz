@@ -1,11 +1,11 @@
 {
- "leido": "2027-01-01T18:07:31Z",
+ "leido": "2027-01-02T00:02:09Z",
  "canal": {
   "nombre": "Quiz de Fútbol",
-  "suscriptores": 42,
+  "suscriptores": 44,
   "suscriptores_ocultos": false,
   "vistas": 48705,
-  "videos": 79
+  "videos": 81
  },
  "videos": {
   "12OwoyFwF6E": {
@@ -708,7 +708,7 @@
   "IeiZ2URTF3Y": {
    "titulo": "🇦🇷💨🤍 Esta es de nivel experto 👟 #shorts",
    "visible": "public",
-   "vistas": 1227,
+   "vistas": 1228,
    "likes": 14,
    "comentarios": 2,
    "ultimos": [
@@ -768,7 +768,7 @@
   "me0lHXmCXaM": {
    "titulo": "Adivina el equipo con emojis ⚽ ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 956,
+   "vistas": 958,
    "likes": 17,
    "comentarios": 0,
    "ultimos": []
@@ -840,7 +840,7 @@
   "zZlVrH3d6ZE": {
    "titulo": "De 🔴⚫👗 a 🔵🦉🎓: reto de equipos ⚽ #shorts",
    "visible": "public",
-   "vistas": 888,
+   "vistas": 894,
    "likes": 14,
    "comentarios": 4,
    "ultimos": [
@@ -867,18 +867,27 @@
   "VOcY2D-k8eY": {
    "titulo": "🇪🇸🧠🎨 ¿Qué jugador es? 6 retos de emojis #shorts",
    "visible": "public",
-   "vistas": 906,
+   "vistas": 911,
    "likes": 18,
-   "comentarios": 1,
+   "comentarios": 4,
    "ultimos": [
+    {
+     "autor": "@raulpadilla4274",
+     "texto": "Acerte 6",
+     "likes": 0,
+     "fecha": "2027-01-01T21:55:27Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Impresionante, 6/6! 🎉"
+    },
     {
      "autor": "@ClaudiaGarcia-cv1qc",
      "texto": "Acerté 5",
      "likes": 1,
      "fecha": "2027-01-01T03:29:54Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Buen trabajo, 5 de 6! 🎉"
     }
    ]
   },
@@ -893,7 +902,7 @@
   "6OMSzPs-cxA": {
    "titulo": "🔴⚪⚫ Esta es de nivel experto ⚽ #shorts",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 658,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -901,14 +910,14 @@
   "6Bq1jviq3k8": {
    "titulo": "🇫🇷🎩🗣️ Tienes 3 segundos: adivina el jugador #shorts",
    "visible": "public",
-   "vistas": 0,
-   "likes": 0,
+   "vistas": 1107,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "MMA9YrFMzBM": {
    "titulo": "🔎 Adivina el equipo o jugador con una pista ¿Llegas a la 6? #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -916,7 +925,7 @@
   },
   "Tp43XHQubYs": {
    "titulo": "🔴⚫👗 Empieza fácil… y acaba en 🟡🚢🌴 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
